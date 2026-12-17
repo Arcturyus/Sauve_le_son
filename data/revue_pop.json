@@ -1,0 +1,1176 @@
+{
+  "description": "Notes éditoriales pour les ajouts et corrections pop ; les années sont celles des premières parutions.",
+  "criteres": [
+    "Succès durable",
+    "Classique reconnu",
+    "Influence",
+    "Variété des styles"
+  ],
+  "themes": {
+    "original": {
+      "songs": {
+        "1977": [
+          {
+            "id": 731425703,
+            "artist": "Francis Cabrel",
+            "title": "Les murs de poussière (Remastered)",
+            "status": "retenu",
+            "reason": "Titre de son premier album, jalon de la chanson française.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1977
+          },
+          {
+            "id": 731425702,
+            "artist": "Francis Cabrel",
+            "title": "Petite Marie (Remastered)",
+            "status": "retenu",
+            "reason": "Titre de son premier album, jalon de la chanson française.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1977
+          }
+        ],
+        "1965": [
+          {
+            "id": 332601711,
+            "artist": "France Gall",
+            "title": "Poupée de cire, poupée de son",
+            "status": "retenu",
+            "reason": "Eurovision 1965 et classique de France Gall ; extrait issu d’une compilation ultérieure.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1965
+          }
+        ]
+      },
+      "albums": {}
+    },
+    "fr_pop": {
+      "songs": {
+        "1974": [
+          {
+            "id": 1442237504,
+            "artist": "Michel Delpech",
+            "title": "Le Chasseur",
+            "status": "retenu",
+            "reason": "Grand succès de Michel Delpech : première sortie en 1974, et non en 1975.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1974
+          },
+          {
+            "id": 1340120443,
+            "artist": "Claude François & Frédérique",
+            "title": "Le téléphone pleure",
+            "status": "retenu",
+            "reason": "Grand titre populaire retrouvé dans l’ancienne sélection française.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1974
+          }
+        ],
+        "1995": [
+          {
+            "id": 203133189,
+            "artist": "Céline Dion",
+            "title": "Regarde-moi",
+            "status": "retenu",
+            "reason": "Chanson de D’eux, album majeur de Céline Dion et Jean-Jacques Goldman.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1995
+          }
+        ],
+        "1982": [
+          {
+            "id": 272821511,
+            "artist": "Jean-Jacques Goldman",
+            "title": "Quand la musique est bonne",
+            "status": "retenu",
+            "reason": "Un des grands classiques populaires de Goldman, paru sur Minoritaire en 1982.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1982
+          },
+          {
+            "id": 254139247,
+            "artist": "Pierre Bachelet",
+            "title": "Les Corons",
+            "status": "retenu",
+            "reason": "Grand titre populaire retrouvé dans l’ancienne sélection française.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1982
+          }
+        ],
+        "1977": [
+          {
+            "id": 731425703,
+            "artist": "Francis Cabrel",
+            "title": "Les murs de poussière (Remastered)",
+            "status": "retenu",
+            "reason": "Titre de son premier album, jalon de la chanson française.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1977
+          },
+          {
+            "id": 731425702,
+            "artist": "Francis Cabrel",
+            "title": "Petite Marie (Remastered)",
+            "status": "retenu",
+            "reason": "Titre de son premier album, jalon de la chanson française.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1977
+          },
+          {
+            "id": 1222623640,
+            "artist": "Marie Myriam",
+            "title": "L’oiseau et l’enfant",
+            "status": "retenu",
+            "reason": "Grand titre populaire retrouvé dans l’ancienne sélection française.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1977
+          },
+          {
+            "id": 274663484,
+            "artist": "Claude François",
+            "title": "Alexandrie Alexandra",
+            "status": "retenu",
+            "reason": "Paru sur Magnolias for Ever en 1977, avant sa sortie en 45 tours en 1978.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1977
+          }
+        ],
+        "1965": [
+          {
+            "id": 332601711,
+            "artist": "France Gall",
+            "title": "Poupée de cire, poupée de son",
+            "status": "retenu",
+            "reason": "Eurovision 1965 et classique de France Gall ; extrait issu d’une compilation ultérieure.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1965
+          }
+        ],
+        "1971": [
+          {
+            "id": 1440645449,
+            "artist": "Michel Delpech",
+            "title": "Pour un flirt",
+            "status": "retenu",
+            "reason": "Grand titre populaire retrouvé dans l’ancienne sélection française.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1971
+          }
+        ],
+        "1972": [
+          {
+            "id": 1676468896,
+            "artist": "Michel Fugain & Le Big Bazar",
+            "title": "Une belle histoire",
+            "status": "retenu",
+            "reason": "Grand titre populaire retrouvé dans l’ancienne sélection française.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1972
+          }
+        ],
+        "1975": [
+          {
+            "id": 1311644508,
+            "artist": "William Sheller",
+            "title": "Rock’n’dollars",
+            "status": "retenu",
+            "reason": "Grand titre populaire retrouvé dans l’ancienne sélection française.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1975
+          }
+        ],
+        "1980": [
+          {
+            "id": 696818701,
+            "artist": "Téléphone",
+            "title": "Argent trop cher",
+            "status": "retenu",
+            "reason": "Paru sur Au cœur de la nuit en 1980, avant son succès en single en 1981.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1980
+          }
+        ],
+        "1984": [
+          {
+            "id": 1637676850,
+            "artist": "Cookie Dingler",
+            "title": "Femme libérée",
+            "status": "retenu",
+            "reason": "Grand titre populaire retrouvé dans l’ancienne sélection française.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1984
+          }
+        ],
+        "1986": [
+          {
+            "id": 322417717,
+            "artist": "Desireless",
+            "title": "Voyage voyage",
+            "status": "retenu",
+            "reason": "Grand titre populaire retrouvé dans l’ancienne sélection française.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1986
+          }
+        ],
+        "1987": [
+          {
+            "id": 268143172,
+            "artist": "Jean-Jacques Goldman & Sirima",
+            "title": "Là-bas",
+            "status": "retenu",
+            "reason": "Grand titre populaire retrouvé dans l’ancienne sélection française.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1987
+          }
+        ],
+        "2003": [
+          {
+            "id": 1443486391,
+            "artist": "Florent Pagny",
+            "title": "Ma liberté de penser",
+            "status": "retenu",
+            "reason": "Grand titre populaire retrouvé dans l’ancienne sélection française.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 2003
+          }
+        ],
+        "2018": [
+          {
+            "id": 1439806289,
+            "artist": "Aya Nakamura",
+            "title": "Djadja",
+            "status": "retenu",
+            "reason": "Grand titre populaire retrouvé dans l’ancienne sélection française.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 2018
+          }
+        ]
+      },
+      "albums": {
+        "1982": [
+          {
+            "id": 272821496,
+            "artist": "Jean-Jacques Goldman",
+            "title": "Jean-Jacques Goldman (Minoritaire)",
+            "status": "retenu",
+            "reason": "Album de 1982 : Au bout de mes rêves, Comme toi et Quand la musique est bonne.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1982
+          }
+        ],
+        "1977": [
+          {
+            "id": 731425689,
+            "artist": "Francis Cabrel",
+            "title": "Les murs de poussière (Remastered)",
+            "status": "retenu",
+            "reason": "Album important de Francis Cabrel ; l’édition proposée est remasterisée.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1977
+          }
+        ],
+        "1994": [
+          {
+            "id": 731942793,
+            "artist": "Francis Cabrel",
+            "title": "Samedi soir sur la terre (Remastered)",
+            "status": "retenu",
+            "reason": "Album important de Francis Cabrel ; l’édition proposée est remasterisée.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1994
+          }
+        ],
+        "1985": [
+          {
+            "id": 731941040,
+            "artist": "Francis Cabrel",
+            "title": "Photos de voyages (Remastered)",
+            "status": "retenu",
+            "reason": "Album de Cabrel comprenant Encore et encore, paru en 1985.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1985
+          }
+        ]
+      }
+    },
+    "world_pop": {
+      "songs": {
+        "1963": [
+          {
+            "id": 1440833539,
+            "artist": "The Beatles",
+            "title": "She Loves You",
+            "status": "retenu",
+            "reason": "Classique international de The Beatles. Single de 1963 ; extrait de la compilation 1.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1963
+          },
+          {
+            "id": 1440833542,
+            "artist": "The Beatles",
+            "title": "I Want to Hold Your Hand",
+            "status": "retenu",
+            "reason": "Classique international de The Beatles. Single de 1963 ; extrait de la compilation 1.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1963
+          }
+        ],
+        "1964": [
+          {
+            "id": 1441164417,
+            "artist": "The Beatles",
+            "title": "A Hard Day's Night",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de The Beatles.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1964
+          }
+        ],
+        "1965": [
+          {
+            "id": 1441164536,
+            "artist": "The Beatles",
+            "title": "Help!",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de The Beatles.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1965
+          },
+          {
+            "id": 1441164805,
+            "artist": "The Beatles",
+            "title": "Yesterday",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de The Beatles.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1965
+          }
+        ],
+        "1966": [
+          {
+            "id": 1441164806,
+            "artist": "The Beatles",
+            "title": "Eleanor Rigby",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de The Beatles.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1966
+          }
+        ],
+        "1967": [
+          {
+            "id": 1440833920,
+            "artist": "The Beatles",
+            "title": "All You Need Is Love",
+            "status": "retenu",
+            "reason": "Classique international de The Beatles. Single de 1967 ; extrait de la compilation 1.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1967
+          },
+          {
+            "id": 1441165168,
+            "artist": "The Beatles",
+            "title": "A Day In the Life",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de The Beatles.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1967
+          }
+        ],
+        "1968": [
+          {
+            "id": 1440834224,
+            "artist": "The Beatles",
+            "title": "Hey Jude",
+            "status": "retenu",
+            "reason": "Classique international de The Beatles. Single de 1968 ; extrait de la compilation 1.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1968
+          }
+        ],
+        "1969": [
+          {
+            "id": 1441164430,
+            "artist": "The Beatles",
+            "title": "Come Together",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de The Beatles.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1969
+          },
+          {
+            "id": 1441164589,
+            "artist": "The Beatles",
+            "title": "Here Comes the Sun",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de The Beatles.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1969
+          }
+        ],
+        "1975": [
+          {
+            "id": 1440861294,
+            "artist": "ABBA",
+            "title": "Mamma Mia",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de ABBA.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1975
+          },
+          {
+            "id": 1440861308,
+            "artist": "ABBA",
+            "title": "SOS",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de ABBA.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1975
+          }
+        ],
+        "1976": [
+          {
+            "id": 1440820267,
+            "artist": "ABBA",
+            "title": "Dancing Queen",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de ABBA.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1976
+          },
+          {
+            "id": 1440820532,
+            "artist": "ABBA",
+            "title": "Money, Money, Money",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de ABBA.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1976
+          },
+          {
+            "id": 1440811432,
+            "artist": "Sex Pistols",
+            "title": "Anarchy In the U.K.",
+            "status": "retenu",
+            "reason": "Classique international de Sex Pistols. Single de 1976, repris sur l’album de 1977.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1976
+          }
+        ],
+        "1977": [
+          {
+            "id": 1440821177,
+            "artist": "ABBA",
+            "title": "Take a Chance On Me",
+            "status": "retenu",
+            "reason": "Classique international de ABBA. Album de 1977 ; single en 1978.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1977
+          },
+          {
+            "id": 1440821196,
+            "artist": "ABBA",
+            "title": "The Name of the Game",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de ABBA.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1977
+          },
+          {
+            "id": 6781074741,
+            "artist": "Queen",
+            "title": "We Will Rock You",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de Queen.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1977
+          },
+          {
+            "id": 6781074743,
+            "artist": "Queen",
+            "title": "We Are The Champions",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de Queen.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1977
+          }
+        ],
+        "1979": [
+          {
+            "id": 1440817183,
+            "artist": "ABBA",
+            "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+            "status": "retenu",
+            "reason": "Classique international de ABBA. Single de 1979 ; extrait d’une édition ultérieure.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1979
+          },
+          {
+            "id": 186166358,
+            "artist": "Michael Jackson",
+            "title": "Rock with You (Single Version)",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de Michael Jackson.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1979
+          },
+          {
+            "id": 1065975638,
+            "artist": "Pink Floyd",
+            "title": "Another Brick In the Wall, Pt. 2",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de Pink Floyd.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1979
+          },
+          {
+            "id": 1065976170,
+            "artist": "Pink Floyd",
+            "title": "Comfortably Numb",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de Pink Floyd.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1979
+          }
+        ],
+        "1980": [
+          {
+            "id": 1440823959,
+            "artist": "ABBA",
+            "title": "The Winner Takes It All",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de ABBA.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1980
+          },
+          {
+            "id": 716231650,
+            "artist": "Blondie",
+            "title": "Call Me",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de Blondie.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1980
+          }
+        ],
+        "1982": [
+          {
+            "id": 269573341,
+            "artist": "Michael Jackson",
+            "title": "Beat It",
+            "status": "retenu",
+            "reason": "Classique international de Michael Jackson. Album Thriller de 1982 ; single en 1983.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1982
+          },
+          {
+            "id": 269573303,
+            "artist": "Michael Jackson",
+            "title": "Thriller",
+            "status": "retenu",
+            "reason": "Classique international de Michael Jackson. Album Thriller de 1982 ; single en 1983–1984.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1982
+          },
+          {
+            "id": 269572927,
+            "artist": "Michael Jackson",
+            "title": "Wanna Be Startin' Somethin'",
+            "status": "retenu",
+            "reason": "Classique international de Michael Jackson. Album Thriller de 1982 ; single en 1983.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1982
+          }
+        ],
+        "1987": [
+          {
+            "id": 559334764,
+            "artist": "Michael Jackson",
+            "title": "Smooth Criminal (2012 Remaster)",
+            "status": "retenu",
+            "reason": "Classique international de Michael Jackson. Album Bad de 1987 ; extrait remasterisé.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1987
+          },
+          {
+            "id": 559334757,
+            "artist": "Michael Jackson",
+            "title": "Man in the Mirror (2012 Remaster)",
+            "status": "retenu",
+            "reason": "Classique international de Michael Jackson. Album Bad de 1987 ; extrait remasterisé.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1987
+          },
+          {
+            "id": 559334752,
+            "artist": "Michael Jackson",
+            "title": "The Way You Make Me Feel (2012 Remaster)",
+            "status": "retenu",
+            "reason": "Classique international de Michael Jackson. Album Bad de 1987 ; extrait remasterisé.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1987
+          }
+        ],
+        "1991": [
+          {
+            "id": 322847187,
+            "artist": "Michael Jackson",
+            "title": "Remember the Time",
+            "status": "retenu",
+            "reason": "Classique international de Michael Jackson. Album Dangerous de 1991 ; single en 1992.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1991
+          },
+          {
+            "id": 322847189,
+            "artist": "Michael Jackson",
+            "title": "Heal the World",
+            "status": "retenu",
+            "reason": "Classique international de Michael Jackson. Album Dangerous de 1991 ; single en 1992.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1991
+          },
+          {
+            "id": 1440783625,
+            "artist": "Nirvana",
+            "title": "Smells Like Teen Spirit",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de Nirvana.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1991
+          },
+          {
+            "id": 1440783636,
+            "artist": "Nirvana",
+            "title": "Come As You Are",
+            "status": "retenu",
+            "reason": "Classique international de Nirvana. Album de 1991 ; single en 1992.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1991
+          }
+        ],
+        "1995": [
+          {
+            "id": 310505593,
+            "artist": "Michael Jackson",
+            "title": "Earth Song",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de Michael Jackson.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1995
+          },
+          {
+            "id": 310505569,
+            "artist": "Michael Jackson",
+            "title": "They Don't Care About Us",
+            "status": "retenu",
+            "reason": "Classique international de Michael Jackson. Album HIStory de 1995 ; single en 1996.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1995
+          },
+          {
+            "id": 1517447333,
+            "artist": "Oasis",
+            "title": "Wonderwall",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de Oasis.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1995
+          },
+          {
+            "id": 1517447336,
+            "artist": "Oasis",
+            "title": "Don't Look Back in Anger",
+            "status": "retenu",
+            "reason": "Classique international de Oasis. Album de 1995 ; single en 1996.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1995
+          }
+        ],
+        "2000": [
+          {
+            "id": 1122782283,
+            "artist": "Coldplay",
+            "title": "Yellow",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de Coldplay.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 2000
+          },
+          {
+            "id": 1122782284,
+            "artist": "Coldplay",
+            "title": "Trouble",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de Coldplay.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 2000
+          }
+        ],
+        "2002": [
+          {
+            "id": 1122776155,
+            "artist": "Coldplay",
+            "title": "The Scientist",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de Coldplay.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 2002
+          },
+          {
+            "id": 1122776156,
+            "artist": "Coldplay",
+            "title": "Clocks",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de Coldplay.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 2002
+          },
+          {
+            "id": 1122776153,
+            "artist": "Coldplay",
+            "title": "In My Place",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de Coldplay.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 2002
+          }
+        ],
+        "2008": [
+          {
+            "id": 1122773680,
+            "artist": "Coldplay",
+            "title": "Viva La Vida",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de Coldplay.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 2008
+          }
+        ],
+        "1992": [
+          {
+            "id": 1097862231,
+            "artist": "Radiohead",
+            "title": "Creep",
+            "status": "retenu",
+            "reason": "Classique international de Radiohead. Single de 1992, repris sur l’album de 1993.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1992
+          }
+        ],
+        "1997": [
+          {
+            "id": 1097861836,
+            "artist": "Radiohead",
+            "title": "Karma Police",
+            "status": "retenu",
+            "reason": "Titre populaire marquant de Radiohead.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1997
+          }
+        ],
+        "1994": [
+          {
+            "id": 1828830887,
+            "artist": "The Cranberries",
+            "title": "Zombie (2025 Remastered)",
+            "status": "retenu",
+            "reason": "Classique international de The Cranberries. Single et album de 1994 ; extrait remasterisé en 2025.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1994
+          }
+        ]
+      },
+      "albums": {
+        "1964": [
+          {
+            "id": 1441164416,
+            "artist": "The Beatles",
+            "title": "A Hard Day's Night",
+            "status": "retenu",
+            "reason": "Album marquant de The Beatles ; extrait : A Hard Day's Night.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1964
+          }
+        ],
+        "1965": [
+          {
+            "id": 1441164524,
+            "artist": "The Beatles",
+            "title": "Help!",
+            "status": "retenu",
+            "reason": "Album marquant de The Beatles ; extrait : Help!.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1965
+          }
+        ],
+        "1966": [
+          {
+            "id": 1441164670,
+            "artist": "The Beatles",
+            "title": "Revolver",
+            "status": "retenu",
+            "reason": "Album marquant de The Beatles ; extrait : Eleanor Rigby.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1966
+          }
+        ],
+        "1967": [
+          {
+            "id": 1441164604,
+            "artist": "The Beatles",
+            "title": "Sgt. Pepper's Lonely Hearts Club Band",
+            "status": "retenu",
+            "reason": "Album marquant de The Beatles ; extrait : A Day In the Life.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1967
+          }
+        ],
+        "1969": [
+          {
+            "id": 1441164426,
+            "artist": "The Beatles",
+            "title": "Abbey Road (Remastered)",
+            "status": "retenu",
+            "reason": "Album marquant de The Beatles ; extrait : Here Comes the Sun.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1969
+          }
+        ],
+        "1975": [
+          {
+            "id": 1440861160,
+            "artist": "ABBA",
+            "title": "ABBA (Bonus Track Version)",
+            "status": "retenu",
+            "reason": "Album marquant de ABBA ; extrait : Mamma Mia.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1975
+          },
+          {
+            "id": 6781023399,
+            "artist": "Queen",
+            "title": "A Night At The Opera",
+            "status": "retenu",
+            "reason": "Album marquant de Queen ; extrait : Bohemian Rhapsody.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1975
+          }
+        ],
+        "1976": [
+          {
+            "id": 1440820126,
+            "artist": "ABBA",
+            "title": "Arrival (Bonus Track Version)",
+            "status": "retenu",
+            "reason": "Album marquant de ABBA ; extrait : Dancing Queen.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1976
+          }
+        ],
+        "1977": [
+          {
+            "id": 1440821028,
+            "artist": "ABBA",
+            "title": "ABBA: The Album",
+            "status": "retenu",
+            "reason": "Album marquant de ABBA ; extrait : The Name of the Game.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1977
+          },
+          {
+            "id": 6781074739,
+            "artist": "Queen",
+            "title": "News Of The World",
+            "status": "retenu",
+            "reason": "Album marquant de Queen ; extrait : We Will Rock You.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1977
+          },
+          {
+            "id": 1440810369,
+            "artist": "Sex Pistols",
+            "title": "Never Mind the Bollocks, Here's the Sex Pistols",
+            "status": "retenu",
+            "reason": "Album marquant de Sex Pistols ; extrait : Anarchy In the U.K..",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1977
+          }
+        ],
+        "1980": [
+          {
+            "id": 1440823811,
+            "artist": "ABBA",
+            "title": "Super Trouper (Bonus Track Version)",
+            "status": "retenu",
+            "reason": "Album marquant de ABBA ; extrait : The Winner Takes It All.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1980
+          }
+        ],
+        "1995": [
+          {
+            "id": 310505551,
+            "artist": "Michael Jackson",
+            "title": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+            "status": "retenu",
+            "reason": "Album marquant de Michael Jackson ; extrait : Earth Song.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1995
+          },
+          {
+            "id": 1517447039,
+            "artist": "Oasis",
+            "title": "(What's the Story) Morning Glory?",
+            "status": "retenu",
+            "reason": "Album marquant de Oasis ; extrait : Wonderwall.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1995
+          }
+        ],
+        "2000": [
+          {
+            "id": 1122782080,
+            "artist": "Coldplay",
+            "title": "Parachutes",
+            "status": "retenu",
+            "reason": "Album marquant de Coldplay ; extrait : Yellow.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 2000
+          }
+        ],
+        "2002": [
+          {
+            "id": 1122775993,
+            "artist": "Coldplay",
+            "title": "A Rush of Blood to the Head",
+            "status": "retenu",
+            "reason": "Album marquant de Coldplay ; extrait : Clocks.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 2002
+          }
+        ],
+        "1979": [
+          {
+            "id": 1065975633,
+            "artist": "Pink Floyd",
+            "title": "The Wall",
+            "status": "retenu",
+            "reason": "Album marquant de Pink Floyd ; extrait : Comfortably Numb.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1979
+          }
+        ],
+        "1997": [
+          {
+            "id": 1097861387,
+            "artist": "Radiohead",
+            "title": "OK Computer",
+            "status": "retenu",
+            "reason": "Album marquant de Radiohead ; extrait : Karma Police.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1997
+          }
+        ],
+        "1994": [
+          {
+            "id": 1828830621,
+            "artist": "The Cranberries",
+            "title": "No Need To Argue (2025 Remastered)",
+            "status": "retenu",
+            "reason": "Album marquant de The Cranberries ; extrait : Zombie (2025 Remastered).",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1994
+          }
+        ]
+      }
+    }
+  }
+}

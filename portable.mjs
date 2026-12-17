@@ -1,0 +1,13 @@
+import {readFileSync as read, writeFileSync as write} from 'node:fs'
+const html = read('dist/index.html','utf8')
+const data = (file,type) => 'data:'+type+';base64,'+read('dist'+file).toString('base64')
+const logo = data('/vinyle.svg','image/svg+xml')
+const css = read('dist'+html.match(/stylesheet" crossorigin href="([^"]+)/)[1],'utf8')
+  .replace(/\/assets\/[\w.-]+\.woff2/g,f=>data(f,'font/woff2'))
+const js = read('dist'+html.match(/crossorigin src="([^"]+)/)[1],'utf8')
+  .replaceAll('/vinyle.svg',logo).replace(/<\/script/gi,'<\\/script')
+const page = html.replace(/<script type="module".*?<\/script>/,'')
+  .replace(/<link rel="stylesheet".*?>/,()=>'<style>'+css+'</style>')
+  .replaceAll('/vinyle.svg',logo)
+  .replace('</body>',()=>'<script>(()=>{'+js+'})()</script></body>')
+write('Sauve-le-Son.html',page)

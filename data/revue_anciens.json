@@ -1,0 +1,2254 @@
+{
+  "description": "Choix éditoriaux pour les ajouts anciens ; les notes ne prétendent pas couvrir tout le catalogue.",
+  "themes": {
+    "fr_pop": {
+      "songs": {
+        "1960": [
+          {
+            "id": 696432219,
+            "artist": "Édith Piaf",
+            "title": "Non, Je Ne Regrette Rien (.)",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Édith Piaf.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1960
+          }
+        ],
+        "1962": [
+          {
+            "id": 313845554,
+            "artist": "Françoise Hardy",
+            "title": "Tous Les Garçons Et Les Filles (Slow)",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Françoise Hardy.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1962
+          }
+        ],
+        "1963": [
+          {
+            "id": 1633976090,
+            "artist": "Jean Ferrat",
+            "title": "Nuit et brouillard",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Jean Ferrat.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1963
+          },
+          {
+            "id": 1750210346,
+            "artist": "Charles Aznavour",
+            "title": "La Mamma",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Charles Aznavour.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1963
+          }
+        ],
+        "1965": [
+          {
+            "id": 1743413442,
+            "artist": "Charles Aznavour",
+            "title": "La bohème",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Charles Aznavour.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1965
+          },
+          {
+            "id": 1440651855,
+            "artist": "Jacques Brel",
+            "title": "Ces gens-là",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Jacques Brel.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1965
+          }
+        ],
+        "1966": [
+          {
+            "id": 531710128,
+            "artist": "Jacques Dutronc",
+            "title": "Et moi, et moi, et moi",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Jacques Dutronc.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1966
+          }
+        ],
+        "1968": [
+          {
+            "id": 271049029,
+            "artist": "Jacques Dutronc",
+            "title": "Il est cinq heures, Paris s'éveille",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Jacques Dutronc.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1968
+          },
+          {
+            "id": 1440652008,
+            "artist": "Jacques Brel",
+            "title": "Vesoul",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Jacques Brel.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1968
+          },
+          {
+            "id": 1443131447,
+            "artist": "Brigitte Bardot & Serge Gainsbourg",
+            "title": "Bonnie And Clyde",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Serge Gainsbourg.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1968
+          }
+        ],
+        "1969": [
+          {
+            "id": 1396312194,
+            "artist": "Serge Gainsbourg & Jane Birkin",
+            "title": "Je t'aime moi non plus",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Serge Gainsbourg.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1969
+          },
+          {
+            "id": 1714503905,
+            "artist": "Joe Dassin",
+            "title": "Les Champs-Elysées",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Joe Dassin.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1969
+          },
+          {
+            "id": 1478126981,
+            "artist": "Johnny Hallyday",
+            "title": "Que je t'aime (Version mono originale)",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Johnny Hallyday.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1969
+          }
+        ],
+        "1971": [
+          {
+            "id": 1722646921,
+            "artist": "Les Poppys",
+            "title": "Non, non rien n’a changé",
+            "status": "retenu",
+            "reason": "Sortie en 1971. Titre retenu pour sa place dans la mémoire populaire.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1971
+          }
+        ],
+        "1972": [
+          {
+            "id": 1444161627,
+            "artist": "Michel Polnareff",
+            "title": "On ira tous au paradis",
+            "status": "retenu",
+            "reason": "Album Polnarévolution, 1972. Titre retenu pour sa place dans la mémoire populaire.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1972
+          }
+        ],
+        "1974": [
+          {
+            "id": 543059306,
+            "artist": "France Gall",
+            "title": "La déclaration d’amour",
+            "status": "retenu",
+            "reason": "Single de 1974, avant l’album de 1976. Titre retenu pour sa place dans la mémoire populaire.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1974
+          },
+          {
+            "id": 1444069780,
+            "artist": "Daniel Guichard",
+            "title": "Mon vieux",
+            "status": "retenu",
+            "reason": "Interprétation de Daniel Guichard parue en 1974. Titre retenu pour sa place dans la mémoire populaire.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1974
+          }
+        ],
+        "1975": [
+          {
+            "id": 1863397673,
+            "artist": "Michel Delpech",
+            "title": "Quand j’étais chanteur",
+            "status": "retenu",
+            "reason": "Sur l’album Quand j’étais chanteur en 1975 ; succès en 1976. Titre retenu pour sa place dans la mémoire populaire.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1975
+          }
+        ],
+        "1977": [
+          {
+            "id": 1444027951,
+            "artist": "Michel Polnareff",
+            "title": "Lettre à France",
+            "status": "retenu",
+            "reason": "Single original de 1977. Titre retenu pour sa place dans la mémoire populaire.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1977
+          }
+        ],
+        "1978": [
+          {
+            "id": 260806285,
+            "artist": "Joe Dassin",
+            "title": "Dans les yeux d’Émilie",
+            "status": "retenu",
+            "reason": "Sur l’album Les Femmes de ma vie de 1978. Titre retenu pour sa place dans la mémoire populaire.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1978
+          }
+        ],
+        "1980": [
+          {
+            "id": 253539651,
+            "artist": "Trust",
+            "title": "Antisocial",
+            "status": "retenu",
+            "reason": "Titre marquant conservé de l’ancienne sélection française ; extrait de l’édition indiquée.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1980
+          },
+          {
+            "id": 1444067675,
+            "artist": "Eddy Mitchell",
+            "title": "Couleur menthe à l’eau",
+            "status": "retenu",
+            "reason": "Sur l’album Happy Birthday de 1980. Titre retenu pour sa place dans la mémoire populaire.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1980
+          }
+        ],
+        "1981": [
+          {
+            "id": 65783879,
+            "artist": "Hervé Cristiani",
+            "title": "Il est libre Max",
+            "status": "retenu",
+            "reason": "Sur l’album Il est libre Max de 1981. Titre retenu pour sa place dans la mémoire populaire.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1981
+          }
+        ],
+        "1983": [
+          {
+            "id": 481621999,
+            "artist": "Jakie Quartz",
+            "title": "Mise au point",
+            "status": "retenu",
+            "reason": "Single original de 1983. Titre retenu pour sa place dans la mémoire populaire.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1983
+          }
+        ],
+        "1984": [
+          {
+            "id": 1444058073,
+            "artist": "Gilbert Montagné",
+            "title": "Les sunlights des tropiques",
+            "status": "retenu",
+            "reason": "Sur l’album Liberté de 1984, avant le single de 1985. Titre retenu pour sa place dans la mémoire populaire.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1984
+          }
+        ],
+        "1986": [
+          {
+            "id": 322582070,
+            "artist": "Images",
+            "title": "Les démons de minuit",
+            "status": "retenu",
+            "reason": "Single original de 1986. Titre retenu pour sa place dans la mémoire populaire.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1986
+          }
+        ],
+        "1987": [
+          {
+            "id": 816733884,
+            "artist": "Claude Nougaro",
+            "title": "Nougayork",
+            "status": "retenu",
+            "reason": "Sur l’album Nougayork en 1987. Titre retenu pour sa place dans la mémoire populaire.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1987
+          }
+        ],
+        "1988": [
+          {
+            "id": 1443793588,
+            "artist": "Mylène Farmer",
+            "title": "Sans logique",
+            "status": "retenu",
+            "reason": "Sur l’album Ainsi soit je… en 1988, avant le single de 1989. Titre retenu pour sa place dans la mémoire populaire.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1988
+          }
+        ],
+        "1991": [
+          {
+            "id": 696519685,
+            "artist": "IAM",
+            "title": "Planète Mars",
+            "status": "retenu",
+            "reason": "Titre marquant conservé de l’ancienne sélection française ; extrait de l’édition indiquée.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1991
+          },
+          {
+            "id": 1119336854,
+            "artist": "Suprême NTM",
+            "title": "Le monde de demain",
+            "status": "retenu",
+            "reason": "Titre marquant conservé de l’ancienne sélection française ; extrait de l’édition indiquée.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1991
+          }
+        ],
+        "1992": [
+          {
+            "id": 1566382631,
+            "artist": "Khaled",
+            "title": "Didi",
+            "status": "retenu",
+            "reason": "Titre marquant conservé de l’ancienne sélection française ; extrait de l’édition indiquée.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1992
+          }
+        ],
+        "1993": [
+          {
+            "id": 723627634,
+            "artist": "Guru",
+            "title": "Le Bien, Le Mal",
+            "status": "retenu",
+            "reason": "Titre marquant conservé de l’ancienne sélection française ; extrait de l’édition indiquée.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1993
+          },
+          {
+            "id": 1524828309,
+            "artist": "Regg’Lyss",
+            "title": "Mets de l’huile !",
+            "status": "retenu",
+            "reason": "Titre marquant conservé de l’ancienne sélection française ; extrait de l’édition indiquée.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1993
+          }
+        ],
+        "1996": [
+          {
+            "id": 1444006076,
+            "artist": "Khaled",
+            "title": "Aicha",
+            "status": "retenu",
+            "reason": "Titre marquant conservé de l’ancienne sélection française ; extrait de l’édition indiquée.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1996
+          },
+          {
+            "id": 1092775498,
+            "artist": "Doc Gynéco",
+            "title": "Nirvana",
+            "status": "retenu",
+            "reason": "Titre marquant conservé de l’ancienne sélection française ; extrait de l’édition indiquée.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1996
+          }
+        ],
+        "1998": [
+          {
+            "id": 273708904,
+            "artist": "Suprême NTM",
+            "title": "Laisse pas traîner ton fils",
+            "status": "retenu",
+            "reason": "Titre marquant conservé de l’ancienne sélection française ; extrait de l’édition indiquée.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1998
+          }
+        ],
+        "1999": [
+          {
+            "id": 1794374384,
+            "artist": "113 & Rim’K",
+            "title": "Tonton du bled",
+            "status": "retenu",
+            "reason": "Titre marquant conservé de l’ancienne sélection française ; extrait de l’édition indiquée.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1999
+          }
+        ],
+        "2000": [
+          {
+            "id": 1443997358,
+            "artist": "Disiz",
+            "title": "J’pète Les Plombs",
+            "status": "retenu",
+            "reason": "Titre marquant conservé de l’ancienne sélection française ; extrait de l’édition indiquée.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 2000
+          }
+        ],
+        "2001": [
+          {
+            "id": 142237996,
+            "artist": "MC Solaar",
+            "title": "Solaar pleure",
+            "status": "retenu",
+            "reason": "Titre marquant conservé de l’ancienne sélection française ; extrait de l’édition indiquée.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 2001
+          }
+        ],
+        "2003": [
+          {
+            "id": 486495719,
+            "artist": "Sniper",
+            "title": "Gravé dans la roche",
+            "status": "retenu",
+            "reason": "Titre marquant conservé de l’ancienne sélection française ; extrait de l’édition indiquée.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 2003
+          }
+        ],
+        "2004": [
+          {
+            "id": 1534140438,
+            "artist": "Sinsémilia",
+            "title": "Tout le bonheur du monde",
+            "status": "retenu",
+            "reason": "Sur Debout, les yeux ouverts en 2004, avant le single de 2005. Titre retenu pour sa place dans la mémoire populaire.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 2004
+          },
+          {
+            "id": 255114040,
+            "artist": "Amel Bent",
+            "title": "Ma Philosophie",
+            "status": "retenu",
+            "reason": "Sur Un jour d’été en 2004, avant le succès de 2005. Titre retenu pour sa place dans la mémoire populaire.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 2004
+          }
+        ],
+        "2006": [
+          {
+            "id": 1442232763,
+            "artist": "Booba",
+            "title": "Boulbi",
+            "status": "retenu",
+            "reason": "Titre marquant conservé de l’ancienne sélection française ; extrait de l’édition indiquée.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 2006
+          }
+        ],
+        "2008": [
+          {
+            "id": 1683084875,
+            "artist": "Zaho",
+            "title": "C’est chelou",
+            "status": "retenu",
+            "reason": "Titre marquant conservé de l’ancienne sélection française ; extrait de l’édition indiquée.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 2008
+          }
+        ]
+      },
+      "albums": {
+        "1968": [
+          {
+            "id": 1443130618,
+            "artist": "Serge Gainsbourg",
+            "title": "Initials B.B.",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Serge Gainsbourg. Extrait : Bonnie And Clyde.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1968
+          }
+        ],
+        "1974": [
+          {
+            "id": 1434434889,
+            "artist": "Christophe",
+            "title": "Les mots bleus",
+            "status": "retenu",
+            "reason": "Album retenu pour sa place durable dans l’histoire de la musique ; extrait : Les mots bleus.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1974
+          },
+          {
+            "id": 1442237333,
+            "artist": "Michel Delpech",
+            "title": "Michel Delpech",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Michel Delpech. Extrait : Le Chasseur.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1974
+          }
+        ],
+        "1975": [
+          {
+            "id": 1863397417,
+            "artist": "Michel Delpech",
+            "title": "Quand j'étais chanteur",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Michel Delpech. Extrait : Quand j'étais chanteur.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1975
+          }
+        ],
+        "1976": [
+          {
+            "id": 1522274014,
+            "artist": "Cerrone",
+            "title": "Love In C Minor - EP",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Cerrone. Extrait : Love in C Minor.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1976
+          }
+        ],
+        "1977": [
+          {
+            "id": 1055763940,
+            "artist": "Téléphone",
+            "title": "Telephone (Remasterisé en 2015)",
+            "status": "retenu",
+            "reason": "Album de chanson ou de pop française retenu pour sa place dans le répertoire de Téléphone. Extrait : Hygiaphone (Remasterisé en 2015).",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1977
+          }
+        ],
+        "1980": [
+          {
+            "id": 253539618,
+            "artist": "Trust",
+            "title": "Répression",
+            "status": "retenu",
+            "reason": "Album de chanson ou de pop française retenu pour sa place dans le répertoire de Trust. Extrait : Antisocial.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1980
+          },
+          {
+            "id": 1444067468,
+            "artist": "Eddy Mitchell",
+            "title": "Happy Birthday",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Eddy Mitchell. Extrait : Couleur menthe à l'eau.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1980
+          }
+        ],
+        "1981": [
+          {
+            "id": 253565088,
+            "artist": "Jean-Jacques Goldman",
+            "title": "À l'envers",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Jean-Jacques Goldman. Extrait : Il suffira d'un signe.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1981
+          }
+        ],
+        "1988": [
+          {
+            "id": 1244798324,
+            "artist": "Mano Negra",
+            "title": "Patchanka",
+            "status": "retenu",
+            "reason": "Album de chanson ou de pop française retenu pour sa place dans le répertoire de Mano Negra. Extrait : Mala Vida.",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1988
+          }
+        ],
+        "1990": [
+          {
+            "id": 6806377573,
+            "artist": "Jean-Michel Jarre",
+            "title": "Waiting for Cousteau (2015 Remaster)",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Jean-Michel Jarre. Extrait : Calypso (2015 Remaster).",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1990
+          }
+        ],
+        "1992": [
+          {
+            "id": 1566382464,
+            "artist": "Khaled",
+            "title": "Khaled",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Khaled. Extrait : Didi.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1992
+          }
+        ],
+        "1996": [
+          {
+            "id": 1444006062,
+            "artist": "Khaled",
+            "title": "Sahra",
+            "status": "retenu",
+            "reason": "Album de chanson ou de pop française retenu pour sa place dans le répertoire de Khaled. Extrait : Aicha (version mixte).",
+            "criteria": [
+              "classique populaire"
+            ],
+            "releaseYear": 1996
+          }
+        ],
+        "1997": [
+          {
+            "id": 698793153,
+            "artist": "IAM",
+            "title": "L'école du micro d'argent",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de IAM. Extrait : Demain, c'est loin.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1997
+          }
+        ],
+        "1998": [
+          {
+            "id": 273708815,
+            "artist": "Suprême NTM",
+            "title": "Suprême NTM",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Suprême NTM. Extrait : Laisse pas traîner ton fils.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1998
+          }
+        ],
+        "2000": [
+          {
+            "id": 1391459730,
+            "artist": "Alizée",
+            "title": "Gourmandises",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Alizée. Extrait : Moi... Lolita.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 2000
+          }
+        ],
+        "2002": [
+          {
+            "id": 1442503986,
+            "artist": "Calogero",
+            "title": "Calogero",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Calogero. Extrait : En apesanteur.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 2002
+          }
+        ],
+        "2004": [
+          {
+            "id": 1534139902,
+            "artist": "Sinsémilia",
+            "title": "Debout les yeux ouverts",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Sinsémilia. Extrait : Tout le bonheur du monde.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 2004
+          },
+          {
+            "id": 1674898186,
+            "artist": "Bruno Coulais & Les Petits Chanteurs de Saint-Marc",
+            "title": "Les Choristes (Bande originale du film)",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Bruno Coulais & Les Petits Chanteurs de Saint-Marc. Extrait : Vois sur ton chemin.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 2004
+          }
+        ],
+        "2006": [
+          {
+            "id": 1440891702,
+            "artist": "Grand Corps Malade",
+            "title": "Midi 20",
+            "status": "retenu",
+            "reason": "Album retenu pour sa place durable dans l’histoire de la musique ; extrait : Saint-Denis.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 2006
+          }
+        ],
+        "2007": [
+          {
+            "id": 259751732,
+            "artist": "Justice",
+            "title": "Justice",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Justice. Extrait : D.A.N.C.E.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 2007
+          }
+        ]
+      }
+    },
+    "world_pop": {
+      "songs": {
+        "1961": [
+          {
+            "id": 1373180796,
+            "artist": "Ben E. King",
+            "title": "Stand By Me",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Ben E. King.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1961
+          }
+        ],
+        "1965": [
+          {
+            "id": 1706514941,
+            "artist": "The Rolling Stones",
+            "title": "(I Can't Get No) Satisfaction",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de The Rolling Stones.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1965
+          }
+        ],
+        "1966": [
+          {
+            "id": 1440783609,
+            "artist": "The Rolling Stones",
+            "title": "Paint It Black (Mono)",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de The Rolling Stones.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1966
+          },
+          {
+            "id": 1442882749,
+            "artist": "The Beach Boys",
+            "title": "Good Vibrations",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de The Beach Boys.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1966
+          }
+        ],
+        "1967": [
+          {
+            "id": 1401146921,
+            "artist": "Aretha Franklin",
+            "title": "Respect",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Aretha Franklin.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1967
+          },
+          {
+            "id": 357865143,
+            "artist": "The Jimi Hendrix Experience",
+            "title": "Purple Haze",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Jimi Hendrix.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1967
+          },
+          {
+            "id": 1509083617,
+            "artist": "Louis Armstrong",
+            "title": "What a Wonderful World (Single Version)",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Louis Armstrong.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1967
+          }
+        ],
+        "1968": [
+          {
+            "id": 1355663191,
+            "artist": "Otis Redding",
+            "title": "(Sittin' On) The Dock of the Bay",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Otis Redding.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1968
+          },
+          {
+            "id": 1418233773,
+            "artist": "Marvin Gaye",
+            "title": "I Heard It Through the Grapevine",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Marvin Gaye.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1968
+          }
+        ],
+        "1969": [
+          {
+            "id": 1585226005,
+            "artist": "Jackson 5",
+            "title": "I Want You Back",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de The Jackson 5.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1969
+          }
+        ],
+        "1970": [
+          {
+            "id": 1443087486,
+            "artist": "Derek & The Dominos & Eric Clapton",
+            "title": "Layla",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Derek & The Dominos.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1970
+          }
+        ],
+        "1971": [
+          {
+            "id": 1440853776,
+            "artist": "John Lennon",
+            "title": "Imagine",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de John Lennon.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1971
+          },
+          {
+            "id": 1538081594,
+            "artist": "Marvin Gaye",
+            "title": "What's Going On",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Marvin Gaye.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1971
+          }
+        ],
+        "1972": [
+          {
+            "id": 1444967511,
+            "artist": "Stevie Wonder",
+            "title": "Superstition",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Stevie Wonder.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1972
+          }
+        ],
+        "1973": [
+          {
+            "id": 1440649488,
+            "artist": "Elton John",
+            "title": "Bennie and the Jets",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Elton John.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1973
+          }
+        ],
+        "1975": [
+          {
+            "id": 310730214,
+            "artist": "Bruce Springsteen",
+            "title": "Born to Run",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Bruce Springsteen.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1975
+          }
+        ],
+        "1976": [
+          {
+            "id": 635770202,
+            "artist": "Eagles",
+            "title": "Hotel California",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Eagles.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1976
+          }
+        ],
+        "1977": [
+          {
+            "id": 1445669633,
+            "artist": "Bee Gees",
+            "title": "Stayin' Alive",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Bee Gees.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1977
+          },
+          {
+            "id": 594061856,
+            "artist": "Fleetwood Mac",
+            "title": "Dreams",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Fleetwood Mac.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1977
+          },
+          {
+            "id": 1443007884,
+            "artist": "Donna Summer",
+            "title": "I Feel Love",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Donna Summer.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1977
+          }
+        ],
+        "1979": [
+          {
+            "id": 647980912,
+            "artist": "The Clash",
+            "title": "London Calling (2012 Mix)",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de The Clash.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1979
+          },
+          {
+            "id": 1444090128,
+            "artist": "The Buggles",
+            "title": "Video Killed the Radio Star",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de The Buggles.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1979
+          }
+        ],
+        "1980": [
+          {
+            "id": 576003082,
+            "artist": "AC/DC",
+            "title": "Back In Black",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de AC/DC.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1980
+          },
+          {
+            "id": 439593478,
+            "artist": "Joy Division",
+            "title": "Love Will Tear Us Apart",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Joy Division.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1980
+          }
+        ],
+        "1981": [
+          {
+            "id": 6781075466,
+            "artist": "Queen",
+            "title": "Under Pressure (feat. David Bowie)",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Queen & David Bowie.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1981
+          }
+        ],
+        "1982": [
+          {
+            "id": 185717604,
+            "artist": "Toto",
+            "title": "Africa",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Toto.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1982
+          }
+        ],
+        "1985": [
+          {
+            "id": 383431448,
+            "artist": "a-ha",
+            "title": "Take On Me",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de a-ha.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1985
+          },
+          {
+            "id": 1440912599,
+            "artist": "Dire Straits",
+            "title": "Money For Nothing (Edit)",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Dire Straits.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1985
+          }
+        ],
+        "1986": [
+          {
+            "id": 206153937,
+            "artist": "Europe",
+            "title": "The Final Countdown",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Europe.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1986
+          },
+          {
+            "id": 254344996,
+            "artist": "Run-DMC",
+            "title": "Walk This Way (feat. Aerosmith)",
+            "status": "retenu",
+            "reason": "Morceau rap à forte portée populaire, déjà présent dans le thème rap mondial.",
+            "criteria": [
+              "succès durable",
+              "rap grand public"
+            ],
+            "releaseYear": 1986
+          }
+        ],
+        "1987": [
+          {
+            "id": 1445668000,
+            "artist": "U2",
+            "title": "With or Without You",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de U2.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1987
+          }
+        ],
+        "1988": [
+          {
+            "id": 6807970004,
+            "artist": "Pixies",
+            "title": "Where Is My Mind?",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Pixies.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1988
+          }
+        ],
+        "1989": [
+          {
+            "id": 1440932982,
+            "artist": "The Cure",
+            "title": "Lovesong",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de The Cure.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1989
+          }
+        ],
+        "1991": [
+          {
+            "id": 1571988360,
+            "artist": "Metallica",
+            "title": "Enter Sandman (Radio Edit)",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Metallica.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1991
+          }
+        ],
+        "1992": [
+          {
+            "id": 339316685,
+            "artist": "Whitney Houston",
+            "title": "I Will Always Love You",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Whitney Houston.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1992
+          }
+        ],
+        "1994": [
+          {
+            "id": 585108354,
+            "artist": "Mariah Carey",
+            "title": "All I Want For Christmas Is You",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Mariah Carey.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1994
+          }
+        ],
+        "1995": [
+          {
+            "id": 1604646670,
+            "artist": "Coolio",
+            "title": "Gangsta's Paradise (feat. L.V.)",
+            "status": "retenu",
+            "reason": "Morceau rap à forte portée populaire, déjà présent dans le thème rap mondial.",
+            "criteria": [
+              "succès durable",
+              "rap grand public"
+            ],
+            "releaseYear": 1995
+          }
+        ],
+        "1996": [
+          {
+            "id": 1573849255,
+            "artist": "Spice Girls",
+            "title": "Wannabe",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Spice Girls.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1996
+          }
+        ],
+        "1997": [
+          {
+            "id": 906888487,
+            "artist": "The Notorious B.I.G.",
+            "title": "Hypnotize",
+            "status": "retenu",
+            "reason": "Morceau rap à forte portée populaire, déjà présent dans le thème rap mondial.",
+            "criteria": [
+              "succès durable",
+              "rap grand public"
+            ],
+            "releaseYear": 1997
+          }
+        ],
+        "1998": [
+          {
+            "id": 843678131,
+            "artist": "Britney Spears",
+            "title": "...Baby One More Time",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Britney Spears.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1998
+          },
+          {
+            "id": 1276760748,
+            "artist": "Lauryn Hill",
+            "title": "Doo Wop (That Thing)",
+            "status": "retenu",
+            "reason": "Morceau rap à forte portée populaire, déjà présent dans le thème rap mondial.",
+            "criteria": [
+              "succès durable",
+              "rap grand public"
+            ],
+            "releaseYear": 1998
+          }
+        ],
+        "1999": [
+          {
+            "id": 947701035,
+            "artist": "Red Hot Chili Peppers",
+            "title": "Californication",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Red Hot Chili Peppers.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1999
+          }
+        ],
+        "2001": [
+          {
+            "id": 939589925,
+            "artist": "Gorillaz",
+            "title": "Clint Eastwood",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Gorillaz.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 2001
+          }
+        ],
+        "2003": [
+          {
+            "id": 1533513537,
+            "artist": "The White Stripes",
+            "title": "Seven Nation Army",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de The White Stripes.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 2003
+          }
+        ],
+        "2005": [
+          {
+            "id": 850583586,
+            "artist": "Gorillaz",
+            "title": "Feel Good Inc",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Gorillaz.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 2005
+          }
+        ],
+        "2006": [
+          {
+            "id": 1440856220,
+            "artist": "Amy Winehouse",
+            "title": "Rehab",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Amy Winehouse.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 2006
+          }
+        ],
+        "2009": [
+          {
+            "id": 1444396356,
+            "artist": "Lady Gaga",
+            "title": "Bad Romance (Radio Edit)",
+            "status": "retenu",
+            "reason": "Choix éditorial : chanson retenue pour son importance durable dans le répertoire de Lady Gaga.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 2009
+          }
+        ]
+      },
+      "albums": {
+        "1967": [
+          {
+            "id": 357864586,
+            "artist": "The Jimi Hendrix Experience",
+            "title": "Are You Experienced",
+            "status": "retenu",
+            "reason": "Album retenu pour sa place durable dans l’histoire de la musique ; extrait : Purple Haze.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1967
+          }
+        ],
+        "1971": [
+          {
+            "id": 1538081586,
+            "artist": "Marvin Gaye",
+            "title": "What's Going On",
+            "status": "retenu",
+            "reason": "Album retenu pour sa place durable dans l’histoire de la musique ; extrait : What's Going On.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1971
+          }
+        ],
+        "1972": [
+          {
+            "id": 1440872228,
+            "artist": "The Rolling Stones",
+            "title": "Exile On Main Street (2010 Remaster)",
+            "status": "retenu",
+            "reason": "Album retenu pour sa place durable dans l’histoire de la musique ; extrait : Tumbling Dice.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1972
+          }
+        ],
+        "1975": [
+          {
+            "id": 310730204,
+            "artist": "Bruce Springsteen",
+            "title": "Born to Run",
+            "status": "retenu",
+            "reason": "Album retenu pour sa place durable dans l’histoire de la musique ; extrait : Born to Run.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1975
+          }
+        ],
+        "1978": [
+          {
+            "id": 726230233,
+            "artist": "Kate Bush",
+            "title": "The Kick Inside",
+            "status": "retenu",
+            "reason": "Album retenu pour sa place durable dans l’histoire de la musique ; extrait : Wuthering Heights.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1978
+          },
+          {
+            "id": 693606397,
+            "artist": "Gerry Rafferty",
+            "title": "City to City",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Gerry Rafferty. Extrait : Baker Street.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1978
+          },
+          {
+            "id": 1440844625,
+            "artist": "Jim Jacobs & Warren Casey, John Travolta & Olivia Newton-John",
+            "title": "Grease (The Original Soundtrack from the Motion Picture)",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Jim Jacobs & Warren Casey, John Travolta & Olivia Newton-John. Extrait : You're the One That I Want.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1978
+          }
+        ],
+        "1979": [
+          {
+            "id": 333589490,
+            "artist": "Sister Sledge",
+            "title": "We Are Family (1995 Remaster)",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Sister Sledge. Extrait : We Are Family (1995 Remaster).",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1979
+          },
+          {
+            "id": 1880517855,
+            "artist": "Supertramp",
+            "title": "Breakfast In America (Remastered 2026)",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Supertramp. Extrait : The Logical Song (Remastered 2026).",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1979
+          },
+          {
+            "id": 1440816296,
+            "artist": "ABBA",
+            "title": "Voulez-Vous (Bonus Track Version)",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de ABBA. Extrait : Gimme! Gimme! Gimme! (A Man After Midnight).",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1979
+          }
+        ],
+        "1980": [
+          {
+            "id": 1440637146,
+            "artist": "The Police",
+            "title": "Zenyatta Mondatta (Remastered)",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de The Police. Extrait : Don't Stand So Close to Me (Remastered 2003).",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1980
+          }
+        ],
+        "1981": [
+          {
+            "id": 1076060805,
+            "artist": "Phil Collins",
+            "title": "Face Value (Remastered)",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Phil Collins. Extrait : In the Air Tonight.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1981
+          },
+          {
+            "id": 1640102583,
+            "artist": "Journey",
+            "title": "Escape (2022 Remaster)",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Journey. Extrait : Don't Stop Believin'  (2022 Remaster).",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1981
+          }
+        ],
+        "1983": [
+          {
+            "id": 1475002920,
+            "artist": "David Bowie",
+            "title": "Let's Dance (2018 Remaster)",
+            "status": "retenu",
+            "reason": "Album retenu pour sa place durable dans l’histoire de la musique ; extrait : Let's Dance.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1983
+          },
+          {
+            "id": 1440673959,
+            "artist": "The Police",
+            "title": "Synchronicity (Remastered 2003)",
+            "status": "retenu",
+            "reason": "Album retenu pour sa place durable dans l’histoire de la musique ; extrait : Every Breath You Take (Remastered 2003).",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1983
+          }
+        ],
+        "1984": [
+          {
+            "id": 995303638,
+            "artist": "Tina Turner",
+            "title": "Private Dancer (2015 Remaster)",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Tina Turner. Extrait : What's Love Got to Do with It (2015 Remaster).",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1984
+          }
+        ],
+        "1986": [
+          {
+            "id": 260336005,
+            "artist": "Prince & The Revolution",
+            "title": "Parade (Music from the Motion Picture Under the Cherry Moon)",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Prince & The Revolution. Extrait : Kiss.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1986
+          }
+        ],
+        "1987": [
+          {
+            "id": 395918916,
+            "artist": "George Michael",
+            "title": "Faith (2010 Remastered)",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de George Michael. Extrait : I Want Your Sex, Pts. 1 & 2.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1987
+          }
+        ],
+        "1988": [
+          {
+            "id": 6807969853,
+            "artist": "Pixies",
+            "title": "Surfer Rosa",
+            "status": "retenu",
+            "reason": "Album retenu pour sa place durable dans l’histoire de la musique ; extrait : Where Is My Mind?.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1988
+          },
+          {
+            "id": 1440837788,
+            "artist": "Public Enemy",
+            "title": "It Takes a Nation of Millions to Hold Us Back",
+            "status": "retenu",
+            "reason": "Album de rap majeur dont le succès ou l’influence dépasse sa scène ; déjà présent dans le thème rap mondial.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1988
+          }
+        ],
+        "1989": [
+          {
+            "id": 1673853423,
+            "artist": "De La Soul",
+            "title": "3 Feet High and Rising",
+            "status": "retenu",
+            "reason": "Album de rap majeur dont le succès ou l’influence dépasse sa scène ; déjà présent dans le thème rap mondial.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1989
+          }
+        ],
+        "1991": [
+          {
+            "id": 1440945025,
+            "artist": "R.E.M.",
+            "title": "Out of Time (2016 Remaster)",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de R.E.M.. Extrait : Losing My Religion.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1991
+          }
+        ],
+        "1992": [
+          {
+            "id": 1668460963,
+            "artist": "Dr. Dre",
+            "title": "The Chronic",
+            "status": "retenu",
+            "reason": "Album de rap majeur dont le succès ou l’influence dépasse sa scène ; déjà présent dans le thème rap mondial.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1992
+          }
+        ],
+        "1993": [
+          {
+            "id": 1710796796,
+            "artist": "Snoop Dogg",
+            "title": "Doggystyle (30th Anniversary Edition)",
+            "status": "retenu",
+            "reason": "Album de rap majeur dont le succès ou l’influence dépasse sa scène ; déjà présent dans le thème rap mondial.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1993
+          }
+        ],
+        "1994": [
+          {
+            "id": 204669326,
+            "artist": "The Notorious B.I.G.",
+            "title": "Ready to Die (The Remaster)",
+            "status": "retenu",
+            "reason": "Album de rap majeur dont le succès ou l’influence dépasse sa scène ; déjà présent dans le thème rap mondial.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1994
+          },
+          {
+            "id": 662324135,
+            "artist": "Nas",
+            "title": "Illmatic",
+            "status": "retenu",
+            "reason": "Album de rap majeur dont le succès ou l’influence dépasse sa scène ; déjà présent dans le thème rap mondial.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1994
+          },
+          {
+            "id": 1445732923,
+            "artist": "Elton John & Tim Rice, Hans Zimmer",
+            "title": "The Lion King (Original Motion Picture Soundtrack)",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Elton John & Tim Rice, Hans Zimmer. Extrait : Can You Feel the Love Tonight.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1994
+          }
+        ],
+        "1995": [
+          {
+            "id": 1715762264,
+            "artist": "Alanis Morissette",
+            "title": "Jagged Little Pill (2015 Remaster)",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Alanis Morissette. Extrait : Hand in My Pocket.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1995
+          }
+        ],
+        "1996": [
+          {
+            "id": 1588480719,
+            "artist": "2Pac",
+            "title": "All Eyez On Me",
+            "status": "retenu",
+            "reason": "Album de rap majeur dont le succès ou l’influence dépasse sa scène ; déjà présent dans le thème rap mondial.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1996
+          }
+        ],
+        "1997": [
+          {
+            "id": 906888433,
+            "artist": "The Notorious B.I.G.",
+            "title": "Life After Death (2014 Remaster)",
+            "status": "retenu",
+            "reason": "Album de rap majeur dont le succès ou l’influence dépasse sa scène ; déjà présent dans le thème rap mondial.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1997
+          }
+        ],
+        "1998": [
+          {
+            "id": 1276760743,
+            "artist": "Lauryn Hill",
+            "title": "The Miseducation of Lauryn Hill",
+            "status": "retenu",
+            "reason": "Album retenu pour sa place durable dans l’histoire de la musique ; extrait : Doo Wop (That Thing).",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1998
+          }
+        ],
+        "1999": [
+          {
+            "id": 1440782221,
+            "artist": "Dr. Dre",
+            "title": "2001",
+            "status": "retenu",
+            "reason": "Album de rap majeur dont le succès ou l’influence dépasse sa scène ; déjà présent dans le thème rap mondial.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1999
+          },
+          {
+            "id": 354579273,
+            "artist": "Santana",
+            "title": "Supernatural (Remastered) [Bonus Track Version]",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Santana. Extrait : Smooth (feat. Rob Thomas).",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1999
+          }
+        ],
+        "2000": [
+          {
+            "id": 255836651,
+            "artist": "OutKast",
+            "title": "Stankonia",
+            "status": "retenu",
+            "reason": "Album de rap majeur dont le succès ou l’influence dépasse sa scène ; déjà présent dans le thème rap mondial.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 2000
+          }
+        ],
+        "2001": [
+          {
+            "id": 697194953,
+            "artist": "Daft Punk",
+            "title": "Discovery",
+            "status": "retenu",
+            "reason": "Album retenu pour sa place durable dans l’histoire de la musique ; extrait : One More Time.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 2001
+          }
+        ],
+        "2003": [
+          {
+            "id": 1533513536,
+            "artist": "The White Stripes",
+            "title": "Elephant",
+            "status": "retenu",
+            "reason": "Album retenu pour sa place durable dans l’histoire de la musique ; extrait : Seven Nation Army.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 2003
+          }
+        ],
+        "2004": [
+          {
+            "id": 1412872568,
+            "artist": "Kanye West",
+            "title": "The College Dropout",
+            "status": "retenu",
+            "reason": "Album de rap majeur dont le succès ou l’influence dépasse sa scène ; déjà présent dans le thème rap mondial.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 2004
+          }
+        ],
+        "2006": [
+          {
+            "id": 1440856219,
+            "artist": "Amy Winehouse",
+            "title": "Back to Black",
+            "status": "retenu",
+            "reason": "Album retenu pour sa place durable dans l’histoire de la musique ; extrait : Rehab.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 2006
+          }
+        ]
+      }
+    },
+    "fr_rap": {
+      "songs": {
+        "1995": [
+          {
+            "id": 102289576,
+            "artist": "Assassin",
+            "title": "L'odyssée suit son cours",
+            "status": "retenu",
+            "reason": "Retenu parmi les morceaux marquants du projet L'homicide volontaire ; première parution en 1995.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1995
+          }
+        ],
+        "1997": [
+          {
+            "id": 1594572918,
+            "artist": "MC Solaar",
+            "title": "Les temps changent",
+            "status": "retenu",
+            "reason": "Retenu parmi les morceaux marquants du projet Paradisiaque / Mc Solaar ; première parution en 1997.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1997
+          }
+        ],
+        "1998": [
+          {
+            "id": 1536182175,
+            "artist": "Ideal J",
+            "title": "Hardcore",
+            "status": "retenu",
+            "reason": "Retenu parmi les morceaux marquants du projet Le combat continue ; première parution en 1998.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1998
+          },
+          {
+            "id": 1009261904,
+            "artist": "Fabe",
+            "title": "Aujourd'hui",
+            "status": "retenu",
+            "reason": "Retenu parmi les morceaux marquants du projet Détournement de son… ; première parution en 1998.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1998
+          }
+        ],
+        "1999": [
+          {
+            "id": 490681537,
+            "artist": "Koma",
+            "title": "Un parmi des millions (feat. Rocé & Kohndo)",
+            "status": "retenu",
+            "reason": "Retenu parmi les morceaux marquants du projet Le réveil ; première parution en 1999.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1999
+          }
+        ]
+      },
+      "albums": {
+        "1997": [
+          {
+            "id": 815527697,
+            "artist": "Beat de Boul",
+            "title": "Dans la sono",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Beat de Boul. Extrait : Dans la sono.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1997
+          }
+        ],
+        "1999": [
+          {
+            "id": 526783299,
+            "artist": "Multi-interprètes",
+            "title": "Première classe 1 : Les sessions PC1",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Multi-interprètes. Extrait : Atmosphère suspecte.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1999
+          }
+        ],
+        "2001": [
+          {
+            "id": 307394375,
+            "artist": "Lord Kossity",
+            "title": "Everlord",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Lord Kossity. Extrait : Gladiator.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 2001
+          }
+        ],
+        "2004": [
+          {
+            "id": 1446875015,
+            "artist": "Zoxea",
+            "title": "Dans la lumière (Réédition)",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Zoxea. Extrait : King de Boulogne.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 2004
+          },
+          {
+            "id": 314186435,
+            "artist": "Multi-interprètes",
+            "title": "Street Lourd",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Multi-interprètes. Extrait : Du 93 au 94.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 2004
+          }
+        ],
+        "2006": [
+          {
+            "id": 323736933,
+            "artist": "Youssoupha",
+            "title": "Eternel recommencement (Bonus Track Version)",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Youssoupha. Extrait : Eternel recommencement.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 2006
+          }
+        ]
+      }
+    },
+    "world_rap": {
+      "songs": {
+        "1987": [
+          {
+            "id": 1094410171,
+            "artist": "Boogie Down Productions",
+            "title": "Criminal Minded",
+            "status": "retenu",
+            "reason": "Retenu parmi les morceaux marquants du projet Criminal Minded ; première parution en 1987.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1987
+          },
+          {
+            "id": 304801243,
+            "artist": "Too $hort",
+            "title": "Freaky Tales",
+            "status": "retenu",
+            "reason": "Retenu parmi les morceaux marquants du projet Born To Mack ; première parution en 1987.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1987
+          }
+        ],
+        "1988": [
+          {
+            "id": 721248478,
+            "artist": "EPMD",
+            "title": "You Gots To Chill",
+            "status": "retenu",
+            "reason": "Retenu parmi les morceaux marquants du projet Strictly Business ; première parution en 1988.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1988
+          }
+        ],
+        "1989": [
+          {
+            "id": 1484895381,
+            "artist": "3rd Bass",
+            "title": "Brooklyn-Queens",
+            "status": "retenu",
+            "reason": "Retenu parmi les morceaux marquants du projet The Cactus Album ; première parution en 1989.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1989
+          }
+        ],
+        "1992": [
+          {
+            "id": 1440921516,
+            "artist": "Redman",
+            "title": "Time 4 Sum Aksion",
+            "status": "retenu",
+            "reason": "Retenu parmi les morceaux marquants du projet Whut? Thee Album ; première parution en 1992.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1992
+          }
+        ],
+        "1994": [
+          {
+            "id": 1812986526,
+            "artist": "Scarface",
+            "title": "I Seen a Man Die",
+            "status": "retenu",
+            "reason": "Retenu parmi les morceaux marquants du projet The Diary ; première parution en 1994.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1994
+          }
+        ],
+        "1996": [
+          {
+            "id": 1588481696,
+            "artist": "2Pac",
+            "title": "Picture Me Rollin' (feat. Big Syke, CPO & Danny Boy)",
+            "status": "retenu",
+            "reason": "Retenu parmi les morceaux marquants du projet All Eyez On Me ; première parution en 1996.",
+            "criteria": [
+              "influence et mémoire collective"
+            ],
+            "releaseYear": 1996
+          }
+        ]
+      },
+      "albums": {
+        "1980": [
+          {
+            "id": 1442217354,
+            "artist": "Kurtis Blow",
+            "title": "Kurtis Blow",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Kurtis Blow. Extrait : The Breaks.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1980
+          }
+        ],
+        "1985": [
+          {
+            "id": 1131445208,
+            "artist": "Schoolly D",
+            "title": "Schoolly D",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Schoolly D. Extrait : P.S.K. 'What Does It Mean'?.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1985
+          }
+        ],
+        "1990": [
+          {
+            "id": 1440826106,
+            "artist": "N.W.A",
+            "title": "100 Miles and Runnin' - EP",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de N.W.A. Extrait : 100 Miles and Runnin'.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1990
+          }
+        ],
+        "1991": [
+          {
+            "id": 1604630326,
+            "artist": "Naughty By Nature",
+            "title": "Naughty by Nature",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Naughty By Nature. Extrait : O.P.P.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1991
+          }
+        ],
+        "1994": [
+          {
+            "id": 1604634644,
+            "artist": "Coolio",
+            "title": "It Takes a Thief",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Coolio. Extrait : Fantastic Voyage.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1994
+          }
+        ],
+        "1995": [
+          {
+            "id": 925659201,
+            "artist": "Skee-Lo",
+            "title": "I Wish",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Skee-Lo. Extrait : I Wish (Radio Edit).",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1995
+          }
+        ],
+        "1997": [
+          {
+            "id": 161524950,
+            "artist": "Will Smith",
+            "title": "Big Willie Style",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Will Smith. Extrait : Men In Black.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1997
+          }
+        ],
+        "1998": [
+          {
+            "id": 1276760743,
+            "artist": "Lauryn Hill",
+            "title": "The Miseducation of Lauryn Hill",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Lauryn Hill. Extrait : Doo Wop (That Thing).",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 1998
+          }
+        ],
+        "2002": [
+          {
+            "id": 1444221563,
+            "artist": "Various Artists",
+            "title": "8 Mile (Music From And Inspired By The Motion Picture)",
+            "status": "retenu",
+            "reason": "Projet retenu pour sa place dans le répertoire de Various Artists. Extrait : Lose Yourself.",
+            "criteria": [
+              "classique ou succès durable"
+            ],
+            "releaseYear": 2002
+          }
+        ]
+      }
+    }
+  }
+}

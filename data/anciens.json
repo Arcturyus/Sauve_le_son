@@ -1,0 +1,2537 @@
+{
+  "fr_pop": {
+    "songs": {
+      "1960": [
+        {
+          "id": 696432219,
+          "title": "Non, Je Ne Regrette Rien (.)",
+          "artist": "Édith Piaf",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/35/85/f1/3585f1c5-3e65-3777-61c4-07760a762691/0724382714156_1404x1404_300dpi.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/e7/da/6ae7da3f-139c-05e0-8a8a-988b9a1302cd/mzaf_4757474177973776808.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/non-je-ne-regrette-rien/696432105?i=696432219&uo=4",
+          "genre": "Pop",
+          "length": 143,
+          "releaseDate": "1960-01-01",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1962": [
+        {
+          "id": 313845554,
+          "title": "Tous Les Garçons Et Les Filles (Slow)",
+          "artist": "Françoise Hardy",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4b/52/5d/4b525d4e-a847-745b-7b3d-8265211efcd2/mzi.msgsbsid.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/d9/2f/91d92f75-3a2d-a736-15d7-54aabfe5377d/mzaf_11358559656448837932.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/tous-les-gar%C3%A7ons-et-les-filles-slow/313844970?i=313845554&uo=4",
+          "genre": "Pop en espagnol",
+          "length": 186,
+          "releaseDate": "1962-11-01",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1963": [
+        {
+          "id": 1633976090,
+          "title": "Nuit et brouillard",
+          "artist": "Jean Ferrat",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/64/be/27/64be2732-4272-81ed-0176-8ff89806ff02/22UMGIM35512.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/90/0b/6b900ba4-eda8-7e2e-00dc-7ecb2025dd1f/mzaf_13388634810633856974.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/nuit-et-brouillard/1633975811?i=1633976090&uo=4",
+          "genre": "Pop",
+          "length": 195,
+          "releaseDate": "1963-03-06",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        },
+        {
+          "id": 1750210346,
+          "title": "La Mamma",
+          "artist": "Charles Aznavour",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/cb/44/35cb44af-1ec2-32f6-bbcf-df14a4649878/dj.pcypyabr.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/be/0b/90be0ba5-4468-9ab9-61b0-fcd29c7101f8/mzaf_9413588605821784977.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/la-mamma/1750209569?i=1750210346&uo=4",
+          "genre": "Variété française",
+          "length": 225,
+          "releaseDate": "1963-01-01",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1965": [
+        {
+          "id": 1743413442,
+          "title": "La bohème",
+          "artist": "Charles Aznavour",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/14/ab/a414ab4b-5f90-6ded-2f53-36ffb610ad6c/24UMGIM35045.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/57/ca/2357cad1-c818-4ccc-2eb4-e09aab948083/mzaf_13264193577484048104.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/la-boh%C3%A8me/1743413418?i=1743413442&uo=4",
+          "genre": "Variété française",
+          "length": 245,
+          "releaseDate": "1965-01-01",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        },
+        {
+          "id": 1440651855,
+          "title": "Ces gens-là",
+          "artist": "Jacques Brel",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/89/3f/74/893f7467-fed4-3506-39ef-1cc39f3a3caf/06UMGIM30669.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/0f/b3/2b0fb31a-cbc8-2867-14f2-bcf2e8da7145/mzaf_6145253862554485902.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/ces-gens-l%C3%A0/1440651709?i=1440651855&uo=4",
+          "genre": "Variété française",
+          "length": 279,
+          "releaseDate": "1965-11-10",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1966": [
+        {
+          "id": 531710128,
+          "title": "Et moi, et moi, et moi",
+          "artist": "Jacques Dutronc",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/4e/8d/c7/4e8dc7f1-2f22-6e3a-2dda-7b25940cb8ed/886788909106.tif/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/81/ab/b0/81abb04c-9775-a755-3153-7be1d9480514/mzaf_13075734646506868631.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/et-moi-et-moi-et-moi/531709325?i=531710128&uo=4",
+          "genre": "Variété française",
+          "length": 174,
+          "releaseDate": "1966-01-01",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1968": [
+        {
+          "id": 271049029,
+          "title": "Il est cinq heures, Paris s'éveille",
+          "artist": "Jacques Dutronc",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/98/54/63/985463ca-6f3f-11a7-2116-bcd03d00a633/888880430328.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/67/0b/6a670bc1-dd1d-4957-5203-ef52b61a430c/mzaf_474822479125225916.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/il-est-cinq-heures-paris-s%C3%A9veille/271049019?i=271049029&uo=4",
+          "genre": "Variété française",
+          "length": 174,
+          "releaseDate": "1968-01-01",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        },
+        {
+          "id": 1440652008,
+          "title": "Vesoul",
+          "artist": "Jacques Brel",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/89/3f/74/893f7467-fed4-3506-39ef-1cc39f3a3caf/06UMGIM30669.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/d6/9c/74d69c52-9e77-4ec2-f53f-5ce2df06df29/mzaf_453048010947065936.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/vesoul/1440651709?i=1440652008&uo=4",
+          "genre": "Variété française",
+          "length": 187,
+          "releaseDate": "1968-01-01",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        },
+        {
+          "id": 1443131447,
+          "title": "Bonnie And Clyde",
+          "artist": "Brigitte Bardot & Serge Gainsbourg",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/65/bf/4e/65bf4e56-4c4c-b2e6-e277-a7959701724f/15UMGIM69531.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/0d/eb/440deb16-38a7-bcc5-1c7a-777a1263749b/mzaf_16995056801522581332.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/bonnie-and-clyde/1443130618?i=1443131447&uo=4",
+          "genre": "Pop",
+          "length": 256,
+          "releaseDate": "1968-01-01",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1969": [
+        {
+          "id": 1396312194,
+          "title": "Je t'aime moi non plus",
+          "artist": "Serge Gainsbourg & Jane Birkin",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7b/9d/a8/7b9da820-f8e2-93f5-ac97-303bab1be97f/18UMGIM32107.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/74/82/06748242-e8bc-2a8b-f9b4-7fd17326170e/mzaf_108640073999057929.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/je-taime-moi-non-plus/1396311617?i=1396312194&uo=4",
+          "genre": "Pop",
+          "length": 269,
+          "releaseDate": "1969-01-01",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        },
+        {
+          "id": 1714503905,
+          "title": "Les Champs-Elysées",
+          "artist": "Joe Dassin",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1c/d5/56/1cd55612-15ac-63a3-8fd7-199be75b328d/196871567435.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/23/51/ff23517e-eedb-26eb-9221-56f0689b1c68/mzaf_9157578959418572204.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/les-champs-elys%C3%A9es/1714503705?i=1714503905&uo=4",
+          "genre": "Variété française",
+          "length": 157,
+          "releaseDate": "1969-08-20",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        },
+        {
+          "id": 1478126981,
+          "title": "Que je t'aime (Version mono originale)",
+          "artist": "Johnny Hallyday",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/76/82/fc/7682fc1d-d983-27b9-fb79-9a5cffc51c67/19UMGIM55200.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/45/73/c3/4573c31e-fde5-ecc1-14eb-14d43b45f536/mzaf_17496498929004383096.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/que-je-taime-version-mono-originale/1478126797?i=1478126981&uo=4",
+          "genre": "Variété française",
+          "length": 201,
+          "releaseDate": "1969-08-02",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1971": [
+        {
+          "id": 1722646921,
+          "title": "Non, non rien n’a changé",
+          "artist": "Les Poppys",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d9/55/61/d95561bf-903a-4f4e-646b-9a289219104f/8447098937016.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4b/a1/bc/4ba1bca2-5108-b6f0-4b79-a89e0cd65d36/mzaf_9434705745470539262.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/non-non-rien-na-chang%C3%A9/1722646636?i=1722646921",
+          "genre": "Pop",
+          "length": 192,
+          "daily": "xulvv",
+          "releaseDate": "1971-01-01",
+          "source": "Sortie en 1971. Extrait de l’édition proposée dans le catalogue."
+        }
+      ],
+      "1972": [
+        {
+          "id": 1444161627,
+          "title": "On ira tous au paradis",
+          "artist": "Michel Polnareff",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/57/e4/3f/57e43f0e-8559-1ff2-5dbd-59dcfe8cccf7/06UMGIM27466.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/6f/ad/676fad4f-bfaf-1da2-d464-e2338635319e/mzaf_1191228679304068304.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/on-ira-tous-au-paradis/1444161161?i=1444161627",
+          "genre": "Variété française",
+          "length": 273,
+          "daily": "xquy68",
+          "releaseDate": "1972-01-01",
+          "source": "Album Polnarévolution, 1972. Extrait de l’édition proposée dans le catalogue."
+        }
+      ],
+      "1974": [
+        {
+          "id": 543059306,
+          "title": "La déclaration d’amour",
+          "artist": "France Gall",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/62/3c/18/623c18bf-80fd-76ff-69c4-eb56e1697dfc/825646585083.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/1c/48/ca1c4806-5ec0-46c1-fd86-d014c29014b0/mzaf_10207362284670386935.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/la-d%C3%A9claration-damour/543059086?i=543059306",
+          "genre": "Variété française",
+          "length": 202,
+          "daily": "x1qwmpv",
+          "live": true,
+          "releaseDate": "1974-01-01",
+          "source": "Single de 1974, avant l’album de 1976. Extrait de l’édition proposée dans le catalogue."
+        },
+        {
+          "id": 1444069780,
+          "title": "Mon vieux",
+          "artist": "Daniel Guichard",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e4/01/f8/e401f8a8-5dca-1df7-1142-548d8b21ee51/00731454386227.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/7e/e7/c37ee728-bf77-af24-96c7-d3373f50b450/mzaf_14171568724447696191.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/mon-vieux/1444069756?i=1444069780",
+          "genre": "Variété française",
+          "length": 210,
+          "daily": "x3w2yyy",
+          "releaseDate": "1974-01-01",
+          "source": "Interprétation de Daniel Guichard parue en 1974. Extrait de l’édition proposée dans le catalogue."
+        }
+      ],
+      "1975": [
+        {
+          "id": 1863397673,
+          "title": "Quand j’étais chanteur",
+          "artist": "Michel Delpech",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/98/1b/39981b6e-1126-f4bb-f6f4-0d3dcff589ad/25UM2IM05576.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/bf/97/cabf979d-c242-b94a-b289-7d2664890796/mzaf_14382592016781510763.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/quand-j%C3%A9tais-chanteur/1863397417?i=1863397673",
+          "genre": "Variété française",
+          "length": 238,
+          "daily": "x53wpj1",
+          "releaseDate": "1975-01-01",
+          "source": "Sur l’album Quand j’étais chanteur en 1975 ; succès en 1976. Extrait de l’édition proposée dans le catalogue."
+        }
+      ],
+      "1977": [
+        {
+          "id": 1444027951,
+          "title": "Lettre à France",
+          "artist": "Michel Polnareff",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bb/fe/66/bbfe6636-e626-2126-38c3-3ba47b6c0116/00731454985321.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/9d/e0/e89de019-95ed-50e2-d4df-884b063af92d/mzaf_8557778930978550603.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/lettre-%C3%A0-france/1444027477?i=1444027951",
+          "genre": "Variété française",
+          "length": 291,
+          "daily": "xtyqkg",
+          "releaseDate": "1977-01-01",
+          "source": "Single original de 1977. Extrait de l’édition proposée dans le catalogue."
+        }
+      ],
+      "1978": [
+        {
+          "id": 260806285,
+          "title": "Dans les yeux d’Émilie",
+          "artist": "Joe Dassin",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/e0/81/f5/mzi.yyjaisbx.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/47/c0/6947c04f-77fc-5879-d514-047de7f07973/mzaf_4809439693760970030.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/dans-les-yeux-d%C3%A9milie/260806111?i=260806285",
+          "genre": "Variété française",
+          "length": 224,
+          "daily": "x1qwodn",
+          "releaseDate": "1978-01-01",
+          "source": "Sur l’album Les Femmes de ma vie de 1978. Extrait de l’édition proposée dans le catalogue."
+        }
+      ],
+      "1980": [
+        {
+          "id": 253539651,
+          "title": "Antisocial",
+          "artist": "Trust",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f2/71/fa/f271fa68-a924-65c5-71d9-3f7aaac2a8cb/dj.rrjqainw.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/66/78/b766780f-501b-894c-e400-fd66ab0ca85d/mzaf_17602565348526105463.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/antisocial/253539618?i=253539651",
+          "genre": "Metal",
+          "length": 309,
+          "daily": "x4jssm",
+          "releaseDate": "1980-01-01",
+          "source": "Première parution vérifiée ; extrait de l’édition Répression."
+        },
+        {
+          "id": 1444067675,
+          "title": "Couleur menthe à l’eau",
+          "artist": "Eddy Mitchell",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c4/ce/2f/c4ce2fb1-5e7f-2b00-2378-b53db404d451/00602527689814.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/6f/39/b36f3980-2906-8e18-720c-af50dba7ac8a/mzaf_7173922875261760953.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/couleur-menthe-%C3%A0-leau/1444067468?i=1444067675",
+          "genre": "Variété française",
+          "length": 210,
+          "daily": "xb0cdh",
+          "releaseDate": "1980-01-01",
+          "source": "Sur l’album Happy Birthday de 1980. Extrait de l’édition proposée dans le catalogue."
+        }
+      ],
+      "1981": [
+        {
+          "id": 65783879,
+          "title": "Il est libre Max",
+          "artist": "Hervé Cristiani",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m05/d26/h05/s06.nqhhzzwn.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/3b/ce/2f3bce07-bc4f-2d14-4460-a7cb6ff97b83/mzaf_7734748201395868910.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/il-est-libre-max/65784030?i=65783879",
+          "genre": "Rock",
+          "length": 194,
+          "daily": "x37inbf",
+          "releaseDate": "1981-01-01",
+          "source": "Sur l’album Il est libre Max de 1981. Extrait de l’édition proposée dans le catalogue."
+        }
+      ],
+      "1983": [
+        {
+          "id": 481621999,
+          "title": "Mise au point",
+          "artist": "Jakie Quartz",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c9/29/47/c929476d-9386-474f-934e-fc22995bca26/mzi.rturoiiu.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/73/35/4573351e-5851-b9aa-5b3d-fb0ca7847fef/mzaf_14999654025812623825.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/mise-au-point/481621998?i=481621999",
+          "genre": "Variété française",
+          "length": 283,
+          "daily": "x8nnitc",
+          "releaseDate": "1983-01-01",
+          "source": "Single original de 1983. Extrait de l’édition proposée dans le catalogue."
+        }
+      ],
+      "1984": [
+        {
+          "id": 1444058073,
+          "title": "Les sunlights des tropiques",
+          "artist": "Gilbert Montagné",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e6/95/c6/e695c60a-32ef-b531-2547-7d43f7cedf36/06UMGIM37613.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6d/e1/c0/6de1c019-2f34-c530-4a81-4c292b7ea3f2/mzaf_14802127169689990803.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/les-sunlights-des-tropiques/1444058070?i=1444058073",
+          "genre": "Variété française",
+          "length": 238,
+          "daily": "x8mg1w1",
+          "releaseDate": "1984-01-01",
+          "source": "Sur l’album Liberté de 1984, avant le single de 1985. Extrait de l’édition proposée dans le catalogue."
+        }
+      ],
+      "1986": [
+        {
+          "id": 322582070,
+          "title": "Les démons de minuit",
+          "artist": "Images",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0a/ea/d1/0aead170-ccd1-658a-f902-b0fc96857373/3596972084096_cover.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/4d/0b/b54d0b1c-e4e6-56df-7368-2c53fc2dbb07/mzaf_7062653098638320527.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/les-d%C3%A9mons-de-minuit/322582069?i=322582070",
+          "genre": "Variété française",
+          "length": 207,
+          "daily": "xunbg",
+          "releaseDate": "1986-01-01",
+          "source": "Single original de 1986. Extrait de l’édition proposée dans le catalogue."
+        }
+      ],
+      "1987": [
+        {
+          "id": 816733884,
+          "title": "Nougayork",
+          "artist": "Claude Nougaro",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/89/fb/2e/89fb2e17-daf1-b05d-0c77-6b610ff7afa5/825646324774.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/a1/a5/a6a1a5bf-f11c-807e-59ab-3c246a2ea6e4/mzaf_10325838270405382435.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/nougayork/816733062?i=816733884",
+          "genre": "Pop",
+          "length": 210,
+          "daily": "x3jytkh",
+          "releaseDate": "1987-01-01",
+          "source": "Sur l’album Nougayork en 1987. Extrait de l’édition proposée dans le catalogue."
+        }
+      ],
+      "1988": [
+        {
+          "id": 1443793588,
+          "title": "Sans logique",
+          "artist": "Mylène Farmer",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fa/22/fd/fa22fd6e-6787-bb4f-3680-4f4d2b4f3ee8/00042283556423.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/25/b2/af25b23f-70b4-d180-2ad6-d39cf93464e1/mzaf_4402312429232253094.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/sans-logique/1443793472?i=1443793588",
+          "genre": "Variété française",
+          "length": 269,
+          "daily": "x1wosc",
+          "releaseDate": "1988-01-01",
+          "source": "Sur l’album Ainsi soit je… en 1988, avant le single de 1989. Extrait de l’édition proposée dans le catalogue."
+        }
+      ],
+      "1991": [
+        {
+          "id": 696519685,
+          "title": "Planète Mars",
+          "artist": "IAM",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/23/f4/2d/23f42db9-fc93-7d29-9e36-e43e27f3b882/0077778689553_1401x1401_300dpi.tif/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/81/98/de819858-3330-645e-df5c-94e2e0d11685/mzaf_5536739609817526019.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/plan%C3%A8te-mars/696519676?i=696519685",
+          "genre": "Hip-hop/Rap",
+          "length": 267,
+          "daily": "x2f598",
+          "releaseDate": "1991-01-01",
+          "source": "Première parution vérifiée ; extrait de l’édition De la planète Mars."
+        },
+        {
+          "id": 1119336854,
+          "title": "Le monde de demain",
+          "artist": "Suprême NTM",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/e2/2d/2b/e22d2bcd-80be-84a9-4916-0e257bb31856/886445925579.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ca/d7/1e/cad71e73-3b29-64fe-cc7e-57b8e7048729/mzaf_8408018797685389088.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/le-monde-de-demain/1119336446?i=1119336854",
+          "genre": "Hip-hop/Rap",
+          "length": 239,
+          "releaseDate": "1991-01-01",
+          "source": "Première parution vérifiée ; extrait de l’édition Authentik (25 ans Deluxe)."
+        }
+      ],
+      "1992": [
+        {
+          "id": 1566382631,
+          "title": "Didi",
+          "artist": "Khaled",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/65/42/61/6542610d-1f3f-5e90-b075-10d28ffa6c86/21UMGIM40583.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/61/8a/9d618ac8-0ef3-109a-0a3b-c9fa4385b153/mzaf_5933319126833270422.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/didi/1566382464?i=1566382631",
+          "genre": "Musiques du monde",
+          "length": 300,
+          "daily": "x7uqb",
+          "releaseDate": "1992-01-01",
+          "source": "Première parution vérifiée ; extrait de l’édition Khaled."
+        }
+      ],
+      "1993": [
+        {
+          "id": 723627634,
+          "title": "Le Bien, Le Mal",
+          "artist": "Guru",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/8a/1c/208a1c15-f7fd-1cb2-f214-c6d17370da44/00094632199850.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/14/ee/5614ee77-9c98-78a5-8756-9b4a8f3900f9/mzaf_7881705145174548683.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/le-bien-le-mal/723627224?i=723627634",
+          "genre": "Hip-hop/Rap",
+          "length": 202,
+          "daily": "x2s74p",
+          "releaseDate": "1993-01-01",
+          "source": "Première parution vérifiée ; extrait de l’édition Jazzmatazz, Vol.1."
+        },
+        {
+          "id": 1524828309,
+          "title": "Mets de l’huile !",
+          "artist": "Regg’Lyss",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1d/4c/5f/1d4c5fbd-5350-9abe-7946-62a617a24853/3596973857194_cover.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/95/e8/ad/95e8ad05-543d-c5ad-c452-a5862ef0bc8e/mzaf_5096982960740769589.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/mets-de-lhuile/1524828059?i=1524828309",
+          "genre": "Reggae",
+          "length": 248,
+          "daily": "xcds11",
+          "releaseDate": "1993-01-01",
+          "source": "Première parution vérifiée ; extrait de l’édition Regg'Lyss... Mets de l'huile ! - Single."
+        }
+      ],
+      "1996": [
+        {
+          "id": 1444006076,
+          "title": "Aicha",
+          "artist": "Khaled",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/42/7d/70/427d70d0-dd03-77df-9d52-540822df397a/00731453340527.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/a5/72/e7a5722c-cbe4-e867-866b-22800caf36aa/mzaf_15935803163918218002.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/aicha-version-mixte/1444006062?i=1444006076",
+          "genre": "Musiques du monde",
+          "length": 260,
+          "daily": "x5i3v88",
+          "releaseDate": "1996-01-01",
+          "source": "Première parution vérifiée ; extrait de l’édition Sahra."
+        },
+        {
+          "id": 1092775498,
+          "title": "Nirvana",
+          "artist": "Doc Gynéco",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/77/98/b8/7798b8ba-99b1-4c5e-7183-d043236233eb/190295980023.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/a6/47/7aa64726-84ba-3fa9-c326-22b0b59d7109/mzaf_2867434057899012255.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/nirvana/1092775381?i=1092775498",
+          "genre": "Hip-hop/Rap",
+          "length": 338,
+          "daily": "xx9ox8",
+          "live": true,
+          "releaseDate": "1996-01-01",
+          "source": "Première parution vérifiée ; extrait de l’édition Première consultation (Edition 20ème anniversaire)."
+        }
+      ],
+      "1998": [
+        {
+          "id": 273708904,
+          "title": "Laisse pas traîner ton fils",
+          "artist": "Suprême NTM",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5c/71/a8/5c71a83a-423d-17f3-ce5b-716ffe6de908/5099748976628.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/9d/a4/9f9da4a7-07d9-3edc-6b71-453322bab5d7/mzaf_9018809056586719182.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/laisse-pas-tra%C3%AEner-ton-fils/273708815?i=273708904",
+          "genre": "Hip-hop/Rap",
+          "length": 238,
+          "daily": "x27munh",
+          "releaseDate": "1998-01-01",
+          "source": "Première parution vérifiée ; extrait de l’édition Suprême NTM."
+        }
+      ],
+      "1999": [
+        {
+          "id": 1794374384,
+          "title": "Tonton du bled",
+          "artist": "113 & Rim’K",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/f6/e6/faf6e606-1679-9515-efe0-d136fcbe23c0/196872869774.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/65/e6/7a65e65d-f500-c4a8-1910-a7ae542c2492/mzaf_1633220542498430711.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/tonton-du-bled/1794374383?i=1794374384",
+          "genre": "Hip-hop/Rap",
+          "length": 294,
+          "youtube": "bxi67akqWN0",
+          "daily": "x32r491",
+          "releaseDate": "1999-01-01",
+          "source": "Première parution vérifiée ; extrait de l’édition Tonton du bled - Single."
+        }
+      ],
+      "2000": [
+        {
+          "id": 1443997358,
+          "title": "J’pète Les Plombs",
+          "artist": "Disiz",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/69/55/8f/69558fd2-b7a0-949f-b092-c79ee867a104/00731454940726.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/6e/27/466e27aa-e5f3-e387-aecd-a85d8596bac6/mzaf_9106365026952392884.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/jp%C3%A8te-les-plombs/1443997347?i=1443997358",
+          "genre": "Hip-hop/Rap",
+          "length": 224,
+          "daily": "x29c5k",
+          "releaseDate": "2000-01-01",
+          "source": "Première parution vérifiée ; extrait de l’édition Le poisson rouge."
+        }
+      ],
+      "2001": [
+        {
+          "id": 142237996,
+          "title": "Solaar pleure",
+          "artist": "MC Solaar",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/62/94/a2/mzi.khvuypby.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6c/66/a1/6c66a1b5-52e7-5634-696c-04bd28c866fb/mzaf_1693359863565717633.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/solaar-pleure/142237972?i=142237996",
+          "genre": "Hip-hop/Rap",
+          "length": 292,
+          "daily": "x8af8",
+          "releaseDate": "2001-01-01",
+          "source": "Première parution vérifiée ; extrait de l’édition Solaar pleure - Single."
+        }
+      ],
+      "2003": [
+        {
+          "id": 486495719,
+          "title": "Gravé dans la roche",
+          "artist": "Sniper",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/76/a5/2e76a5d1-11da-ddf0-6512-a1c2881b8c61/mzi.limnboos.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/f7/64/72f7640f-506b-b676-6435-e3191bf7fb91/mzaf_4036127592713109542.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/grav%C3%A9-dans-la-roche/486495518?i=486495719",
+          "genre": "Hip-hop/Rap",
+          "length": 286,
+          "daily": "x1f678",
+          "releaseDate": "2003-01-01",
+          "source": "Première parution vérifiée ; extrait de l’édition Gravé dans la roche."
+        }
+      ],
+      "2004": [
+        {
+          "id": 1534140438,
+          "title": "Tout le bonheur du monde",
+          "artist": "Sinsémilia",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/63/f2/2d/63f22d94-32d0-6396-34f5-420e2e15d448/3615937358215_cover.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/3c/97/fb3c97ba-e8b8-b2d5-64c2-85645ee3c40d/mzaf_3260737236237343887.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/tout-le-bonheur-du-monde/1534139902?i=1534140438",
+          "genre": "Reggae",
+          "length": 229,
+          "daily": "x80l1d",
+          "releaseDate": "2004-01-01",
+          "source": "Sur Debout, les yeux ouverts en 2004, avant le single de 2005. Extrait de l’édition proposée dans le catalogue."
+        },
+        {
+          "id": 255114040,
+          "title": "Ma Philosophie",
+          "artist": "Amel Bent",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e1/f0/f8/e1f0f8ea-67f3-a601-c3ca-d75f88dd1169/mzi.jghklsmd.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/e3/d5/31e3d58c-bca1-39f8-89a4-3566f393510c/mzaf_3651206398904476894.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/ma-philosophie/255114037?i=255114040",
+          "genre": "Pop",
+          "length": 205,
+          "daily": "x7vng3m",
+          "releaseDate": "2004-01-01",
+          "source": "Sur Un jour d’été en 2004, avant le succès de 2005. Extrait de l’édition proposée dans le catalogue."
+        }
+      ],
+      "2006": [
+        {
+          "id": 1442232763,
+          "title": "Boulbi",
+          "artist": "Booba",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/42/9a/e3/429ae3de-8ee5-6e1a-1bf2-c28d405a3ba6/16UMGIM62643.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/f1/31/e6f13176-fcc6-d611-bfa8-d767e1799c2b/mzaf_803151371206392973.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/boulbi/1442232307?i=1442232763",
+          "genre": "Hip-hop/Rap",
+          "length": 243,
+          "daily": "x9kbu",
+          "releaseDate": "2006-01-01",
+          "source": "Première parution vérifiée ; extrait de l’édition Ouest Side."
+        }
+      ],
+      "2008": [
+        {
+          "id": 1683084875,
+          "title": "C’est chelou",
+          "artist": "Zaho",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8b/36/cb/8b36cb85-6929-03f8-9eec-3ed9e089b902/cover.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/b6/8a/7cb68a71-bf5f-315d-8da0-50fc320654d7/mzaf_13460412756180238024.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/cest-chelou/1683084612?i=1683084875",
+          "genre": "Hip-hop/Rap",
+          "length": 217,
+          "daily": "x4i57t",
+          "releaseDate": "2008-01-01",
+          "source": "Première parution vérifiée ; extrait de l’édition Dima (Edition Spéciale)."
+        }
+      ]
+    },
+    "albums": {
+      "1968": [
+        {
+          "id": 1443130618,
+          "title": "Initials B.B.",
+          "artist": "Serge Gainsbourg",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/65/bf/4e/65bf4e56-4c4c-b2e6-e277-a7959701724f/15UMGIM69531.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/0d/eb/440deb16-38a7-bcc5-1c7a-777a1263749b/mzaf_16995056801522581332.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/bonnie-and-clyde/1443130618?i=1443131447&uo=4",
+          "genre": "Variété française",
+          "length": 256,
+          "releaseDate": "1968-01-01",
+          "previewTitle": "Bonnie And Clyde",
+          "source": "Première parution en 1968 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1974": [
+        {
+          "id": 1434434889,
+          "title": "Les mots bleus",
+          "artist": "Christophe",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/22/ab/4d/22ab4d32-a863-0070-a7e3-faab398f7f09/0886443867352.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/e4/f1/a3e4f173-5d0b-d87c-d7c8-daf9affe2394/mzaf_3062383732405881329.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/les-mots-bleus/1434434889?i=1434435085&uo=4",
+          "genre": "Jazz",
+          "length": 251,
+          "releaseDate": "1974-01-01",
+          "previewTitle": "Les mots bleus",
+          "source": "Première parution vérifiée ; extrait de l’édition proposée dans le catalogue Apple Music."
+        },
+        {
+          "id": 1442237333,
+          "title": "Michel Delpech",
+          "artist": "Michel Delpech",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/25/e5/7f25e555-8e90-4fc9-3f67-d25c7803a4dc/06UMGIM44388.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/18/a7/b918a7d5-64e1-7819-3385-5df6ec070160/mzaf_4788624138804945235.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/le-chasseur/1442237333?i=1442237504&uo=4",
+          "genre": "Variété française",
+          "length": 185,
+          "releaseDate": "1974-01-01",
+          "previewTitle": "Le Chasseur",
+          "source": "Première parution en 1974 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1975": [
+        {
+          "id": 1863397417,
+          "title": "Quand j'étais chanteur",
+          "artist": "Michel Delpech",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/98/1b/39981b6e-1126-f4bb-f6f4-0d3dcff589ad/25UM2IM05576.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/bf/97/cabf979d-c242-b94a-b289-7d2664890796/mzaf_14382592016781510763.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/quand-j%C3%A9tais-chanteur/1863397417?i=1863397673&uo=4",
+          "genre": "Variété française",
+          "length": 238,
+          "releaseDate": "1975-01-01",
+          "previewTitle": "Quand j'étais chanteur",
+          "source": "Première parution en 1975 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1976": [
+        {
+          "id": 1522274014,
+          "title": "Love In C Minor - EP",
+          "artist": "Cerrone",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fa/75/f1/fa75f11a-de1d-3e2d-c95d-a110b51e4cf5/5060766761794_cover.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/68/ae/6d68aef4-9094-304e-f8e7-8a5caa359517/mzaf_9894268193242248955.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/love-in-c-minor/1522274014?i=1522274015&uo=4",
+          "genre": "Disco",
+          "length": 974,
+          "releaseDate": "1976-01-01",
+          "previewTitle": "Love in C Minor",
+          "source": "Première parution en 1976 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1977": [
+        {
+          "id": 1055763940,
+          "title": "Telephone (Remasterisé en 2015)",
+          "artist": "Téléphone",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/af/bc/35/afbc355d-2a55-13d0-6c14-9ec9cf6c9aef/mzm.xzxcsfdw.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0d/e4/27/0de42758-4525-61b3-14ee-c485e6becb67/mzaf_7892598733304071818.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/hygiaphone-remasteris%C3%A9-en-2015/1055763940?i=1055764410&uo=4",
+          "genre": "Rock",
+          "length": 174,
+          "releaseDate": "1977-11-25",
+          "previewTitle": "Hygiaphone (Remasterisé en 2015)",
+          "source": "Album paru en 1977 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1980": [
+        {
+          "id": 253539618,
+          "title": "Répression",
+          "artist": "Trust",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f2/71/fa/f271fa68-a924-65c5-71d9-3f7aaac2a8cb/dj.rrjqainw.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/66/78/b766780f-501b-894c-e400-fd66ab0ca85d/mzaf_17602565348526105463.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/antisocial/253539618?i=253539651&uo=4",
+          "genre": "Metal",
+          "length": 309,
+          "releaseDate": "1980-01-01",
+          "previewTitle": "Antisocial",
+          "source": "Album paru en 1980 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        },
+        {
+          "id": 1444067468,
+          "title": "Happy Birthday",
+          "artist": "Eddy Mitchell",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c4/ce/2f/c4ce2fb1-5e7f-2b00-2378-b53db404d451/00602527689814.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/6f/39/b36f3980-2906-8e18-720c-af50dba7ac8a/mzaf_7173922875261760953.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/couleur-menthe-%C3%A0-leau/1444067468?i=1444067675&uo=4",
+          "genre": "Variété française",
+          "length": 210,
+          "releaseDate": "1980-01-01",
+          "previewTitle": "Couleur menthe à l'eau",
+          "source": "Première parution en 1980 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1981": [
+        {
+          "id": 253565088,
+          "title": "À l'envers",
+          "artist": "Jean-Jacques Goldman",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/73/c1/68/73c168ea-d774-ee77-a362-a067af9ec6a8/5099746313227.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/22/52/7e2252cc-4d40-475a-bfc7-1977b64b6494/mzaf_17091067436025707596.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/il-suffira-dun-signe/253565088?i=253565223&uo=4",
+          "genre": "Variété française",
+          "length": 349,
+          "releaseDate": "1981-01-01",
+          "previewTitle": "Il suffira d'un signe",
+          "source": "Première parution en 1981 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1988": [
+        {
+          "id": 1244798324,
+          "title": "Patchanka",
+          "artist": "Mano Negra",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/42/56/17/42561786-940b-90dd-e7c4-0069d5586850/5060525430640_cover.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/62/71/a4627175-3cc7-cd7c-40c3-7973dd1fbf4e/mzaf_14309045366867864610.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/mala-vida/1244798324?i=1244799372&uo=4",
+          "genre": "Rock",
+          "length": 175,
+          "releaseDate": "1988-01-01",
+          "previewTitle": "Mala Vida",
+          "source": "Album paru en 1988 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1990": [
+        {
+          "id": 6806377573,
+          "title": "Waiting for Cousteau (2015 Remaster)",
+          "artist": "Jean-Michel Jarre",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/f2/e3/d5f2e3c1-16e0-cd49-f297-58e707acc2b5/0886445417548.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/0b/78/ee0b7859-3423-c339-3372-babaec9499b2/mzaf_14833088616061417424.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/calypso-2015-remaster/6806377573?i=6806377574&uo=4",
+          "genre": "Électronique",
+          "length": 503,
+          "releaseDate": "1990-06-11",
+          "previewTitle": "Calypso (2015 Remaster)",
+          "source": "Première parution en 1990 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1992": [
+        {
+          "id": 1566382464,
+          "title": "Khaled",
+          "artist": "Khaled",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/65/42/61/6542610d-1f3f-5e90-b075-10d28ffa6c86/21UMGIM40583.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/61/8a/9d618ac8-0ef3-109a-0a3b-c9fa4385b153/mzaf_5933319126833270422.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/didi/1566382464?i=1566382631&uo=4",
+          "genre": "Musiques du monde",
+          "length": 300,
+          "releaseDate": "1992-01-01",
+          "previewTitle": "Didi",
+          "source": "Première parution en 1992 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1996": [
+        {
+          "id": 1444006062,
+          "title": "Sahra",
+          "artist": "Khaled",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/42/7d/70/427d70d0-dd03-77df-9d52-540822df397a/00731453340527.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/a5/72/e7a5722c-cbe4-e867-866b-22800caf36aa/mzaf_15935803163918218002.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/aicha-version-mixte/1444006062?i=1444006076&uo=4",
+          "genre": "Musiques du monde",
+          "length": 260,
+          "releaseDate": "1996-01-01",
+          "previewTitle": "Aicha (version mixte)",
+          "source": "Album paru en 1996 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1997": [
+        {
+          "id": 698793153,
+          "title": "L'école du micro d'argent",
+          "artist": "IAM",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/2b/49/16/2b4916bd-1b8e-d14f-8b25-bafd3ab465ae/724384699154.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/29/82/a3298289-7158-cb6a-fdbb-0e7fa7ebb370/mzaf_14887159092469101142.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/demain-cest-loin/698793153?i=698793901&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 540,
+          "releaseDate": "1997-03-18",
+          "previewTitle": "Demain, c'est loin",
+          "source": "Première parution en 1997 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1998": [
+        {
+          "id": 273708815,
+          "title": "Suprême NTM",
+          "artist": "Suprême NTM",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5c/71/a8/5c71a83a-423d-17f3-ce5b-716ffe6de908/5099748976628.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/9d/a4/9f9da4a7-07d9-3edc-6b71-453322bab5d7/mzaf_9018809056586719182.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/laisse-pas-tra%C3%AEner-ton-fils/273708815?i=273708904&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 238,
+          "releaseDate": "1998-04-20",
+          "previewTitle": "Laisse pas traîner ton fils",
+          "source": "Première parution en 1998 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "2000": [
+        {
+          "id": 1391459730,
+          "title": "Gourmandises",
+          "artist": "Alizée",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/f3/81/fcf38156-2ee4-0f55-e15f-6c22700d211e/cover.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/73/b7/3473b7da-9986-d5f0-b2af-b936fad2d293/mzaf_1119262600276621424.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/moi-lolita/1391459730?i=1391459931&uo=4",
+          "genre": "Variété française",
+          "length": 264,
+          "releaseDate": "2000-11-28",
+          "previewTitle": "Moi... Lolita",
+          "source": "Première parution en 2000 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "2002": [
+        {
+          "id": 1442503986,
+          "title": "Calogero",
+          "artist": "Calogero",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ea/61/dc/ea61dc8d-4678-c9c5-2813-4f41873ed51d/00602557142662.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/85/14/1685147f-09e2-2f3e-7fea-6735012c1db9/mzaf_17716608593660555041.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/en-apesanteur/1442503986?i=1442503988&uo=4",
+          "genre": "Pop",
+          "length": 204,
+          "releaseDate": "2002-05-14",
+          "previewTitle": "En apesanteur",
+          "source": "Première parution en 2002 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "2004": [
+        {
+          "id": 1534139902,
+          "title": "Debout les yeux ouverts",
+          "artist": "Sinsémilia",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/63/f2/2d/63f22d94-32d0-6396-34f5-420e2e15d448/3615937358215_cover.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/3c/97/fb3c97ba-e8b8-b2d5-64c2-85645ee3c40d/mzaf_3260737236237343887.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/tout-le-bonheur-du-monde/1534139902?i=1534140438&uo=4",
+          "genre": "Dub",
+          "length": 229,
+          "releaseDate": "2004-10-03",
+          "previewTitle": "Tout le bonheur du monde",
+          "source": "Première parution en 2004 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        },
+        {
+          "id": 1674898186,
+          "title": "Les Choristes (Bande originale du film)",
+          "artist": "Bruno Coulais & Les Petits Chanteurs de Saint-Marc",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/03/1b/a8/031ba803-7ca2-913c-06f4-3df9505db942/4250783604766_cover.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/f8/0a/cff80a26-f0d2-9019-62b3-bbbaf78a0c38/mzaf_13585662917777333120.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/vois-sur-ton-chemin/1674898186?i=1674899300&uo=4",
+          "genre": "Bande originale",
+          "length": 140,
+          "releaseDate": "2004-03-09",
+          "previewTitle": "Vois sur ton chemin",
+          "source": "Première parution en 2004 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "2006": [
+        {
+          "id": 1440891702,
+          "title": "Midi 20",
+          "artist": "Grand Corps Malade",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c3/33/9d/c3339d14-43a9-bef8-2c4a-5426aa7de189/00602557480702.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/22/a4/7722a48c-647c-47ad-e072-1c906c2802f5/mzaf_9793715821566311408.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/saint-denis/1440891702?i=1440891709&uo=4",
+          "genre": "Variété française",
+          "length": 208,
+          "releaseDate": "2006-03-27",
+          "previewTitle": "Saint-Denis",
+          "source": "Première parution vérifiée ; extrait de l’édition proposée dans le catalogue Apple Music."
+        }
+      ],
+      "2007": [
+        {
+          "id": 259751732,
+          "title": "Justice",
+          "artist": "Justice",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/e4/01/62e40187-e672-17e5-f31f-9aee262703a3/mzi.bifzeufu.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/b1/af/63b1af61-3560-ba2c-2a00-93ec85ab468b/mzaf_3622860630613781873.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/d-a-n-c-e/259751732?i=259751997&uo=4",
+          "genre": "Électronique",
+          "length": 242,
+          "releaseDate": "2007-06-11",
+          "previewTitle": "D.A.N.C.E",
+          "source": "Première parution en 2007 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ]
+    }
+  },
+  "world_pop": {
+    "songs": {
+      "1961": [
+        {
+          "id": 1373180796,
+          "title": "Stand By Me",
+          "artist": "Ben E. King",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3a/b3/1e/3ab31ea9-4873-7205-97e9-2fd8137f4947/842474174449.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/3f/9e/c63f9e31-1dd3-7f82-6440-502fb4de7b55/mzaf_15854679586338759937.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/stand-by-me/1373178973?i=1373180796&uo=4",
+          "genre": "R&B/Soul",
+          "length": 180,
+          "releaseDate": "1961-04-24",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1965": [
+        {
+          "id": 1706514941,
+          "title": "(I Can't Get No) Satisfaction",
+          "artist": "The Rolling Stones",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fe/3f/bc/fe3fbc66-0f8f-c988-1310-ffdc72aa94f3/23UMGIM65461.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/b4/a6/c8b4a68b-9464-91d7-3796-cafb05f5c3de/mzaf_7103079483878143005.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/i-cant-get-no-satisfaction/1706514826?i=1706514941&uo=4",
+          "genre": "Rock",
+          "length": 224,
+          "releaseDate": "1965-06-06",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1966": [
+        {
+          "id": 1440783609,
+          "title": "Paint It Black (Mono)",
+          "artist": "The Rolling Stones",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c0/50/5c/c0505c5d-c19c-c2df-3c00-1f1f597498dd/16ABKIM00061.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/da/6c/f9da6c81-52da-ef6d-b8d8-1aa3312cbfb6/mzaf_8169265814863023645.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/paint-it-black-mono/1440774096?i=1440783609&uo=4",
+          "genre": "Rock",
+          "length": 204,
+          "releaseDate": "1966-07-07",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        },
+        {
+          "id": 1442882749,
+          "title": "Good Vibrations",
+          "artist": "The Beach Boys",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/b9/c5/efb9c577-61e6-b381-ca38-b1615081d677/13UABIM03827.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/b3/53/00b35396-9e28-7d58-df02-ce6364688bc8/mzaf_16955730533358859023.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/good-vibrations/1442882207?i=1442882749&uo=4",
+          "genre": "Rock",
+          "length": 216,
+          "releaseDate": "1966-10-10",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1967": [
+        {
+          "id": 1401146921,
+          "title": "Respect",
+          "artist": "Aretha Franklin",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a1/45/e0/a145e009-29c5-0ffa-cd69-4f098d7112dd/842474179307.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/83/10/6d/83106df2-9879-405b-66a1-b629cbdab1dd/mzaf_7443709850106792020.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/respect/1401146140?i=1401146921&uo=4",
+          "genre": "R&B/Soul",
+          "length": 147,
+          "releaseDate": "1967-03-10",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        },
+        {
+          "id": 357865143,
+          "title": "Purple Haze",
+          "artist": "The Jimi Hendrix Experience",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/aa/cd/60/mzi.uhnpzqav.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/c1/53/3dc15394-c109-8651-f7ca-5c86f22663f1/mzaf_4412190734440171177.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/purple-haze/357864586?i=357865143&uo=4",
+          "genre": "Rock",
+          "length": 172,
+          "releaseDate": "1967-05-12",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        },
+        {
+          "id": 1509083617,
+          "title": "What a Wonderful World (Single Version)",
+          "artist": "Louis Armstrong",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/70/e4/9a/70e49a08-6295-fe83-c883-67e1b57a4c41/06UMGIM17463.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/50/b6/1550b66e-3f34-8934-56ff-7bb2fcbf9700/mzaf_9640172081412181073.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/what-a-wonderful-world-single-version/1509083555?i=1509083617&uo=4",
+          "genre": "Jazz",
+          "length": 136,
+          "releaseDate": "1967-09-01",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1968": [
+        {
+          "id": 1355663191,
+          "title": "(Sittin' On) The Dock of the Bay",
+          "artist": "Otis Redding",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/23/09/e9/2309e962-9b10-fc73-7db4-9158dc1e932d/842474166536.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/10/39/85/103985c7-188e-cd3b-47e4-c9325a034ee2/mzaf_2250997939662864535.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/sittin-on-the-dock-of-the-bay/1355663189?i=1355663191&uo=4",
+          "genre": "R&B/Soul",
+          "length": 164,
+          "releaseDate": "1968-01-08",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        },
+        {
+          "id": 1418233773,
+          "title": "I Heard It Through the Grapevine",
+          "artist": "Marvin Gaye",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/45/d1/ce/45d1ceff-7fca-f945-e282-b0a19fa14e89/18UMGIM40904.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/91/0d/01910d0b-fb57-8daf-de63-a9b4a46c8c76/mzaf_11827175644430213169.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/i-heard-it-through-the-grapevine/1418232163?i=1418233773&uo=4",
+          "genre": "R&B/Soul",
+          "length": 194,
+          "releaseDate": "1968-08-26",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1969": [
+        {
+          "id": 1585226005,
+          "title": "I Want You Back",
+          "artist": "Jackson 5",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1c/8b/07/1c8b0778-2559-4be6-3194-c5641e85f9c3/21UM1IM06999.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/23/74/c52374f7-c19d-c2ea-45e4-5c6ac520f135/mzaf_12166885321073962955.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/i-want-you-back/1585225624?i=1585226005&uo=4",
+          "genre": "Pop",
+          "length": 180,
+          "releaseDate": "1969-01-01",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1970": [
+        {
+          "id": 1443087486,
+          "title": "Layla",
+          "artist": "Derek & The Dominos & Eric Clapton",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4b/69/90/4b699054-3241-d351-c3b5-60e57788ba9b/00602498299630.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/62/25/876225f7-62f5-1d01-9d41-54a564a1e21d/mzaf_14733629996461292646.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/layla/1443087474?i=1443087486&uo=4",
+          "genre": "Rock",
+          "length": 424,
+          "releaseDate": "1970-11-09",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1971": [
+        {
+          "id": 1440853776,
+          "title": "Imagine",
+          "artist": "John Lennon",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/21/e3/b0/21e3b048-c917-92c4-bd7d-ace44797b388/13UABIM52808.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/4e/8c/7d4e8ced-a37b-fab9-c66a-f3b4d6f043cb/mzaf_1566428042492234227.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/imagine/1440853752?i=1440853776&uo=4",
+          "genre": "Rock",
+          "length": 187,
+          "releaseDate": "1971-09-09",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        },
+        {
+          "id": 1538081594,
+          "title": "What's Going On",
+          "artist": "Marvin Gaye",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/76/36/2d/76362d74-cb7a-8ef9-104e-cde1d858e9a9/20UMGIM95279.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/f3/f4/08f3f452-b24f-e25b-92bc-15850f1bdc6a/mzaf_14002930736666872327.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/whats-going-on/1538081586?i=1538081594&uo=4",
+          "genre": "R&B/Soul",
+          "length": 233,
+          "releaseDate": "1971-01-20",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1972": [
+        {
+          "id": 1444967511,
+          "title": "Superstition",
+          "artist": "Stevie Wonder",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/0a/c6/b4/0ac6b4f3-a86f-ba5e-bbfd-61c61f6a33b0/00602577177392.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/30/66/103066cf-5a54-62a4-b8aa-8cb257a22519/mzaf_17672527336616727399.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/superstition/1444967320?i=1444967511&uo=4",
+          "genre": "R&B/Soul",
+          "length": 245,
+          "releaseDate": "1972-10-24",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1973": [
+        {
+          "id": 1440649488,
+          "title": "Bennie and the Jets",
+          "artist": "Elton John",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/97/ad/dd/97adddcc-aa28-18bb-9454-9640e419b01b/07UMGIM04208.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/8a/1d/d18a1d63-009b-0e4b-de86-c20b8ce0b735/mzaf_14224542147364447647.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/bennie-and-the-jets/1440649307?i=1440649488&uo=4",
+          "genre": "Vocal",
+          "length": 323,
+          "releaseDate": "1973-10-05",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1975": [
+        {
+          "id": 310730214,
+          "title": "Born to Run",
+          "artist": "Bruce Springsteen",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/02/f7/0a02f7a1-ca2a-c0d7-7192-50314971721f/884977157031.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/64/14/0e641426-f2ba-95fd-c61d-bc03168a5a1c/mzaf_15664454903423188652.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/born-to-run/310730204?i=310730214&uo=4",
+          "genre": "Rock",
+          "length": 270,
+          "releaseDate": "1975-08-25",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1976": [
+        {
+          "id": 635770202,
+          "title": "Hotel California",
+          "artist": "Eagles",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/88/16/2c/88162c3d-46db-8321-61f3-3a47404cfe76/075596050920.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/c5/10/88c510d0-aedc-5cfa-7927-c4cb189dd66a/mzaf_259643292410212874.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/hotel-california/635770200?i=635770202&uo=4",
+          "genre": "Rock",
+          "length": 391,
+          "releaseDate": "1976-12-08",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1977": [
+        {
+          "id": 1445669633,
+          "title": "Stayin' Alive",
+          "artist": "Bee Gees",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/94/a7/5f/94a75fd1-17da-3a38-42dc-c5e35bf56046/16UMGIM86639.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/ed/d6/36edd6a5-2093-3aea-43f3-318f2b75373b/mzaf_14646237435212422067.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/stayin-alive/1445668810?i=1445669633&uo=4",
+          "genre": "Pop",
+          "length": 283,
+          "releaseDate": "1977-11-15",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        },
+        {
+          "id": 594061856,
+          "title": "Dreams",
+          "artist": "Fleetwood Mac",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/13/ba/4d13bac3-d3d5-7581-2c74-034219eadf2b/081227970949.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/37/e7/d437e72a-c41b-332c-f196-bee295a9d673/mzaf_11574904347171701919.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/dreams/594061854?i=594061856&uo=4",
+          "genre": "Rock",
+          "length": 258,
+          "releaseDate": "1977-02-04",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        },
+        {
+          "id": 1443007884,
+          "title": "I Feel Love",
+          "artist": "Donna Summer",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/58/e0/f3/58e0f3c7-c49b-b6a5-56bb-0f5ed528e7ea/07UMGIM16866.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/b4/b0/f4b4b047-61f9-cba5-4d13-9293dcef2884/mzaf_5919182042137763782.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/i-feel-love/1443007436?i=1443007884&uo=4",
+          "genre": "Pop",
+          "length": 225,
+          "releaseDate": "1977-01-01",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1979": [
+        {
+          "id": 647980912,
+          "title": "London Calling (2012 Mix)",
+          "artist": "The Clash",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/67/4d/28/674d2820-10ad-690e-9000-c1dabeaa8b5f/886443878709.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/ac/81/a8ac8132-0797-35f8-f8d7-11143fdc07b9/mzaf_5836606378935341587.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/london-calling-2012-mix/647980186?i=647980912&uo=4",
+          "genre": "Punk",
+          "length": 199,
+          "releaseDate": "1979-12-07",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        },
+        {
+          "id": 1444090128,
+          "title": "Video Killed the Radio Star",
+          "artist": "The Buggles",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/21/ea/1621eaf0-f7c8-c9e9-5eaf-e11a7ec87610/06UMGIM01037.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/86/41/f8864178-e88b-c457-ba5e-d3735c24b64b/mzaf_11658591132409709159.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/video-killed-the-radio-star/1444090125?i=1444090128&uo=4",
+          "genre": "Rock",
+          "length": 254,
+          "releaseDate": "1979-10-01",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1980": [
+        {
+          "id": 576003082,
+          "title": "Back In Black",
+          "artist": "AC/DC",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/12/ec/14/12ec1405-f963-4f7c-b107-356fb229f091/dj.sehkbvta.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/bb/31/65bb3141-b177-bb8e-8a88-7f58ad49a702/mzaf_17925752941466104261.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/back-in-black/576002403?i=576003082&uo=4",
+          "genre": "Hard rock",
+          "length": 256,
+          "releaseDate": "1980-07-25",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        },
+        {
+          "id": 439593478,
+          "title": "Love Will Tear Us Apart",
+          "artist": "Joy Division",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/bc/99/92/bc9992ae-4e10-e0ea-7b38-b4a9b70f75f6/dj.eoborrdr.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/48/0e/d9480e26-29dc-ce6e-4a18-3b9bc220cb6a/mzaf_15907619936232897096.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/love-will-tear-us-apart/439593473?i=439593478&uo=4",
+          "genre": "Alternative",
+          "length": 206,
+          "releaseDate": "1980-04-01",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1981": [
+        {
+          "id": 6781075466,
+          "title": "Under Pressure (feat. David Bowie)",
+          "artist": "Queen",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/91/ac/ce91ac8d-99d8-b82b-6431-bef658189b28/602527717579.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/c2/af/d7c2afb6-904b-8121-1412-63f751f93038/mzaf_10533083274861627711.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/under-pressure-feat-david-bowie/6781075236?i=6781075466&uo=4",
+          "genre": "Rock",
+          "length": 246,
+          "releaseDate": "1981-10-26",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1982": [
+        {
+          "id": 185717604,
+          "title": "Africa",
+          "artist": "Toto",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/69/ce/d2/69ced240-07a7-2a04-bbab-2afbacf30809/074643772822.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/3d/07/bb3d07a3-b3af-2c99-5c9f-eb72796268c2/mzaf_11871467005041854011.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/africa/185716551?i=185717604&uo=4",
+          "genre": "Rock",
+          "length": 295,
+          "releaseDate": "1982-04-08",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1985": [
+        {
+          "id": 383431448,
+          "title": "Take On Me",
+          "artist": "a-ha",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/38/4a/9d/384a9db2-9eeb-fb20-110b-109ecc2df4b4/mzi.pwgjhwsv.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/03/33/6003331f-74c7-fbf7-2499-939314f42fdc/mzaf_15375523369136074903.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/take-on-me/383431353?i=383431448&uo=4",
+          "genre": "Pop",
+          "length": 229,
+          "releaseDate": "1985-06-01",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        },
+        {
+          "id": 1440912599,
+          "title": "Money For Nothing (Edit)",
+          "artist": "Dire Straits",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/19/58/15/19581532-38ef-0030-255a-ca95f6a33128/06UMGIM53848.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/6f/c3/fe6fc3b4-ec69-b98c-21c9-a3f4cf5bf872/mzaf_210666621894395971.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/money-for-nothing-edit/1440912399?i=1440912599&uo=4",
+          "genre": "Pop",
+          "length": 247,
+          "releaseDate": "1985-01-01",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1986": [
+        {
+          "id": 206153937,
+          "title": "The Final Countdown",
+          "artist": "Europe",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/80/a1/ea/mzi.pnmpawqf.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/7a/89/617a89c0-c8d7-642d-df82-24240b65b50b/mzaf_1034364565185064473.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/the-final-countdown/206153784?i=206153937&uo=4",
+          "genre": "Hard rock",
+          "length": 309,
+          "releaseDate": "1986-01-01",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        },
+        {
+          "id": 254344996,
+          "title": "Walk This Way (feat. Aerosmith)",
+          "artist": "Run-DMC",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/76/21/da762101-ee6b-d3b5-954e-9dab4c16c45a/078221640824.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/7d/b0/0c7db03a-edca-e054-8a40-29240e342d0f/mzaf_1265977749455777128.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/walk-this-way-feat-aerosmith/254344779?i=254344996&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 310,
+          "releaseDate": "1986-05-15T07:00:00Z"
+        }
+      ],
+      "1987": [
+        {
+          "id": 1445668000,
+          "title": "With or Without You",
+          "artist": "U2",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/43/82/5b438251-a2b9-5a4a-fdc3-64717cc65a5d/17UM1IM00306.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/04/10/9a04104b-007b-afc1-3eac-533af18fad8e/mzaf_13851520793166237088.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/with-or-without-you/1445667357?i=1445668000&uo=4",
+          "genre": "Rock",
+          "length": 297,
+          "releaseDate": "1987-03-09",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1988": [
+        {
+          "id": 6807970004,
+          "title": "Where Is My Mind?",
+          "artist": "Pixies",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/0d/18/2c0d182b-7e47-32af-7c53-525430648c3f/652637080353.png/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/95/3b/0d953b64-db87-a9bf-46af-9d69c074c8b8/mzaf_5631892093123555327.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/where-is-my-mind/6807969853?i=6807970004&uo=4",
+          "genre": "Alternative",
+          "length": 235,
+          "releaseDate": "1988-03-21",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1989": [
+        {
+          "id": 1440932982,
+          "title": "Lovesong",
+          "artist": "The Cure",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2f/a2/1e/2fa21e2e-a6db-59d4-32c6-12634a0810f4/06UMGIM29542.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/39/03/1d39033d-0a1d-09f5-57a0-6bb52b6c0a5f/mzaf_18053240417954364977.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/lovesong/1440932660?i=1440932982&uo=4",
+          "genre": "Alternative",
+          "length": 207,
+          "releaseDate": "1989-05-01",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1991": [
+        {
+          "id": 1571988360,
+          "title": "Enter Sandman (Radio Edit)",
+          "artist": "Metallica",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d4/d2/e1/d4d2e187-0d4b-a32c-b7e8-913af8afba2b/21UMGIM48676.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/17/d8/c017d829-6bc0-077c-11a5-cf6436a46ab6/mzaf_11872895361747825171.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/enter-sandman-radio-edit/1571983938?i=1571988360&uo=4",
+          "genre": "Metal",
+          "length": 242,
+          "releaseDate": "1991-08-12",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1992": [
+        {
+          "id": 339316685,
+          "title": "I Will Always Love You",
+          "artist": "Whitney Houston",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/fd/89/b9/mzi.ivqedeqx.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/13/13/c31313eb-a748-2c51-2729-4b3f7faf5f8a/mzaf_6979815687267621496.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/i-will-always-love-you/339315602?i=339316685&uo=4",
+          "genre": "Pop",
+          "length": 264,
+          "releaseDate": "1992-11-03",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1994": [
+        {
+          "id": 585108354,
+          "title": "All I Want For Christmas Is You",
+          "artist": "Mariah Carey",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/98/b0/60/98b06029-c45f-1add-3775-eba976f144d1/dj.yfscdmye.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/55/5e/61555e04-fdd0-cd72-4ea0-26a903b436be/mzaf_10038681519747260268.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/all-i-want-for-christmas-is-you/585108353?i=585108354&uo=4",
+          "genre": "Noël : pop",
+          "length": 240,
+          "releaseDate": "1994-11-01",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1995": [
+        {
+          "id": 1604646670,
+          "title": "Gangsta's Paradise (feat. L.V.)",
+          "artist": "Coolio",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/d4/ce/b7d4cee5-38ab-34af-5605-1588e9a34fec/081227515461.png/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/4b/4f/db4b4ff6-5fb3-fb50-7dbb-ea4c45ffdab5/mzaf_6510633620048230208.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/gangstas-paradise-feat-l-v/1604646668?i=1604646670&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 241,
+          "releaseDate": "1995-08-08T12:00:00Z"
+        }
+      ],
+      "1996": [
+        {
+          "id": 1573849255,
+          "title": "Wannabe",
+          "artist": "Spice Girls",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e1/92/8f/e1928fcb-0204-ca19-597a-6edaf8e6ebc8/21UMGIM16233.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/cb/c6/dbcbc688-8277-b365-8deb-1da3c30da079/mzaf_7842872759474974048.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/wannabe/1573849246?i=1573849255&uo=4",
+          "genre": "Pop",
+          "length": 176,
+          "releaseDate": "1996-06-26",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "1997": [
+        {
+          "id": 906888487,
+          "title": "Hypnotize",
+          "artist": "The Notorious B.I.G.",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/51/70/ca/5170cae7-3cd5-bc59-18ba-b6f56a1c8359/603497898848.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/2d/b4/2f2db49e-1848-7688-1a31-beec8b344836/mzaf_1062970048742010497.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/hypnotize/906888433?i=906888487&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 230,
+          "releaseDate": "1997-03-01T08:00:00Z"
+        }
+      ],
+      "1998": [
+        {
+          "id": 843678131,
+          "title": "...Baby One More Time",
+          "artist": "Britney Spears",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/3e/a3/2d/3ea32d9e-0e73-f4c1-2877-605b86204545/886444469227.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/3b/c5/bd3bc527-2be9-d1bc-c61f-5d5fbf1bab5a/mzaf_16710077904723260505.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/baby-one-more-time/843678111?i=843678131&uo=4",
+          "genre": "Pop",
+          "length": 212,
+          "releaseDate": "1998-09-29",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        },
+        {
+          "id": 1276760748,
+          "title": "Doo Wop (That Thing)",
+          "artist": "Lauryn Hill",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/09/6b/55/096b55c4-ee8f-23bd-df8f-0ca0821f3028/886446727189.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/2c/70/d92c708f-1a4a-d022-e188-a75ecd762b75/mzaf_926740419110213225.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/doo-wop-that-thing/1276760743?i=1276760748&uo=4",
+          "genre": "R&B/Soul",
+          "length": 320,
+          "releaseDate": "1998-08-10T07:00:00Z",
+          "reasons": [
+            "Morceau marquant de son époque"
+          ],
+          "source": "Apple Music / iTunes — date du catalogue, à vérifier si réédition"
+        }
+      ],
+      "1999": [
+        {
+          "id": 947701035,
+          "title": "Californication",
+          "artist": "Red Hot Chili Peppers",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a0/fe/3f/a0fe3ff1-d068-b00e-6265-0b53dd144dcf/093624931997.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/4b/e4/784be4d5-bc21-15cc-bee8-77887a782da6/mzaf_15740885932027772007.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/californication/947701030?i=947701035&uo=4",
+          "genre": "Rock",
+          "length": 330,
+          "releaseDate": "1999-06-08",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "2001": [
+        {
+          "id": 939589925,
+          "title": "Clint Eastwood",
+          "artist": "Gorillaz",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/ca/55/e6/ca55e6b7-d8b3-a2ce-8009-e5232a30fb3f/825646177608.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/4c/0a/da4c0a95-59bd-adec-3b05-74e411d5d57b/mzaf_11898479491904626644.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/clint-eastwood/939589897?i=939589925&uo=4",
+          "genre": "Pop",
+          "length": 343,
+          "releaseDate": "2001-03-05",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "2003": [
+        {
+          "id": 1533513537,
+          "title": "Seven Nation Army",
+          "artist": "The White Stripes",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/07/25/09/0725098a-09f4-f240-e551-94384a590371/886448799009.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/2d/58/fe2d587f-6344-3fb3-43f7-d318a6253dcc/mzaf_16825320951570507954.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/seven-nation-army/1533513536?i=1533513537&uo=4",
+          "genre": "Rock",
+          "length": 232,
+          "releaseDate": "2003-02-17",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "2005": [
+        {
+          "id": 850583586,
+          "title": "Feel Good Inc",
+          "artist": "Gorillaz",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/41/b0/4a/41b04abc-ebea-f7ae-93ff-eb55a454daf3/825646290994.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/59/e0/8159e01e-fa32-c607-f76c-f3fd4f95192a/mzaf_15903337756715110889.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/feel-good-inc/850583573?i=850583586&uo=4",
+          "genre": "Alternative",
+          "length": 221,
+          "releaseDate": "2005-05-09",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "2006": [
+        {
+          "id": 1440856220,
+          "title": "Rehab",
+          "artist": "Amy Winehouse",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/cf/3f/09/cf3f0994-980d-d8ed-088d-ae89af256b73/15UMGIM24224.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/6e/c3/d46ec306-7dae-3f52-02c9-86b7c84a8f33/mzaf_9679547428483928372.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/rehab/1440856219?i=1440856220&uo=4",
+          "genre": "R&B/Soul",
+          "length": 215,
+          "releaseDate": "2006-10-23",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ],
+      "2009": [
+        {
+          "id": 1444396356,
+          "title": "Bad Romance (Radio Edit)",
+          "artist": "Lady Gaga",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/72/06/02/7206025a-97a5-4cb5-1d46-bcc59d343d0d/00602527308630.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/4e/76/7a4e76e5-cbf5-0339-f334-7f825331c994/mzaf_8280471211611925260.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/bad-romance-radio-edit/1444396355?i=1444396356&uo=4",
+          "genre": "Pop",
+          "length": 262,
+          "releaseDate": "2009-01-01",
+          "source": "Année originale recoupée avec le catalogue Apple Music ; extrait de l’édition indiquée."
+        }
+      ]
+    },
+    "albums": {
+      "1967": [
+        {
+          "id": 357864586,
+          "title": "Are You Experienced",
+          "artist": "The Jimi Hendrix Experience",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/aa/cd/60/mzi.uhnpzqav.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/c1/53/3dc15394-c109-8651-f7ca-5c86f22663f1/mzaf_4412190734440171177.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/purple-haze/357864586?i=357865143&uo=4",
+          "genre": "Rock",
+          "length": 172,
+          "releaseDate": "1967-05-12",
+          "previewTitle": "Purple Haze",
+          "source": "Première parution vérifiée ; extrait de l’édition proposée dans le catalogue Apple Music."
+        }
+      ],
+      "1971": [
+        {
+          "id": 1538081586,
+          "title": "What's Going On",
+          "artist": "Marvin Gaye",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/76/36/2d/76362d74-cb7a-8ef9-104e-cde1d858e9a9/20UMGIM95279.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/f3/f4/08f3f452-b24f-e25b-92bc-15850f1bdc6a/mzaf_14002930736666872327.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/whats-going-on/1538081586?i=1538081594&uo=4",
+          "genre": "R&B/Soul",
+          "length": 233,
+          "releaseDate": "1971-05-21",
+          "previewTitle": "What's Going On",
+          "source": "Première parution vérifiée ; extrait de l’édition proposée dans le catalogue Apple Music."
+        }
+      ],
+      "1972": [
+        {
+          "id": 1440872228,
+          "title": "Exile On Main Street (2010 Remaster)",
+          "artist": "The Rolling Stones",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b6/7b/df/b67bdff8-4e30-d46d-e869-fc0f38462f4c/08UMGIM15728.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/43/3b/bb433bd8-0e6d-3a50-10c3-20fb72ebf4a7/mzaf_18343300222474991255.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/tumbling-dice/1440872228?i=1440872599&uo=4",
+          "genre": "Rock",
+          "length": 227,
+          "releaseDate": "1972-05-12",
+          "previewTitle": "Tumbling Dice",
+          "source": "Première parution vérifiée ; extrait de l’édition proposée dans le catalogue Apple Music. Édition remasterisée ou anniversaire, signalée dans le titre."
+        }
+      ],
+      "1975": [
+        {
+          "id": 310730204,
+          "title": "Born to Run",
+          "artist": "Bruce Springsteen",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/02/f7/0a02f7a1-ca2a-c0d7-7192-50314971721f/884977157031.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/64/14/0e641426-f2ba-95fd-c61d-bc03168a5a1c/mzaf_15664454903423188652.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/born-to-run/310730204?i=310730214&uo=4",
+          "genre": "Rock",
+          "length": 270,
+          "releaseDate": "1975-08-25",
+          "previewTitle": "Born to Run",
+          "source": "Première parution vérifiée ; extrait de l’édition proposée dans le catalogue Apple Music."
+        }
+      ],
+      "1978": [
+        {
+          "id": 726230233,
+          "title": "The Kick Inside",
+          "artist": "Kate Bush",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/17/d0/9a/17d09a30-0dcb-39ca-a930-1a5bb8178064/dj.zeeingsb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/e0/e5/0be0e51a-928e-1af3-8ce7-e022968a9af5/mzaf_7958864620945228898.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/wuthering-heights/726230233?i=726230471&uo=4",
+          "genre": "Pop/Rock",
+          "length": 269,
+          "releaseDate": "1978-02-17",
+          "previewTitle": "Wuthering Heights",
+          "source": "Première parution vérifiée ; extrait de l’édition proposée dans le catalogue Apple Music."
+        },
+        {
+          "id": 693606397,
+          "title": "City to City",
+          "artist": "Gerry Rafferty",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d8/a3/a0/d8a3a079-d358-2a95-9ece-9885c448c486/dj.qbsugeyr.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/ca/e9/d6cae988-386a-cc8d-5121-1ad8c9696de0/mzaf_14836454868633835440.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/baker-street/693606397?i=693606496&uo=4",
+          "genre": "Rock",
+          "length": 366,
+          "releaseDate": "1978-01-20",
+          "previewTitle": "Baker Street",
+          "source": "Première parution en 1978 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        },
+        {
+          "id": 1440844625,
+          "title": "Grease (The Original Soundtrack from the Motion Picture)",
+          "artist": "Jim Jacobs & Warren Casey, John Travolta & Olivia Newton-John",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/25/d5/dc/25d5dc67-bf45-6e42-510e-bcf6bcee1cda/00602547377951.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/c9/3a/f0c93aff-230f-a7f6-d1b6-37ebcc02d62c/mzaf_5514414658492873704.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/youre-the-one-that-i-want/1440844625?i=1440844700&uo=4",
+          "genre": "Comédies musicales",
+          "length": 169,
+          "releaseDate": "1978-04-14",
+          "previewTitle": "You're the One That I Want",
+          "source": "Première parution en 1978 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1979": [
+        {
+          "id": 333589490,
+          "title": "We Are Family (1995 Remaster)",
+          "artist": "Sister Sledge",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/da/e8/56/mzi.ptvoczcg.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/bb/7c/a5bb7cbd-51f2-7fa4-ff59-ea2e02708890/mzaf_40016342548241428.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/we-are-family-1995-remaster/333589490?i=333594518&uo=4",
+          "genre": "Dance",
+          "length": 217,
+          "releaseDate": "1979-01-22",
+          "previewTitle": "We Are Family (1995 Remaster)",
+          "source": "Première parution en 1979 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        },
+        {
+          "id": 1880517855,
+          "title": "Breakfast In America (Remastered 2026)",
+          "artist": "Supertramp",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/b8/25/ffb825b3-d485-ffc6-b509-5686f568cbd8/26UMGIM11000.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/21/3e/44213eab-8635-f4f4-bbed-1d79591796bf/mzaf_6413553888189795176.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/the-logical-song-remastered-2026/1880517855?i=1880517858&uo=4",
+          "genre": "Rock",
+          "length": 252,
+          "releaseDate": "1979-03-16",
+          "previewTitle": "The Logical Song (Remastered 2026)",
+          "source": "Première parution en 1979 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        },
+        {
+          "id": 1440816296,
+          "title": "Voulez-Vous (Bonus Track Version)",
+          "artist": "ABBA",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9d/47/d2/9d47d24b-c35d-5db2-0fe7-3a07670adc44/14UMGIM07612.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/15/a0/a915a073-c357-4b8b-87f9-9a5cf3740d08/mzaf_16771553305516533206.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/gimme-gimme-gimme-a-man-after-midnight/1440816296?i=1440817183&uo=4",
+          "genre": "Pop",
+          "length": 290,
+          "releaseDate": "1979-04-23",
+          "previewTitle": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+          "source": "Première parution en 1979 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1980": [
+        {
+          "id": 1440637146,
+          "title": "Zenyatta Mondatta (Remastered)",
+          "artist": "The Police",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2b/6f/c1/2b6fc116-cb69-91eb-5401-e71383a7d1bc/16UMGIM60883.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/d3/47/d5d3479e-e000-db05-700e-a0f6d7abbbd5/mzaf_8344955871442349381.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/dont-stand-so-close-to-me-remastered-2003/1440637146?i=1440637314&uo=4",
+          "genre": "Rock",
+          "length": 244,
+          "releaseDate": "1980-10-03",
+          "previewTitle": "Don't Stand So Close to Me (Remastered 2003)",
+          "source": "Première parution en 1980 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1981": [
+        {
+          "id": 1076060805,
+          "title": "Face Value (Remastered)",
+          "artist": "Phil Collins",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d2/d8/d6/d2d8d6ad-85d4-7024-9726-e1f312beb522/603497889754.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/3b/80/053b8034-f220-2952-6220-8f4117d6e126/mzaf_9473828645058223239.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/in-the-air-tonight/1076060805?i=1076060806&uo=4",
+          "genre": "Rock",
+          "length": 336,
+          "releaseDate": "1981-02-01",
+          "previewTitle": "In the Air Tonight",
+          "source": "Première parution en 1981 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        },
+        {
+          "id": 1640102583,
+          "title": "Escape (2022 Remaster)",
+          "artist": "Journey",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/47/d6/fe/47d6fe2f-b14c-d8a7-597c-8a40e094364e/886449932795.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/d5/86/24d5863d-fa9f-ec0c-2f13-d2544a099e0f/mzaf_2942712645288810316.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/dont-stop-believin-2022-remaster/1640102583?i=1640102584&uo=4",
+          "genre": "Rock",
+          "length": 250,
+          "releaseDate": "1981-07-17",
+          "previewTitle": "Don't Stop Believin'  (2022 Remaster)",
+          "source": "Première parution en 1981 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1983": [
+        {
+          "id": 1475002920,
+          "title": "Let's Dance (2018 Remaster)",
+          "artist": "David Bowie",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bd/df/9d/bddf9d26-d45a-278f-26c1-e5274094cb27/190295671600.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/e1/be/eae1be9d-611b-f67d-864f-1dc8df04726b/mzaf_8018381438157593013.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/lets-dance/1475002920?i=1475002923&uo=4",
+          "genre": "Rock",
+          "length": 458,
+          "releaseDate": "1983-04-14",
+          "previewTitle": "Let's Dance",
+          "source": "Première parution vérifiée ; extrait de l’édition proposée dans le catalogue Apple Music. Édition remasterisée ou anniversaire, signalée dans le titre."
+        },
+        {
+          "id": 1440673959,
+          "title": "Synchronicity (Remastered 2003)",
+          "artist": "The Police",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a4/67/ba/a467ba62-87df-9d10-98d2-c517f68ac870/16UMGIM60882.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/e4/66/fee46681-9bbc-358a-ba0f-51d39feabf8b/mzaf_16980938720718099101.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/every-breath-you-take-remastered-2003/1440673959?i=1440674160&uo=4",
+          "genre": "Rock",
+          "length": 254,
+          "releaseDate": "1983-06-17",
+          "previewTitle": "Every Breath You Take (Remastered 2003)",
+          "source": "Première parution vérifiée ; extrait de l’édition proposée dans le catalogue Apple Music. Édition remasterisée ou anniversaire, signalée dans le titre."
+        }
+      ],
+      "1984": [
+        {
+          "id": 995303638,
+          "title": "Private Dancer (2015 Remaster)",
+          "artist": "Tina Turner",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/73/4a/92/734a92bb-789e-4802-b575-0ebcc15c3ae7/825646086252.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/3e/99/093e99b8-4b68-7644-70ef-0cdcee5240dd/mzaf_5100255688877013829.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/whats-love-got-to-do-with-it-2015-remaster/995303638?i=995304381&uo=4",
+          "genre": "Pop",
+          "length": 230,
+          "releaseDate": "1984-05-29",
+          "previewTitle": "What's Love Got to Do with It (2015 Remaster)",
+          "source": "Première parution en 1984 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1986": [
+        {
+          "id": 260336005,
+          "title": "Parade (Music from the Motion Picture Under the Cherry Moon)",
+          "artist": "Prince & The Revolution",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a7/04/dc/a704dce9-7671-9f42-4584-57bb7f822530/075992539562.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/48/98/da48985c-a43a-df20-e795-3a9c8dd193bb/mzaf_13129356430453756419.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/kiss/260336005?i=260336471&uo=4",
+          "genre": "Bande originale",
+          "length": 226,
+          "releaseDate": "1986-03-31",
+          "previewTitle": "Kiss",
+          "source": "Première parution en 1986 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1987": [
+        {
+          "id": 395918916,
+          "title": "Faith (2010 Remastered)",
+          "artist": "George Michael",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/87/29/d2/8729d243-f06f-e588-3ddf-ffa87a2ce17e/mzi.yupygcca.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/16/62/ce1662ee-b0ec-61da-a6ad-befc5bb17ec8/mzaf_16511223450535276219.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/i-want-your-sex-pts-1-2/395918916?i=395918960&uo=4",
+          "genre": "Pop",
+          "length": 557,
+          "releaseDate": "1987-10-30",
+          "previewTitle": "I Want Your Sex, Pts. 1 & 2",
+          "source": "Première parution en 1987 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1988": [
+        {
+          "id": 6807969853,
+          "title": "Surfer Rosa",
+          "artist": "Pixies",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/0d/18/2c0d182b-7e47-32af-7c53-525430648c3f/652637080353.png/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/95/3b/0d953b64-db87-a9bf-46af-9d69c074c8b8/mzaf_5631892093123555327.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/where-is-my-mind/6807969853?i=6807970004&uo=4",
+          "genre": "Alternative",
+          "length": 235,
+          "releaseDate": "1988-01-01",
+          "previewTitle": "Where Is My Mind?",
+          "source": "Première parution vérifiée ; extrait de l’édition proposée dans le catalogue Apple Music."
+        },
+        {
+          "id": 1440837788,
+          "title": "It Takes a Nation of Millions to Hold Us Back",
+          "artist": "Public Enemy",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/49/d0/9f49d09b-6842-081e-8cec-67b19a686397/06UMGIM18700.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/27/d3/f027d365-f516-cc3b-fc5b-41fbf3dd3b55/mzaf_9983883799661634024.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/it-takes-a-nation-of-millions-to-hold-us-back/1440837788?uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 319,
+          "releaseDate": "1988-06-28T07:00:00Z",
+          "previewTitle": "Don't Believe the Hype",
+          "source": "Album de rap à forte portée populaire ; édition indiquée dans le titre."
+        }
+      ],
+      "1989": [
+        {
+          "id": 1673853423,
+          "title": "3 Feet High and Rising",
+          "artist": "De La Soul",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/43/a2/1743a2ab-0630-6527-cca5-a73d855df4a1/810098505963.png/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/57/eb/c157ebb2-cce6-0860-bae8-6c68b0111a54/mzaf_5062828981597135438.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/3-feet-high-and-rising/1673853423?uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 101,
+          "releaseDate": "1989-03-03T08:00:00Z",
+          "previewTitle": "Intro (3 Feet High and Rising)",
+          "source": "Album de rap à forte portée populaire ; édition indiquée dans le titre."
+        }
+      ],
+      "1991": [
+        {
+          "id": 1440945025,
+          "title": "Out of Time (2016 Remaster)",
+          "artist": "R.E.M.",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/05/ae/86/05ae8650-7bce-2377-8959-78ea033a99d9/00888072013711.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/14/45/4f1445c7-c1e3-ef07-878c-f016839cef6b/mzaf_15501181977794875858.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/losing-my-religion/1440945025?i=1440945283&uo=4",
+          "genre": "Alternative",
+          "length": 268,
+          "releaseDate": "1991-03-12",
+          "previewTitle": "Losing My Religion",
+          "source": "Première parution en 1991 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1992": [
+        {
+          "id": 1668460963,
+          "title": "The Chronic",
+          "artist": "Dr. Dre",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/22/55/6c/22556ce7-92fb-3a7a-af98-33b0e4bed0d8/23UMGIM07603.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/f9/b4/51f9b498-1e42-f113-78a0-c19a7dc15233/mzaf_12815259284929753573.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/the-chronic/1668460963?uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 238,
+          "releaseDate": "1992-12-15T08:00:00Z",
+          "previewTitle": "Nuthin' But A \"G\" Thang",
+          "source": "Album de rap à forte portée populaire ; édition indiquée dans le titre."
+        }
+      ],
+      "1993": [
+        {
+          "id": 1710796796,
+          "title": "Doggystyle (30th Anniversary Edition)",
+          "artist": "Snoop Dogg",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8b/5b/7e/8b5b7e96-a8c6-53b5-a652-97cb1a47bc17/617513821833_cover.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/a9/1e/2ca91efc-b8b2-f447-b02c-017a3efdb9d8/mzaf_4348731877856670957.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/doggystyle-30th-anniversary-edition/1710796796?uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 212,
+          "releaseDate": "1993-11-23T08:00:00Z",
+          "previewTitle": "Gin and Juice",
+          "source": "Album de rap à forte portée populaire ; édition indiquée dans le titre."
+        }
+      ],
+      "1994": [
+        {
+          "id": 204669326,
+          "title": "Ready to Die (The Remaster)",
+          "artist": "The Notorious B.I.G.",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/5b/0e/505b0e6f-cb2d-df8f-58df-02a8d8e61c59/075679456762.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/f0/23/b4f023ae-c89f-bcd6-a914-b0cda58bbd9c/mzaf_18273295452148888888.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/ready-to-die-the-remaster/204669326?uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 303,
+          "releaseDate": "1994-09-13T07:00:00Z",
+          "previewTitle": "Juicy (2005 Remaster)",
+          "source": "Album de rap à forte portée populaire ; édition indiquée dans le titre."
+        },
+        {
+          "id": 662324135,
+          "title": "Illmatic",
+          "artist": "Nas",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e8/13/50/e813500d-51cd-6c37-c405-53a668cbde97/886444072496.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/fe/c0/b3fec0c7-ca43-30bf-0565-030632c464ec/mzaf_13816557444465838871.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/illmatic/662324135?uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 202,
+          "releaseDate": "1994-04-19T07:00:00Z",
+          "previewTitle": "It Ain't Hard to Tell",
+          "source": "Album de rap à forte portée populaire ; édition indiquée dans le titre."
+        },
+        {
+          "id": 1445732923,
+          "title": "The Lion King (Original Motion Picture Soundtrack)",
+          "artist": "Elton John & Tim Rice, Hans Zimmer",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ce/80/89/ce808921-d594-fa7f-03e8-adcc92a69de8/06PNDIM00020.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/bf/4b/2fbf4bd4-c6bd-6f2e-d171-f0ec292a3658/mzaf_5355432627439173482.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/can-you-feel-the-love-tonight/1445732923?i=1445733073&uo=4",
+          "genre": "Comédies musicales",
+          "length": 241,
+          "releaseDate": "1994-05-31",
+          "previewTitle": "Can You Feel the Love Tonight",
+          "source": "Première parution en 1994 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1995": [
+        {
+          "id": 1715762264,
+          "title": "Jagged Little Pill (2015 Remaster)",
+          "artist": "Alanis Morissette",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/7c/93/e87c93d6-6da7-6ac2-33f0-fe38c92c8fbf/603497826834.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/5d/d7/7f5dd780-5c6f-171a-28ea-75633d907313/mzaf_3562267501446031533.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/hand-in-my-pocket/1715762264?i=1715762440&uo=4",
+          "genre": "Alternative",
+          "length": 219,
+          "releaseDate": "1995-06-13",
+          "previewTitle": "Hand in My Pocket",
+          "source": "Première parution en 1995 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1996": [
+        {
+          "id": 1588480719,
+          "title": "All Eyez On Me",
+          "artist": "2Pac",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/33/84/fc/3384fc51-1eeb-e78f-2770-14844fcdd3b5/21UM1IM16262.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/6b/93/616b9342-40c3-1477-55e5-392c1ab13100/mzaf_5692418099975650479.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/all-eyez-on-me/1588480719?uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 315,
+          "releaseDate": "1996-02-13T08:00:00Z",
+          "previewTitle": "Picture Me Rollin' (feat. Big Syke, CPO & Danny Boy)",
+          "source": "Album de rap à forte portée populaire ; édition indiquée dans le titre."
+        }
+      ],
+      "1997": [
+        {
+          "id": 906888433,
+          "title": "Life After Death (2014 Remaster)",
+          "artist": "The Notorious B.I.G.",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/51/70/ca/5170cae7-3cd5-bc59-18ba-b6f56a1c8359/603497898848.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/8a/49/098a4906-6a41-428e-b343-221c708a32e4/mzaf_9247211397238441727.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/life-after-death-2014-remaster/906888433?uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 257,
+          "releaseDate": "1997-03-25T08:00:00Z",
+          "previewTitle": "Mo Money Mo Problems (feat. Ma$e & Puff Daddy)",
+          "source": "Album de rap à forte portée populaire ; édition indiquée dans le titre."
+        }
+      ],
+      "1998": [
+        {
+          "id": 1276760743,
+          "title": "The Miseducation of Lauryn Hill",
+          "artist": "Lauryn Hill",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/09/6b/55/096b55c4-ee8f-23bd-df8f-0ca0821f3028/886446727189.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/2c/70/d92c708f-1a4a-d022-e188-a75ecd762b75/mzaf_926740419110213225.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/doo-wop-that-thing/1276760743?i=1276760748&uo=4",
+          "genre": "Pop",
+          "length": 320,
+          "releaseDate": "1998-08-19",
+          "previewTitle": "Doo Wop (That Thing)",
+          "source": "Première parution vérifiée ; extrait de l’édition proposée dans le catalogue Apple Music."
+        }
+      ],
+      "1999": [
+        {
+          "id": 1440782221,
+          "title": "2001",
+          "artist": "Dr. Dre",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fd/63/ed/fd63ed6c-178c-7fa9-4844-29a7326bf655/06UMGIM01277.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/13/a6/9113a610-20c7-7cd5-0834-bb8541a970c8/mzaf_9561483939481951491.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/2001/1440782221?uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 162,
+          "releaseDate": "1999-11-16T08:00:00Z",
+          "previewTitle": "The Next Episode (feat. Snoop Dogg)",
+          "source": "Album de rap à forte portée populaire ; édition indiquée dans le titre."
+        },
+        {
+          "id": 354579273,
+          "title": "Supernatural (Remastered) [Bonus Track Version]",
+          "artist": "Santana",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f5/97/4c/f5974c1e-06cb-f84c-1da9-5f7505a20a0c/mzi.etsqfvqq.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/00/f4/5e00f40c-5f4b-7043-a499-c842019c39b9/mzaf_14454759577232643774.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/smooth-feat-rob-thomas/354579273?i=354579303&uo=4",
+          "genre": "Rock",
+          "length": 295,
+          "releaseDate": "1999-06-15",
+          "previewTitle": "Smooth (feat. Rob Thomas)",
+          "source": "Première parution en 1999 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "2000": [
+        {
+          "id": 255836651,
+          "title": "Stankonia",
+          "artist": "OutKast",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/e0/4c/f4/e04cf460-46a5-992a-87c7-2c1aef7e3a46/730082607223.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/9d/7a/379d7a46-645e-b185-8a33-37c78d69fbcd/mzaf_2236892191337041377.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/stankonia/255836651?uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 240,
+          "releaseDate": "2000-10-31T08:00:00Z",
+          "previewTitle": "So Fresh, So Clean",
+          "reasons": [
+            "Reconnu par la critique"
+          ],
+          "source": "Album de rap à forte portée populaire ; édition indiquée dans le titre."
+        }
+      ],
+      "2001": [
+        {
+          "id": 697194953,
+          "title": "Discovery",
+          "artist": "Daft Punk",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/4a/77/fd4a77db-0ebc-d043-41a2-f32fa1bb0fb4/dj.qrikkdwj.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/93/d8/5d93d83f-ad1e-da4d-1d79-9937bdff24ec/mzaf_14396932211949300852.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/one-more-time/697194953?i=697195462&uo=4",
+          "genre": "Dance",
+          "length": 320,
+          "releaseDate": "2001-03-12",
+          "previewTitle": "One More Time",
+          "source": "Première parution vérifiée ; extrait de l’édition proposée dans le catalogue Apple Music."
+        }
+      ],
+      "2003": [
+        {
+          "id": 1533513536,
+          "title": "Elephant",
+          "artist": "The White Stripes",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/07/25/09/0725098a-09f4-f240-e551-94384a590371/886448799009.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/2d/58/fe2d587f-6344-3fb3-43f7-d318a6253dcc/mzaf_16825320951570507954.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/seven-nation-army/1533513536?i=1533513537&uo=4",
+          "genre": "Alternative",
+          "length": 232,
+          "releaseDate": "2003-04-01",
+          "previewTitle": "Seven Nation Army",
+          "source": "Première parution vérifiée ; extrait de l’édition proposée dans le catalogue Apple Music."
+        }
+      ],
+      "2004": [
+        {
+          "id": 1412872568,
+          "title": "The College Dropout",
+          "artist": "Kanye West",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0d/73/b1/0d73b181-2716-f7a6-a340-0a3f81eacfb9/06UMGIM15686.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/09/d2/1209d2c4-10c1-b5ae-eb87-42a32757b549/mzaf_8671556785213044204.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/the-college-dropout/1412872568?uo=4",
+          "genre": "Hip-hop",
+          "length": 194,
+          "releaseDate": "2004-02-10T08:00:00Z",
+          "previewTitle": "Jesus Walks",
+          "reasons": [
+            "Reconnu par la critique"
+          ],
+          "source": "Album de rap à forte portée populaire ; édition indiquée dans le titre."
+        }
+      ],
+      "2006": [
+        {
+          "id": 1440856219,
+          "title": "Back to Black",
+          "artist": "Amy Winehouse",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/cf/3f/09/cf3f0994-980d-d8ed-088d-ae89af256b73/15UMGIM24224.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/6e/c3/d46ec306-7dae-3f52-02c9-86b7c84a8f33/mzaf_9679547428483928372.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/rehab/1440856219?i=1440856220&uo=4",
+          "genre": "R&B/Soul",
+          "length": 215,
+          "releaseDate": "2006-10-27",
+          "previewTitle": "Rehab",
+          "source": "Première parution vérifiée ; extrait de l’édition proposée dans le catalogue Apple Music."
+        }
+      ]
+    }
+  },
+  "fr_rap": {
+    "songs": {
+      "1995": [
+        {
+          "id": 102289576,
+          "title": "L'odyssée suit son cours",
+          "artist": "Assassin",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/cb/32/04/mzi.nigrfoqb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/f6/5b/74f65bd2-e177-b369-8e68-cc5bdd9be952/mzaf_3104537320002041068.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/lodyss%C3%A9e-suit-son-cours/102290805?i=102289576&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 254,
+          "releaseDate": "1995-01-01",
+          "source": "Morceau du projet original ; extrait du catalogue Apple Music."
+        }
+      ],
+      "1997": [
+        {
+          "id": 1594572918,
+          "title": "Les temps changent",
+          "artist": "MC Solaar",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/97/0c/88970c15-5042-063f-4cd0-6e1580060985/21UM1IM30773.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/22/d8/10/22d810ad-24b4-7ad1-4cdd-e3c55c67b4b1/mzaf_9792605460112741201.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/les-temps-changent/1594572393?i=1594572918&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 198,
+          "releaseDate": "1997-07-07",
+          "source": "Morceau du projet original ; extrait du catalogue Apple Music."
+        }
+      ],
+      "1998": [
+        {
+          "id": 1536182175,
+          "title": "Hardcore",
+          "artist": "Ideal J",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e3/69/fe/e369fe16-b2c9-0b76-6a46-053a4fcae453/3663729135803_cover.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/8a/95/078a95f5-52c6-89c1-69c7-07493ea3f97a/mzaf_11781949462037637605.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/hardcore/1536181840?i=1536182175&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 309,
+          "releaseDate": "1998-10-26",
+          "source": "Morceau du projet original ; extrait du catalogue Apple Music."
+        },
+        {
+          "id": 1009261904,
+          "title": "Aujourd'hui",
+          "artist": "Fabe",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/9d/e3/85/9de3859c-ff11-4b9b-33a6-71272726474e/3700735806812.png/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f2/07/6e/f2076ec4-9bf9-41ab-8841-e48d5a2a583e/mzaf_13468745074474009544.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/aujourdhui/1009261499?i=1009261904&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 115,
+          "releaseDate": "1998-11-10",
+          "source": "Morceau du projet original ; extrait du catalogue Apple Music."
+        }
+      ],
+      "1999": [
+        {
+          "id": 490681537,
+          "title": "Un parmi des millions (feat. Rocé & Kohndo)",
+          "artist": "Koma",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/df/39/10/df3910f5-d990-444d-844b-6b8b4f04d711/mzi.otasfnmj.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/c8/90/05c8903b-dcfe-42f6-d659-3063b07887a2/mzaf_13369007114346724630.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/un-parmi-des-millions-feat-roc%C3%A9-kohndo/490681443?i=490681537&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 335,
+          "releaseDate": "1999-01-01",
+          "source": "Morceau du projet original ; extrait du catalogue Apple Music."
+        }
+      ]
+    },
+    "albums": {
+      "1997": [
+        {
+          "id": 815527697,
+          "title": "Dans la sono",
+          "artist": "Beat de Boul",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6c/d4/82/6cd482bb-13a8-1f3f-4a4c-0a1ca92f51d4/3700187655280.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e4/47/1b/e4471b6d-bd73-0054-328a-9b9154d34057/mzaf_17258375833331451571.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/dans-la-sono/815527697?i=815527705&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 222,
+          "releaseDate": "1997-07-01",
+          "previewTitle": "Dans la sono",
+          "source": "Première parution en 1997 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1999": [
+        {
+          "id": 526783299,
+          "title": "Première classe 1 : Les sessions PC1",
+          "artist": "Multi-interprètes",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/a8/32/bc/a832bcaa-d811-6091-dbd9-746455829e68/cover.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/73/0f/e9730f6f-b756-5062-66a0-b8d0feaae293/mzaf_11986378952614486755.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/atmosph%C3%A8re-suspecte/526783299?i=526783303&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 240,
+          "releaseDate": "1999-01-01",
+          "previewTitle": "Atmosphère suspecte",
+          "source": "Première parution en 1999 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "2001": [
+        {
+          "id": 307394375,
+          "title": "Everlord",
+          "artist": "Lord Kossity",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/45/5c/1a/mzi.fpxjshsb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/cd/ab/27cdab0f-2936-ec0d-e915-53b58c808111/mzaf_13170915094686268156.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/gladiator/307394375?i=307394444&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 261,
+          "releaseDate": "2001-03-16",
+          "previewTitle": "Gladiator",
+          "source": "Première parution en 2001 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "2004": [
+        {
+          "id": 1446875015,
+          "title": "Dans la lumière (Réédition)",
+          "artist": "Zoxea",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/54/8b/d3/548bd3a4-70f9-d4fb-dc1c-ae41bbe87a52/3663729072245_cover.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a6/ff/78/a6ff7820-7290-2f8c-86f4-a2aac2e83f83/mzaf_12373528542278791573.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/king-de-boulogne/1446875015?i=1446875684&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 318,
+          "releaseDate": "2004-06-01",
+          "previewTitle": "King de Boulogne",
+          "source": "Première parution en 2004 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        },
+        {
+          "id": 314186435,
+          "title": "Street Lourd",
+          "artist": "Multi-interprètes",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/1d/7d/da1d7d60-5dbc-aad5-eec4-d8e594bd1b86/cover.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/66/af/f766af7a-3a91-76f9-2bbf-8b06a4eb38b1/mzaf_12996708045545285115.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/du-93-au-94/314186435?i=314186494&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 213,
+          "releaseDate": "2004-01-01",
+          "previewTitle": "Du 93 au 94",
+          "source": "Première parution en 2004 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "2006": [
+        {
+          "id": 323736933,
+          "title": "Eternel recommencement (Bonus Track Version)",
+          "artist": "Youssoupha",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/2e/2d/76/mzi.gqoecqag.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/11/45/3b1145ad-b7f9-ab1a-93b7-19d105c86b45/mzaf_17225112737914668078.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/eternel-recommencement/323736933?i=323737238&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 375,
+          "releaseDate": "2006-01-01",
+          "previewTitle": "Eternel recommencement",
+          "source": "Première parution en 2006 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ]
+    }
+  },
+  "world_rap": {
+    "songs": {
+      "1987": [
+        {
+          "id": 1094410171,
+          "title": "Criminal Minded",
+          "artist": "Boogie Down Productions",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/aa/33/f7/aa33f735-a078-50ad-8f84-27415f83292d/BB-2006_-_Boogie_Down_Productions_-_Criminal_Minded.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/12/41/a71241c5-063c-524c-1a8d-ea2cceedeb2a/mzaf_4259537376468187250.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/criminal-minded/1094407338?i=1094410171&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 318,
+          "releaseDate": "1987-03-03",
+          "source": "Morceau du projet original ; extrait du catalogue Apple Music."
+        },
+        {
+          "id": 304801243,
+          "title": "Freaky Tales",
+          "artist": "Too $hort",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/f4/9e/c6f49e4c-ff20-de2d-4e3d-1847ff495569/mzi.qpxnkrma.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/61/1c/07611c1c-ead6-0580-ea82-380f21c7f7b3/mzaf_10144628816940029741.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/freaky-tales/304801203?i=304801243&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 573,
+          "releaseDate": "1987-07-20",
+          "source": "Morceau du projet original ; extrait du catalogue Apple Music."
+        }
+      ],
+      "1988": [
+        {
+          "id": 721248478,
+          "title": "You Gots To Chill",
+          "artist": "EPMD",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/82/71/3a827138-fb34-d566-67f4-496b18373245/13UABIM51648.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/8b/71/de8b716e-ad57-24ef-7d77-b885ea499930/mzaf_6905611308018142972.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/you-gots-to-chill/721248274?i=721248478&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 262,
+          "releaseDate": "1988-04-30",
+          "source": "Morceau du projet original ; extrait du catalogue Apple Music."
+        }
+      ],
+      "1989": [
+        {
+          "id": 1484895381,
+          "title": "Brooklyn-Queens",
+          "artist": "3rd Bass",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/11/4b/53/114b53e0-6ae2-0079-016d-bffdbaedb4e5/19UMGIM88092.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/77/8f/b8778f13-ab69-1db6-e7d5-d0b7c2cfb32d/mzaf_2512268136356285754.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/brooklyn-queens/1484895061?i=1484895381&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 217,
+          "releaseDate": "1989-01-01",
+          "source": "Morceau du projet original ; extrait du catalogue Apple Music."
+        }
+      ],
+      "1992": [
+        {
+          "id": 1440921516,
+          "title": "Time 4 Sum Aksion",
+          "artist": "Redman",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/01/12/f7/0112f7e6-8daf-a798-bc4c-b5049c320349/06UMGIM06458.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/62/9e/e4629ea0-8571-3751-cc10-edda5294f81b/mzaf_17507279456401189326.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/time-4-sum-aksion/1440921502?i=1440921516&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 205,
+          "releaseDate": "1992-09-22",
+          "source": "Morceau du projet original ; extrait du catalogue Apple Music."
+        }
+      ],
+      "1994": [
+        {
+          "id": 1812986526,
+          "title": "I Seen a Man Die",
+          "artist": "Scarface",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fb/03/fa/fb03fac5-fca3-4765-0c50-6c3babd453f9/886444199988_Cover.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/2a/c5/592ac501-21c1-fea0-8886-b7958f0b15eb/mzaf_15859246729768341460.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/i-seen-a-man-die/1812986267?i=1812986526&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 273,
+          "releaseDate": "1994-10-18",
+          "source": "Morceau du projet original ; extrait du catalogue Apple Music."
+        }
+      ],
+      "1996": [
+        {
+          "id": 1588481696,
+          "title": "Picture Me Rollin' (feat. Big Syke, CPO & Danny Boy)",
+          "artist": "2Pac",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/33/84/fc/3384fc51-1eeb-e78f-2770-14844fcdd3b5/21UM1IM16262.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/6b/93/616b9342-40c3-1477-55e5-392c1ab13100/mzaf_5692418099975650479.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/picture-me-rollin-feat-big-syke-cpo-danny-boy/1588480719?i=1588481696&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 315,
+          "releaseDate": "1996-02-13",
+          "source": "Morceau du projet original ; extrait du catalogue Apple Music."
+        }
+      ]
+    },
+    "albums": {
+      "1980": [
+        {
+          "id": 1442217354,
+          "title": "Kurtis Blow",
+          "artist": "Kurtis Blow",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/49/89/43/49894363-25df-2862-9702-7b3142e2b1e6/00731455820027.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/25/bf/3e25bf91-105f-aa70-3d26-55f6b431bc8b/mzaf_10621182660862545116.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/the-breaks/1442217354?i=1442217538&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 464,
+          "releaseDate": "1980-01-01",
+          "previewTitle": "The Breaks",
+          "source": "Première parution en 1980 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1985": [
+        {
+          "id": 1131445208,
+          "title": "Schoolly D",
+          "artist": "Schoolly D",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/8b/2e/e5/8b2ee506-7341-bb3e-e9a8-0da2845ef61e/886445617740.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/65/5a/bc/655abc28-2505-c288-be6b-ff4c90780522/mzaf_15830465501925785779.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/p-s-k-what-does-it-mean/1131445208?i=1131445836&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 389,
+          "releaseDate": "1985-04-17",
+          "previewTitle": "P.S.K. 'What Does It Mean'?",
+          "source": "Première parution en 1985 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1990": [
+        {
+          "id": 1440826106,
+          "title": "100 Miles and Runnin' - EP",
+          "artist": "N.W.A",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4b/61/63/4b616372-0e01-2283-8990-814c7c031b9d/00602547276568.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/e2/c1/37e2c11e-bfe5-d860-b6f4-aed19f42ba87/mzaf_14484799586018766388.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/100-miles-and-runnin/1440826106?i=1440826114&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 273,
+          "releaseDate": "1990-08-14",
+          "previewTitle": "100 Miles and Runnin'",
+          "source": "Première parution en 1990 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1991": [
+        {
+          "id": 1604630326,
+          "title": "Naughty by Nature",
+          "artist": "Naughty By Nature",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/18/0d/16/180d1658-965f-dba0-c1d6-632c3d5c3905/081227921965.png/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/6f/09/2d6f0951-9ccf-abc6-67ad-3e845f787f4f/mzaf_11156728003879346563.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/o-p-p/1604630326?i=1604630329&uo=4",
+          "genre": "Hardcore",
+          "length": 271,
+          "releaseDate": "1991-09-03",
+          "previewTitle": "O.P.P",
+          "source": "Première parution en 1991 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1994": [
+        {
+          "id": 1604634644,
+          "title": "It Takes a Thief",
+          "artist": "Coolio",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/9c/05/6f9c0577-9b2a-2e60-170a-b03bab725792/081227882266.png/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/28/55/5f285593-09f7-bda6-13fb-981c4fd25c51/mzaf_13965989850469193818.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/fantastic-voyage/1604634644?i=1604634645&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 334,
+          "releaseDate": "1994-07-19",
+          "previewTitle": "Fantastic Voyage",
+          "source": "Première parution en 1994 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1995": [
+        {
+          "id": 925659201,
+          "title": "I Wish",
+          "artist": "Skee-Lo",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/bf/dc/c5bfdc4f-99be-821a-dfbc-8490c9c0840d/8718274950311.png/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/bb/ab/e7bbabb6-3b7e-86d4-cacc-0df83da026c5/mzaf_8193310442747347931.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/i-wish-radio-edit/925659201?i=925659212&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 252,
+          "releaseDate": "1995-08-08",
+          "previewTitle": "I Wish (Radio Edit)",
+          "source": "Première parution en 1995 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1997": [
+        {
+          "id": 161524950,
+          "title": "Big Willie Style",
+          "artist": "Will Smith",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/96/47/9d/96479d49-1ccd-ea1a-7bee-6750a73f363f/mzi.haxmzhnz.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/00/18/f80018b0-61e3-15f3-5a9e-7e0f12a7d9ce/mzaf_2388099332315998827.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/men-in-black/161524950?i=161525438&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 227,
+          "releaseDate": "1997-11-25",
+          "previewTitle": "Men In Black",
+          "source": "Première parution en 1997 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "1998": [
+        {
+          "id": 1276760743,
+          "title": "The Miseducation of Lauryn Hill",
+          "artist": "Lauryn Hill",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/09/6b/55/096b55c4-ee8f-23bd-df8f-0ca0821f3028/886446727189.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/2c/70/d92c708f-1a4a-d022-e188-a75ecd762b75/mzaf_926740419110213225.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/doo-wop-that-thing/1276760743?i=1276760748&uo=4",
+          "genre": "Pop",
+          "length": 320,
+          "releaseDate": "1998-08-19",
+          "previewTitle": "Doo Wop (That Thing)",
+          "source": "Première parution en 1998 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ],
+      "2002": [
+        {
+          "id": 1444221563,
+          "title": "8 Mile (Music From And Inspired By The Motion Picture)",
+          "artist": "Various Artists",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/88/8e/5d/888e5d4e-a2a4-aa18-3f5f-e259f0bb8a49/00606949350826.rgb.jpg/400x400bb.jpg",
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/33/83/bd3383a0-28db-e228-7e91-2fc853a69f9b/mzaf_15595266726876786425.plus.aac.p.m4a",
+          "link": "https://music.apple.com/fr/album/lose-yourself/1444221563?i=1444221569&uo=4",
+          "genre": "Hip-hop/Rap",
+          "length": 320,
+          "releaseDate": "2002-10-29",
+          "previewTitle": "Lose Yourself",
+          "source": "Première parution en 2002 ; extrait de l’édition indiquée dans le catalogue Apple Music."
+        }
+      ]
+    }
+  }
+}

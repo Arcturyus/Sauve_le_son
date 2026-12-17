@@ -1,0 +1,973 @@
+{
+  "description": "Notes éditoriales de travail, limitées aux choix revus dans cette passe ; elles ne constituent pas une vérification exhaustive.",
+  "criteres": {
+    "classique": "Reconnaissance durable auprès des auditeurs et critiques, appréciée de façon éditoriale.",
+    "influence": "Rôle dans un courant, une scène ou la trajectoire d’un artiste.",
+    "popularite": "Succès ou reconnaissance grand public, sans inventer de chiffres.",
+    "diversite": "Place de différents artistes et styles dans une sélection limitée.",
+    "date": "Première parution vérifiée quand possible ; distinguer un single, un album et une réédition."
+  },
+  "sources_generales": [
+    {
+      "url": "https://fr.wikipedia.org/wiki/Nero_Nemesis",
+      "usage": "Chronologie des singles Validée et 92i Veyron."
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Dans_ma_bulle",
+      "usage": "Album de Diam’s et pistes liées."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jesus_Walks",
+      "usage": "Contexte et première sortie de Jesus Walks."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/A_Milli",
+      "usage": "Contexte et première sortie de A Milli."
+    },
+    {
+      "url": "https://www.rollingstone.com/music/music-lists/100-greatest-hip-hop-songs-of-all-time-105784/",
+      "usage": "Repère critique général sur les classiques hip-hop ; pas une liste à recopier."
+    }
+  ],
+  "themes": {
+    "fr_rap": {
+      "songs": {
+        "1992": [
+          {
+            "id": 102288947,
+            "artist": "Assassin",
+            "title": "L'écologie : \"Sauvons la planète !\"",
+            "status": "top 10",
+            "reason": "Titre engagé souvent associé aux premières années du rap français ; sa place représente aussi le courant militant.",
+            "criteria": [
+              "influence",
+              "diversite"
+            ],
+            "releaseYear": "1992"
+          }
+        ],
+        "1995": [
+          {
+            "id": 332570110,
+            "artist": "La Cliqua",
+            "title": "Comme une sarbacane",
+            "status": "sélection élargie",
+            "reason": "Titre de l’EP Conçu pour durer ; retenu pour la place du collectif dans le rap français des années 1990.",
+            "criteria": [
+              "classique",
+              "influence"
+            ],
+            "releaseYear": "1995"
+          }
+        ],
+        "1997": [
+          {
+            "id": 698793729,
+            "artist": "IAM",
+            "title": "Petit frère",
+            "status": "top 10",
+            "reason": "Morceau emblématique de L’École du micro d’argent, apprécié pour son récit et sa portée durable.",
+            "criteria": [
+              "classique",
+              "popularite"
+            ],
+            "releaseYear": "1997"
+          }
+        ],
+        "1998": [
+          {
+            "id": 273708955,
+            "artist": "Suprême NTM",
+            "title": "Ma Benz",
+            "status": "top 10",
+            "reason": "Titre très connu de l’album Suprême NTM ; représente le poids populaire du groupe.",
+            "criteria": [
+              "classique",
+              "popularite"
+            ],
+            "releaseYear": "1998"
+          }
+        ],
+        "1999": [
+          {
+            "id": 1794374384,
+            "artist": "113 & Rim'K",
+            "title": "Tonton du bled",
+            "status": "top 10",
+            "reason": "Titre associé aux Princes de la ville et à l’essor populaire du rap français à la fin des années 1990.",
+            "criteria": [
+              "classique",
+              "popularite"
+            ],
+            "releaseYear": "1999"
+          }
+        ],
+        "2000": [
+          {
+            "artist": "Lunatic",
+            "title": "La lettre",
+            "status": "candidat à vérifier",
+            "reason": "Candidat à documenter : titre souvent cité de Mauvais œil, mais fiche et extrait non confirmés pendant cette passe.",
+            "criteria": [
+              "classique",
+              "date"
+            ]
+          }
+        ],
+        "2005": [
+          {
+            "id": 696154848,
+            "artist": "Diam's",
+            "title": "La boulette (Génération nan nan)",
+            "status": "top 10",
+            "reason": "Titre parmi les plus connus de Diam’s, mais l’année affichée doit être revérifiée avant tout déplacement.",
+            "criteria": [
+              "popularite",
+              "date"
+            ],
+            "releaseYear": "2005",
+            "uncertainty": "Le catalogue Apple indique fin 2005, tandis que des sources publiques présentent la chanson et le single en 2006 : ne pas trancher sans une meilleure preuve de première publication."
+          }
+        ],
+        "2006": [
+          {
+            "id": 696155473,
+            "artist": "Diam's",
+            "title": "Jeune demoiselle",
+            "status": "sélection élargie",
+            "reason": "Grand succès populaire de Dans ma bulle ; permet de représenter Diam’s au-delà de La Boulette.",
+            "criteria": [
+              "popularite",
+              "diversite"
+            ],
+            "releaseYear": "2006"
+          },
+          {
+            "id": 696155469,
+            "artist": "Diam's",
+            "title": "Ma France à moi",
+            "status": "sélection élargie",
+            "reason": "Titre engagé de Dans ma bulle ; retenu pour représenter une autre facette de Diam’s.",
+            "criteria": [
+              "diversite"
+            ],
+            "releaseYear": "2006"
+          }
+        ],
+        "2009": [
+          {
+            "id": 1789806315,
+            "artist": "Orelsan",
+            "title": "Jimmy Punchline",
+            "status": "top 10",
+            "reason": "Morceau conservé pour représenter Perdu d’avance et les débuts d’Orelsan.",
+            "criteria": [
+              "diversite"
+            ],
+            "releaseYear": "2009"
+          },
+          {
+            "id": 1789806443,
+            "artist": "Orelsan",
+            "title": "Peur De L'échec (feat. Ron Thal)",
+            "status": "sélection élargie",
+            "reason": "Titre marquant d’Orelsan, retenu dans une sélection qui privilégie aussi la diversité des artistes.",
+            "criteria": [
+              "diversite"
+            ],
+            "releaseYear": "2009"
+          }
+        ],
+        "2010": [
+          {
+            "id": 362286860,
+            "artist": "Sexion d'Assaut",
+            "title": "Casquette à l'envers",
+            "status": "sélection élargie",
+            "reason": "Titre de L’École des points vitaux ; proposé pour mieux représenter le groupe en complément de Désolé.",
+            "criteria": [
+              "diversite"
+            ],
+            "releaseYear": "2010"
+          }
+        ],
+        "2012": [
+          {
+            "id": 1443166534,
+            "artist": "Booba",
+            "title": "Kalash (feat. Kaaris)",
+            "status": "sélection élargie",
+            "reason": "Duo marquant entre Booba et Kaaris sur Futur ; important pour représenter le rap de rue de l’époque.",
+            "criteria": [
+              "classique",
+              "influence"
+            ],
+            "releaseYear": "2012"
+          },
+          {
+            "id": 507400801,
+            "artist": "Kery James",
+            "title": "Lettre à la République",
+            "status": "top 10",
+            "reason": "Titre engagé très identifié dans le répertoire de Kery James.",
+            "criteria": [
+              "classique"
+            ],
+            "releaseYear": "2012"
+          },
+          {
+            "id": 577741903,
+            "artist": "Sexion d'Assaut",
+            "title": "Ma direction",
+            "status": "top 10",
+            "reason": "Succès emblématique de Sexion d’Assaut ; Avant qu’elle parte reste une alternative en sélection élargie.",
+            "criteria": [
+              "popularite"
+            ],
+            "releaseYear": "2012"
+          },
+          {
+            "id": 528598786,
+            "artist": "Joke",
+            "title": "MTP Anthem",
+            "status": "sélection élargie",
+            "reason": "Morceau associé à la percée de Joke et à Montpellier ; première sortie sur la compilation We Made It en juin 2012.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2012
+          },
+          {
+            "id": 569459192,
+            "artist": "Joke",
+            "title": "Triumph",
+            "status": "sélection élargie",
+            "reason": "Single publié en 2012, repris sur l’EP Kyoto.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2012
+          }
+        ],
+        "2013": [
+          {
+            "id": 1443426705,
+            "artist": "Kaaris",
+            "title": "Zoo",
+            "status": "top 10",
+            "reason": "Morceau marquant d’Or noir, reconnu par les amateurs de rap français.",
+            "criteria": [
+              "classique",
+              "influence"
+            ],
+            "releaseYear": "2013"
+          },
+          {
+            "id": 1443426912,
+            "artist": "Kaaris",
+            "title": "Or noir",
+            "status": "top 10",
+            "reason": "Conservé avec Zoo : deux titres d’un même projet sont justifiés ici par le poids d’Or noir.",
+            "criteria": [
+              "classique",
+              "influence"
+            ],
+            "releaseYear": "2013"
+          },
+          {
+            "id": 749321955,
+            "artist": "GIMS",
+            "title": "Bella",
+            "status": "top 10",
+            "reason": "Très grand succès populaire de Subliminal ; monté dans les dix malgré son caractère plus chanté.",
+            "criteria": [
+              "popularite",
+              "diversite"
+            ],
+            "releaseYear": "2013"
+          },
+          {
+            "id": 749310621,
+            "artist": "GIMS",
+            "title": "J'me tire",
+            "status": "sélection élargie",
+            "reason": "Autre grand succès de Subliminal, conservé dans la sélection élargie pour éviter de réduire le choix à un seul tube.",
+            "criteria": [
+              "popularite"
+            ],
+            "releaseYear": "2013"
+          },
+          {
+            "id": 638826337,
+            "artist": "Joke",
+            "title": "Tokyo Narita",
+            "status": "sélection élargie",
+            "reason": "Premier single de Tokyo, EP important dans l’ascension de Joke en 2013.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2013
+          },
+          {
+            "id": 638826412,
+            "artist": "Joke",
+            "title": "Harajuku",
+            "status": "sélection élargie",
+            "reason": "Titre de Tokyo, EP qui précède l’album Ateyaba.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2013
+          }
+        ],
+        "2014": [
+          {
+            "id": 1440815242,
+            "artist": "Lacrim",
+            "title": "A.W.A (feat. French Montana)",
+            "status": "top 10",
+            "reason": "Collaboration marquante de Corleone ; entrée dans les dix après correction de l’année de Validée.",
+            "criteria": [
+              "diversite"
+            ],
+            "releaseYear": "2014"
+          },
+          {
+            "id": 1443754371,
+            "artist": "Joke",
+            "title": "Majeur En L'Air",
+            "status": "sélection élargie",
+            "reason": "Un des titres marquants de l’album Ateyaba, représentatif de sa place dans le rap français du milieu des années 2010.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2014
+          },
+          {
+            "id": 1443754798,
+            "artist": "Joke",
+            "title": "Venus",
+            "status": "sélection élargie",
+            "reason": "Single de l’album Ateyaba et l’un de ses titres les plus identifiés par le grand public.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2014
+          }
+        ],
+        "2015": [
+          {
+            "id": 1440834240,
+            "artist": "Booba",
+            "title": "Validée (feat. Benash)",
+            "status": "sélection élargie",
+            "reason": "Single de Nero Nemesis publié en 2015 ; déplacé depuis 2014 car la date du catalogue était erronée.",
+            "criteria": [
+              "popularite",
+              "date"
+            ],
+            "releaseYear": "2015"
+          },
+          {
+            "id": 1440834237,
+            "artist": "Booba",
+            "title": "92i veyron",
+            "status": "top 10",
+            "reason": "Titre phare de Nero Nemesis et morceau marquant de Booba.",
+            "criteria": [
+              "classique",
+              "popularite"
+            ],
+            "releaseYear": "2015"
+          },
+          {
+            "id": 6820405022,
+            "artist": "Vald",
+            "title": "Bonjour",
+            "status": "sélection élargie",
+            "reason": "Titre identifié de NQNT 2, conservé parmi trois morceaux au maximum de ce projet.",
+            "criteria": [
+              "popularite",
+              "diversite"
+            ],
+            "releaseYear": "2015"
+          },
+          {
+            "id": 6820405218,
+            "artist": "Vald",
+            "title": "Selfie",
+            "status": "sélection élargie",
+            "reason": "Titre retenu de NQNT 2 ; sa place reste une appréciation éditoriale parmi plusieurs candidats.",
+            "criteria": [
+              "diversite"
+            ],
+            "releaseYear": "2015"
+          },
+          {
+            "id": 1440827043,
+            "artist": "Nekfeu",
+            "title": "On verra",
+            "status": "top 10",
+            "reason": "Grand succès de Feu et titre emblématique de Nekfeu.",
+            "criteria": [
+              "popularite"
+            ],
+            "releaseYear": "2015"
+          }
+        ],
+        "2016": [
+          {
+            "id": 1663881070,
+            "artist": "PNL",
+            "title": "Naha",
+            "status": "top 10",
+            "reason": "Titre fort de Dans la légende ; conserve une place dans les dix pour représenter PNL.",
+            "criteria": [
+              "classique",
+              "influence"
+            ],
+            "releaseYear": "2016"
+          }
+        ],
+        "2017": [
+          {
+            "id": 1440904281,
+            "artist": "Booba",
+            "title": "Petite fille",
+            "status": "top 10",
+            "reason": "Titre personnel de Trône entré dans les dix ; Friday reste disponible dans la sélection élargie.",
+            "criteria": [
+              "diversite"
+            ],
+            "releaseYear": "2017"
+          },
+          {
+            "id": 1437436066,
+            "artist": "Ateyaba",
+            "title": "Vision",
+            "status": "sélection élargie",
+            "reason": "Single indépendant paru en 2017, associé à la période Ultraviolet.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2017
+          },
+          {
+            "id": 1437431540,
+            "artist": "Ateyaba",
+            "title": "Playa Part. II",
+            "status": "sélection élargie",
+            "reason": "Single de 2017, repris plus tard sur Infinigga ; classé à sa première sortie.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2017
+          }
+        ],
+        "2018": [
+          {
+            "id": 1448699414,
+            "artist": "PNL",
+            "title": "À l’ammoniaque",
+            "status": "top 10",
+            "reason": "Single marquant conservé dans les dix ; sa date propre prime sur l’album sorti ultérieurement.",
+            "criteria": [
+              "classique",
+              "date"
+            ],
+            "releaseYear": "2018"
+          },
+          {
+            "id": 1733066616,
+            "artist": "Alpha Wann",
+            "title": "LE PIÈGE",
+            "status": "top 10",
+            "reason": "Morceau retenu pour représenter UNE MAIN LAVE L’AUTRE et une approche centrée sur la technique.",
+            "criteria": [
+              "classique",
+              "diversite"
+            ],
+            "releaseYear": "2018"
+          }
+        ],
+        "2020": [
+          {
+            "id": 1528710973,
+            "artist": "Freeze Corleone",
+            "title": "Freeze Raël",
+            "status": "top 10",
+            "reason": "Titre marquant de LMF, reconnu comme un classique du rap français.",
+            "criteria": [
+              "classique"
+            ],
+            "releaseYear": "2020"
+          },
+          {
+            "id": 1545586400,
+            "artist": "Ateyaba",
+            "title": "LGBIRI",
+            "status": "sélection élargie",
+            "reason": "Titre de Space Pack paru en 2020 puis repris en bonus sur Infinigga.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2020
+          }
+        ],
+        "2022": [
+          {
+            "id": 1607320210,
+            "artist": "Vald",
+            "title": "Peon (feat. Orelsan)",
+            "status": "top 10",
+            "reason": "Duo marquant avec Orelsan ; Pandémie reste en sélection élargie.",
+            "criteria": [
+              "diversite"
+            ],
+            "releaseYear": "2022"
+          }
+        ],
+        "2019": [
+          {
+            "id": 1463044684,
+            "artist": "Ateyaba",
+            "title": "Job",
+            "status": "sélection élargie",
+            "reason": "Single publié sous le nom Ateyaba en 2019 : un aperçu de son évolution après l’album de 2014.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2019
+          }
+        ],
+        "2021": [
+          {
+            "id": 1577532710,
+            "artist": "Ateyaba",
+            "title": "Sekhmet",
+            "status": "sélection élargie",
+            "reason": "Titre de Infinigga, publié en 2021.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2021
+          },
+          {
+            "id": 1577533327,
+            "artist": "Ateyaba",
+            "title": "Final Fantasy",
+            "status": "sélection élargie",
+            "reason": "Un autre morceau de Infinigga, publié en 2021.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2021
+          }
+        ],
+        "2023": [
+          {
+            "id": 1695577178,
+            "artist": "Ateyaba",
+            "title": "Shenron",
+            "status": "sélection élargie",
+            "reason": "Single paru en juin 2023 avant La vie en Violet.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2023
+          },
+          {
+            "id": 1695577172,
+            "artist": "Ateyaba",
+            "title": "Cookies",
+            "status": "sélection élargie",
+            "reason": "Titre de La vie en Violet, album de 2023.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2023
+          }
+        ],
+        "2024": [
+          {
+            "id": 1725099224,
+            "artist": "Ateyaba",
+            "title": "Dash",
+            "status": "sélection élargie",
+            "reason": "Titre de ECSTATIC, EP publié en 2024.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2024
+          },
+          {
+            "id": 1725099539,
+            "artist": "Ateyaba",
+            "title": "Stress",
+            "status": "sélection élargie",
+            "reason": "Autre morceau de ECSTATIC, EP publié en 2024.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2024
+          }
+        ]
+      },
+      "albums": {
+        "1995": [
+          {
+            "id": 332568524,
+            "artist": "La Cliqua",
+            "title": "Conçu pour durer (extrait de la réédition de 2009)",
+            "status": "sélection élargie",
+            "reason": "EP de 1995 retenu pour la place du collectif dans le rap français ; l’extrait vient de la réédition de 2009.",
+            "criteria": [
+              "classique",
+              "date"
+            ],
+            "releaseYear": "1995"
+          }
+        ],
+        "1998": [
+          {
+            "id": 1369254515,
+            "artist": "Oxmo Puccino",
+            "title": "Opéra Puccino (extrait de l’édition collector)",
+            "status": "sélection élargie",
+            "reason": "Album important de 1998 ; l’extrait provient de l’édition collector remasterisée.",
+            "criteria": [
+              "classique",
+              "date"
+            ],
+            "releaseYear": "1998"
+          }
+        ],
+        "2000": [
+          {
+            "id": 1575965363,
+            "artist": "Lunatic",
+            "title": "Mauvais œil",
+            "status": "top 10",
+            "reason": "Projet majeur du rap français maintenu dans les dix.",
+            "criteria": [
+              "classique",
+              "date"
+            ],
+            "releaseYear": "2000"
+          }
+        ],
+        "2014": [
+          {
+            "id": 1443753968,
+            "artist": "Joke",
+            "title": "Ateyaba",
+            "status": "sélection élargie",
+            "reason": "Premier album de Joke, devenu Ateyaba ; projet marquant de sa génération, paru le 2 juin 2014.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2014
+          }
+        ],
+        "2013": [
+          {
+            "id": 638826298,
+            "artist": "Joke",
+            "title": "Tokyo",
+            "status": "sélection élargie",
+            "reason": "EP de 2013, paru entre Kyoto et le premier album Ateyaba ; une étape de sa percée.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2013
+          }
+        ],
+        "2020": [
+          {
+            "id": 1545586398,
+            "artist": "Ateyaba",
+            "title": "Space Pack - EP",
+            "status": "sélection élargie",
+            "reason": "EP de fin 2020 ; ses cinq titres figurent ensuite en bonus de Infinigga.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2020
+          }
+        ],
+        "2021": [
+          {
+            "id": 1577532704,
+            "artist": "Ateyaba",
+            "title": "Infinigga",
+            "status": "sélection élargie",
+            "reason": "Projet de 2021 incluant des inédits et, en bonus, les morceaux de Space Pack.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2021
+          }
+        ],
+        "2023": [
+          {
+            "id": 1695577157,
+            "artist": "Ateyaba",
+            "title": "La vie en Violet",
+            "status": "sélection élargie",
+            "reason": "Album d’Ateyaba publié le 14 juillet 2023.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2023
+          }
+        ],
+        "2024": [
+          {
+            "id": 1725099219,
+            "artist": "Ateyaba",
+            "title": "ECSTATIC - EP",
+            "status": "sélection élargie",
+            "reason": "EP de quatre morceaux publié en 2024.",
+            "criteria": [
+              "scène rap française"
+            ],
+            "releaseYear": 2024
+          }
+        ]
+      }
+    },
+    "world_rap": {
+      "songs": {
+        "1994": [
+          {
+            "id": 856131734,
+            "artist": "Nas",
+            "title": "The World Is Yours",
+            "status": "top 10",
+            "reason": "Titre d’Illmatic, souvent retenu parmi les grands morceaux du rap new-yorkais.",
+            "criteria": [
+              "classique",
+              "influence"
+            ],
+            "releaseYear": "1994"
+          }
+        ],
+        "1995": [
+          {
+            "id": 255345554,
+            "artist": "Mobb Deep",
+            "title": "Shook Ones, Pt. II",
+            "status": "top 10",
+            "reason": "Classique majeur de Mobb Deep, ajouté dans les dix pour représenter le rap new-yorkais de 1995.",
+            "criteria": [
+              "classique",
+              "date"
+            ],
+            "releaseYear": "1995"
+          }
+        ],
+        "2000": [
+          {
+            "id": 1440906587,
+            "artist": "Eminem",
+            "title": "The Way I Am",
+            "status": "sélection élargie",
+            "reason": "Titre introspectif ajouté en sélection élargie pour compléter Stan et The Real Slim Shady.",
+            "criteria": [
+              "classique",
+              "diversite"
+            ],
+            "releaseYear": "2000"
+          }
+        ],
+        "2002": [
+          {
+            "id": 1444221569,
+            "artist": "Eminem",
+            "title": "Lose Yourself",
+            "status": "top 10",
+            "reason": "Titre populaire et durable, conservé parmi les dix.",
+            "criteria": [
+              "classique",
+              "popularite"
+            ],
+            "releaseYear": "2002"
+          }
+        ],
+        "2003": [
+          {
+            "id": 1412873613,
+            "artist": "Kanye West",
+            "title": "Through The Wire",
+            "status": "sélection élargie",
+            "reason": "Premier single marquant de Kanye West ; sorti en 2003 avant The College Dropout.",
+            "criteria": [
+              "influence",
+              "date"
+            ],
+            "releaseYear": "2003"
+          }
+        ],
+        "2004": [
+          {
+            "id": 1412873446,
+            "artist": "Kanye West",
+            "title": "Jesus Walks",
+            "status": "top 10",
+            "reason": "Titre marquant de The College Dropout, monté dans les dix pour représenter un rappeur et un album influents.",
+            "criteria": [
+              "classique",
+              "influence"
+            ],
+            "releaseYear": "2004"
+          }
+        ],
+        "2008": [
+          {
+            "id": 1440737322,
+            "artist": "Lil Wayne",
+            "title": "A Milli",
+            "status": "top 10",
+            "reason": "Performance technique emblématique de Tha Carter III, montée dans les dix.",
+            "criteria": [
+              "classique",
+              "influence"
+            ],
+            "releaseYear": "2008"
+          },
+          {
+            "id": 1609149063,
+            "artist": "Kanye West",
+            "title": "Heartless",
+            "status": "top 10",
+            "reason": "Titre marquant de 808s & Heartbreak, retenu pour représenter l’influence du rap mélodique de Kanye West.",
+            "criteria": [
+              "diversite",
+              "influence"
+            ],
+            "releaseYear": "2008"
+          },
+          {
+            "id": 1440737328,
+            "artist": "Lil Wayne",
+            "title": "Got Money (feat. T-Pain)",
+            "status": "sélection élargie",
+            "reason": "Titre de Tha Carter III maintenu en sélection élargie pour laisser une place à un autre artiste dans les dix.",
+            "criteria": [
+              "diversite",
+              "influence"
+            ],
+            "releaseYear": "2008"
+          }
+        ],
+        "2010": [
+          {
+            "id": 1440800149,
+            "artist": "Eminem",
+            "title": "Not Afraid",
+            "status": "sélection élargie",
+            "reason": "Grand single de Recovery, ajouté dans la sélection élargie.",
+            "criteria": [
+              "popularite"
+            ],
+            "releaseYear": "2010"
+          }
+        ],
+        "2012": [
+          {
+            "id": 1440818503,
+            "artist": "Chief Keef",
+            "title": "Love Sosa",
+            "status": "top 10",
+            "reason": "Conservé parmi les dix avec I Don’t Like pour représenter l’influence de la drill de Chicago.",
+            "criteria": [
+              "classique",
+              "influence"
+            ],
+            "releaseYear": "2012"
+          }
+        ],
+        "2015": [
+          {
+            "id": 1506297772,
+            "artist": "Future",
+            "title": "March Madness",
+            "status": "top 10",
+            "reason": "Morceau emblématique d’une période importante de Future.",
+            "criteria": [
+              "classique"
+            ],
+            "releaseYear": "2015"
+          }
+        ],
+        "2024": [
+          {
+            "id": 1744776167,
+            "artist": "Kendrick Lamar",
+            "title": "Not Like Us",
+            "status": "top 10",
+            "reason": "Morceau majeur du clash avec Drake et très grand succès public.",
+            "criteria": [
+              "popularite",
+              "influence"
+            ],
+            "releaseYear": "2024"
+          },
+          {
+            "id": 1744024751,
+            "artist": "Kendrick Lamar",
+            "title": "euphoria",
+            "status": "sélection élargie",
+            "reason": "Titre ajouté en sélection élargie pour représenter le clash sous un autre angle.",
+            "criteria": [
+              "diversite"
+            ],
+            "releaseYear": "2024"
+          }
+        ]
+      },
+      "albums": {
+        "2002": [
+          {
+            "id": 1440821542,
+            "artist": "Eminem",
+            "title": "The Eminem Show",
+            "status": "top 10",
+            "reason": "Album central dans la carrière d’Eminem et grand succès de 2002.",
+            "criteria": [
+              "classique",
+              "date"
+            ],
+            "releaseYear": "2002"
+          }
+        ],
+        "2015": [
+          {
+            "id": 1456176981,
+            "artist": "Travis Scott",
+            "title": "Rodeo",
+            "status": "top 10",
+            "reason": "Album marquant de Travis Scott ; 56 Nights demeure en sélection élargie.",
+            "criteria": [
+              "classique",
+              "date"
+            ],
+            "releaseYear": "2015"
+          },
+          {
+            "id": 1440871877,
+            "artist": "Kendrick Lamar",
+            "title": "To Pimp a Butterfly",
+            "status": "top 10",
+            "reason": "Album reconnu pour son ambition musicale et son influence critique.",
+            "criteria": [
+              "classique",
+              "date"
+            ],
+            "releaseYear": "2015"
+          }
+        ]
+      }
+    }
+  }
+}

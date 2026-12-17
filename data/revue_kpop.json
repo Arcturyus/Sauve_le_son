@@ -1,0 +1,415 @@
+{
+  "description": "Notes éditoriales et années des ajouts K-pop et pop asiatique.",
+  "themes": {
+    "kpop": {
+      "songs": {
+        "2010": [
+          {
+            "id": 854890817,
+            "artist": "Girls' Generation",
+            "title": "Run Devil Run",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de Girls' Generation et dans la scène K-pop de 2010.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2010
+          },
+          {
+            "id": 409076748,
+            "artist": "IU",
+            "title": "Good Day",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de IU.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2010
+          }
+        ],
+        "2012": [
+          {
+            "id": 1337452975,
+            "artist": "BIGBANG",
+            "title": "Blue",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de BIGBANG et dans la scène K-pop de 2012.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2012
+          }
+        ],
+        "2013": [
+          {
+            "id": 1596528617,
+            "artist": "BTS",
+            "title": "No More Dream",
+            "status": "sélection élargie",
+            "reason": "Premier single de BTS, issu de 2 COOL 4 SKOOL en 2013.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2013
+          }
+        ],
+        "2014": [
+          {
+            "id": 1596528795,
+            "artist": "BTS",
+            "title": "Boy in Luv",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de BTS et dans la scène K-pop de 2014.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2014
+          }
+        ],
+        "2015": [
+          {
+            "id": 1596533075,
+            "artist": "BTS",
+            "title": "I NEED U",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de BTS et dans la scène K-pop de 2015.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2015
+          },
+          {
+            "id": 1313176081,
+            "artist": "BIGBANG",
+            "title": "LOSER",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de BIGBANG et dans la scène K-pop de 2015.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2015
+          },
+          {
+            "id": 1689182366,
+            "artist": "2PM",
+            "title": "My House",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de 2PM et dans la scène K-pop de 2015.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2015
+          }
+        ],
+        "2016": [
+          {
+            "id": 1555389973,
+            "artist": "TWICE",
+            "title": "Cheer Up",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de TWICE et dans la scène K-pop de 2016.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2016
+          },
+          {
+            "id": 1315917630,
+            "artist": "BLACKPINK",
+            "title": "BOOMBAYAH",
+            "status": "sélection élargie",
+            "reason": "Un des deux titres de débuts de BLACKPINK, parus le 8 août 2016 sur SQUARE ONE.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2016
+          },
+          {
+            "id": 1598662129,
+            "artist": "BTS",
+            "title": "Burning Up (FIRE)",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de BTS.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2016
+          }
+        ],
+        "2017": [
+          {
+            "id": 1596529381,
+            "artist": "BTS",
+            "title": "Spring Day",
+            "status": "sélection élargie",
+            "reason": "Ballade de BTS devenue un titre durablement reconnu depuis 2017.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2017
+          },
+          {
+            "id": 1596529073,
+            "artist": "BTS",
+            "title": "MIC Drop",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de BTS et dans la scène K-pop de 2017.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2017
+          },
+          {
+            "id": 1260294772,
+            "artist": "EXO",
+            "title": "Ko Ko Bop",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de EXO et dans la scène K-pop de 2017.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2017
+          }
+        ],
+        "2018": [
+          {
+            "id": 1446231541,
+            "artist": "EXO",
+            "title": "Love Shot",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de EXO et dans la scène K-pop de 2018.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2018
+          },
+          {
+            "id": 1598730980,
+            "artist": "BTS",
+            "title": "IDOL",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de BTS et dans la scène K-pop de 2018.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2018
+          }
+        ],
+        "2019": [
+          {
+            "id": 1491888506,
+            "artist": "Red Velvet",
+            "title": "Psycho",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de Red Velvet et dans la scène K-pop de 2019.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2019
+          },
+          {
+            "id": 1556087008,
+            "artist": "TWICE",
+            "title": "Feel Special",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de TWICE et dans la scène K-pop de 2019.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2019
+          },
+          {
+            "id": 1529543135,
+            "artist": "LiSA",
+            "title": "Gurenge",
+            "status": "sélection élargie",
+            "reason": "Grand succès japonais associé à Demon Slayer, ajouté au thème pop asiatique.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2019
+          }
+        ],
+        "2020": [
+          {
+            "id": 1597017443,
+            "artist": "BTS",
+            "title": "Black Swan",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de BTS et dans la scène K-pop de 2020.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2020
+          },
+          {
+            "id": 1533894681,
+            "artist": "BLACKPINK",
+            "title": "Lovesick Girls",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de BLACKPINK et dans la scène K-pop de 2020.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2020
+          }
+        ],
+        "2021": [
+          {
+            "id": 1567326688,
+            "artist": "aespa",
+            "title": "Next Level",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de aespa et dans la scène K-pop de 2021.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2021
+          },
+          {
+            "id": 1560113134,
+            "artist": "IU",
+            "title": "Lilac",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de IU et dans la scène K-pop de 2021.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2021
+          },
+          {
+            "id": 1584836391,
+            "artist": "LISA",
+            "title": "MONEY",
+            "status": "sélection élargie",
+            "reason": "Titre solo de LISA devenu un succès international en 2021.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2021
+          }
+        ],
+        "2022": [
+          {
+            "id": 1657231962,
+            "artist": "NewJeans",
+            "title": "Ditto",
+            "status": "sélection élargie",
+            "reason": "Single de NewJeans sorti le 19 décembre 2022, avant le projet OMG de 2023.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2022
+          },
+          {
+            "id": 1639416903,
+            "artist": "IVE",
+            "title": "After LIKE",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de IVE et dans la scène K-pop de 2022.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2022
+          }
+        ],
+        "2023": [
+          {
+            "id": 1695951897,
+            "artist": "NewJeans",
+            "title": "Super Shy",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de NewJeans et dans la scène K-pop de 2023.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2023
+          },
+          {
+            "id": 1709554997,
+            "artist": "Jung Kook",
+            "title": "Standing Next to You",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de Jung Kook et dans la scène K-pop de 2023.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2023
+          },
+          {
+            "id": 1682502483,
+            "artist": "LE SSERAFIM",
+            "title": "Eve, Psyche & The Bluebeard’s wife",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de LE SSERAFIM et dans la scène K-pop de 2023.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2023
+          }
+        ],
+        "2024": [
+          {
+            "id": 1773694547,
+            "artist": "aespa",
+            "title": "Armageddon",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de aespa et dans la scène K-pop de 2024.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2024
+          },
+          {
+            "id": 1720332181,
+            "artist": "Creepy Nuts",
+            "title": "Bling-Bang-Bang-Born",
+            "status": "sélection élargie",
+            "reason": "Grand succès japonais associé à Mashle, ajouté au thème pop asiatique.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2024
+          },
+          {
+            "id": 1744448416,
+            "artist": "NewJeans",
+            "title": "How Sweet",
+            "status": "sélection élargie",
+            "reason": "Single de NewJeans retenu parmi les titres pop marquants de 2024.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2024
+          }
+        ],
+        "2025": [
+          {
+            "id": 1789740677,
+            "artist": "IVE",
+            "title": "REBEL HEART",
+            "status": "sélection élargie",
+            "reason": "Titre retenu pour sa place dans le répertoire de IVE et dans la scène K-pop de 2025.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2025
+          }
+        ],
+        "2011": [
+          {
+            "id": 484346204,
+            "artist": "IU",
+            "title": "너랑 나 (YOU&I)",
+            "status": "sélection élargie",
+            "reason": "Single d’IU sorti en novembre 2011 sur Last Fantasy.",
+            "criteria": [
+              "titre marquant"
+            ],
+            "releaseYear": 2011
+          }
+        ]
+      }
+    }
+  }
+}
